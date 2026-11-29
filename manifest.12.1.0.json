@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 305, Sources: 255.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-11-28T22:22:34.104Z",
+    "overview": "Generated: 2026-11-28T23:22:33.993Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-11-28T22:22:34.104Z"
+        "timestamp": "2026-11-28T23:22:33.993Z"
       }
     ]
   },
@@ -24,6 +24,14 @@
     "category": "Metadata",
     "imageUrl": "https://obelous.dev/plugins/images/MetaTube.webp",
     "versions": [
+      {
+        "checksum": "701d77bde62a2c4053652e26cc06a866",
+        "changelog": "Auto Released by Actions",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/metatube-community/jellyfin-plugin-metatube/releases/download/v2026.1128.2300.0/Jellyfin.MetaTube@v2026.1128.2300.0.zip",
+        "timestamp": "2026-11-28T23:01:20Z",
+        "version": "2026.1128.2300.0"
+      },
       {
         "checksum": "db263d4c002392473f4691c6121bf820",
         "changelog": "Auto Released by Actions",
