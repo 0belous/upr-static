@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 318, Sources: 255.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-11-29T01:22:34.333Z",
+    "overview": "Generated: 2026-11-29T02:22:34.540Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-11-29T01:22:34.333Z"
+        "timestamp": "2026-11-29T02:22:34.540Z"
       }
     ]
   },
@@ -37141,6 +37141,14 @@
     "category": "Anime",
     "imageUrl": "https://obelous.dev/plugins/images/MyAnimeList.webp",
     "versions": [
+      {
+        "version": "12.4.1.2",
+        "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.1.2",
+        "targetAbi": "12.4.0",
+        "sourceUrl": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/download/v12.4.1.2/myanimelist_12.4.1.2.zip",
+        "checksum": "7cbec820250f45386ec430df5f5e3b78",
+        "timestamp": "2026-11-29T01:52:57Z"
+      },
       {
         "version": "12.4.1.1",
         "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.1.1",
