@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 318, Sources: 255.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-11-30T15:23:25.885Z",
+    "overview": "Generated: 2026-11-30T16:23:10.477Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.5",
-        "timestamp": "2026-11-30T15:23:25.885Z"
+        "timestamp": "2026-11-30T16:23:10.477Z"
       }
     ]
   },
@@ -38048,6 +38048,14 @@
     "owner": "Viperinius",
     "category": "Metadata",
     "versions": [
+      {
+        "version": "1.18.2.0",
+        "changelog": "# Changelog\n\n## [1.18.2.0] - 2026-11-30\n\n### Fixed\n\n- Fix creation of duplicate playlists if the Spotify name has any surrounding whitespace (see #76)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Viperinius/jellyfin-plugin-spotify-import/releases/download/1.18.2.0/spotify-import_1.18.2.0.zip",
+        "checksum": "7b761f771a86d1406211155a8cad74bc",
+        "timestamp": "2026-11-30T16:11:32Z"
+      },
       {
         "version": "1.18.1.0",
         "changelog": "# Changelog\n\n## [1.18.1.0] - 2026-11-14\n\n### Fixed\n\n- Fix artist search if name starts with or consists entirely of special characters (see #92)\n- Fix album artist comparison (was not actually checking Jellyfin album artists, but the artists field) (see #94)",
