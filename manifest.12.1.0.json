@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-11-30T21:09:43.810Z",
+    "overview": "Generated: 2026-11-30T22:09:43.920Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-11-30T21:09:43.810Z"
+        "timestamp": "2026-11-30T22:09:43.920Z"
       }
     ]
   },
@@ -11832,240 +11832,16 @@
     "owner": "MorganKryze",
     "category": "General",
     "overview": "Customisable announcement banners for Jellyfin.",
-    "description": "Display announcement banners at the top of the Jellyfin web UI. Set up rotating messages or a permanent notice with per-entry colours, flexible scheduling, dismiss controls and link support. All configured from the Jellyfin admin dashboard.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/MorganKryze/jellyflare/main/manifest.json  \nGithub: https://github.com/MorganKryze/jellyflare",
+    "description": "Display announcement banners at the top of the Jellyfin web UI. Set up rotating messages or a permanent notice with per-entry colours, flexible scheduling, dismiss controls and link support. All configured from the Jellyfin admin dashboard.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/MorganKryze/jellyflare/main/manifest.json  \nGithub: https://github.com/MorganKryze/jellyflare",
     "imageUrl": "https://obelous.dev/plugins/images/JellyFlare.webp",
     "versions": [
       {
-        "version": "1.17.0.0",
-        "checksum": "48DFA86151BF1FE92F598D1D7083E936",
-        "changelog": "- Fix the banner covering the top navigation on Jellyfin 12.0's new \"modern\" UI. JellyFlare now detects the layout and pushes the nav bar and content down instead of drawing over them. 10.11 and TV unchanged. (fixes #12)\r\n\r\n**Jellyfin 12.0:** you don't need the File Transformation plugin. JavaScript Injector injects the banner on its own. If you kept File Transformation from 10.11, remove it: its current build isn't 12.0-compatible and, while installed, stops the banner from injecting.\r\n\r\nThanks to @nothing2obvi for the report and for confirming the File Transformation behaviour on 12.0. ❤️",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.17.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-07-18T12:42:45"
-      },
-      {
-        "version": "1.16.0.0",
-        "checksum": "F3B3C597075B88C338E72AC0D07952D9",
-        "changelog": "- Add per-banner link popup hint: each rotation message and permanent entry can now carry its own optional hint text shown above the Open/Copy/Cancel buttons, overriding the global default. Per-banner hint → global default → nothing (when both empty). Existing setups keep working unchanged. The Settings-tab field is relabeled \"Default link popup hint\" to reflect the fallback (requested by @nerdc0re-net #9)",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.16.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-05-30T16:17:16"
-      },
-      {
-        "version": "1.15.2.0",
-        "checksum": "796F47F781DBC99CF1FDE8B37FC84416",
-        "changelog": "- Fix maintenance mode error 500 on Jellyfin 10.11.10: `IUserManager.Users` was removed and replaced by `GetUsers()`; the plugin now compiles against the 10.11.10 SDK so the call resolves correctly (thanks @LRoffic for the report — #11)\r\n- Bump minimum supported Jellyfin version to 10.11.10 (users on 10.11.6-10.11.9 could stay on v1.15.1 until they update Jellyfin)",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.15.2/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-05-30T15:40:57"
-      },
-      {
-        "version": "1.15.1.0",
-        "checksum": "1AF16C4659F705E3F9BEB234EB31611B",
-        "changelog": "- Fix banner not showing on Jellyfin instances configured with a base URL (e.g. `/jellyfin`); plugin fetches now go through `ApiClient.getUrl()` so the base URL is honored (thanks @Kayoku and @FazeThree71 for the report — #10)",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.15.1/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-05-30T14:07:17"
-      },
-      {
-        "version": "1.15.0.0",
-        "checksum": "BBBD4B8CB290CBC336B21027C0D7A004",
-        "changelog": "- Add Monthly schedule type for banners: target the nth weekday of every month (e.g. \"second Tuesday\", \"last Friday\"), with an optional time window",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.15.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-05-30T13:48:41"
-      },
-      {
-        "version": "1.14.0.0",
-        "checksum": "CD8ECB96437E6ADD354406723C4AFE86",
-        "changelog": "- Add per-user banner muting: users can hide the rotating and/or permanent banner for their own account from their Jellyfin Display settings\r\n- Per-account preference syncs across devices and live across open tabs; maintenance mode is never affected\r\n- Add admin master switch to allow/forbid user muting, plus a configurable warning text (Settings tab)",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.14.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-05-30T12:55:40"
-      },
-      {
-        "version": "1.13.0.0",
-        "checksum": "D6FCE79D0ECF0E3894C846A2BD29233D",
-        "changelog": "- Add limit on link preview size\r\n- Add option for comment on link popup",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.13.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-04-18T00:03:45"
-      },
-      {
-        "version": "1.12.3.0",
-        "checksum": "DBE4697E9161CCD6B1F3475047E2537E",
-        "changelog": "- Fix copy and open link in Jellyfin Media Player on desktop not working\r\n- Update CI to avoid overwriting releases",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.12.3/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-04-17T16:19:00"
-      },
-      {
-        "version": "1.12.2.0",
-        "checksum": "5DDFF467007FA8896D2A9F2EFF9D7E7F",
-        "changelog": "- Add route filtering on each banner\r\n- Add new project status in the README: project stays active but has reach a satisfying state and stays opens to bug report and feature requests but will not be as proactive as in its early development",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.12.2/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-04-17T15:35:54"
-      },
-      {
-        "version": "1.12.1.0",
-        "checksum": "B8D72BC92EF695FF3288A82A76638E39",
-        "changelog": "- Add scheduling for maintenance mode and restart\r\n- Improve UX for maintenance tab\r\n- Add documentation link to the config page\r\n- Add dependency warning on the config page as a warning banner",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.12.1/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-04-01T15:12:05"
-      },
-      {
-        "version": "1.12.0.0",
-        "checksum": "FBB2150C01E97945213102D1E8CF9A84",
-        "changelog": "- (Tested, but use it with caution) Add a maintenance tab to let you work on your instance without user connecting to the server\r\n- Add preview of affected users (maintenance)\r\n- Add a reset button (maintenance) and link it to the global reset button\r\n- Adjust dismiss button font sizes based on config settings",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.12.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-16T19:24:43"
-      },
-      {
-        "version": "1.11.2.0",
-        "checksum": "E4A13A67CC0D8670785D9554D4B2EAB7",
-        "changelog": "- Fixed close button visibility logic based on config",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.11.2/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-12T10:16:46"
-      },
-      {
-        "version": "1.11.1.0",
-        "checksum": "B212AA8CFF4387038AAECF1531ACF3FC",
-        "changelog": "- Fixed the \"hide all\" configuration not being effective\r\n- Added issue templates",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.11.1/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-12T10:06:12"
-      },
-      {
-        "version": "1.11.0.0",
-        "checksum": "C0AF28407A855A4B3E0F534976EBA526",
-        "changelog": "Important changes:\r\n\r\n- Update manifest description\r\n- Add refresh prompt on each save\r\n- Improve reset mechanism clarity with three distinct buttons and updated labels alongside alerts to save the config\r\n- Improve alert rendering on misconfiguration on input validation\r\n- Regroup isolated settings into Behavior category\r\n- Dismissing a message, all messages, or the permanent banner now syncs instantly to other open tabs via a BroadcastChannel.\r\n- Remove or update legacy code from first implementation\r\n\r\nVarious refactoring, safety and robustness fixes detailed below:\r\n\r\n- `TextAlign` and `TransitionSpeed` are now whitelisted on save; invalid values normalise to `\"center\"` / `\"normal\"` rather than being stored verbatim.\r\n- `parseInt` calls in `checkTimeWindow` now always pass radix `10`, preventing silent misparses on malformed time strings.\r\n- Invalid-date checks for fixed schedules use `isNaN(date.getTime())` instead of `isNaN(date)` for clarity.\r\n- `closeBtn.innerHTML` replaced with `closeBtn.textContent` for consistency with the rest of the codebase.\r\n- Token retrieval deduplicated into a single `getToken()` helper used at both call sites.\r\n- French tooltip text on the close and dismiss-all buttons replaced with English equivalents.\r\n- Fixed a 50 ms race where the rotation timer could fire `tick()` before the navigation debounce resolved. The timer is now cleared immediately at the top of `onNavigate()` when `showInDashboard` is `false`.\r\n- Plugin startup now gives up after a fixed retry count instead of looping indefinitely.\r\n- Save endpoint rejects dangerous URL schemes (`javascript:` etc.) in both rotation and permanent entries.\r\n- Save endpoint validates schedule types and returns a clear error for unknown values instead of silently defaulting to \"always\".\r\n- Numeric settings (durations, banner height, active index) are clamped to their allowed ranges on save.\r\n- Config changes are picked up on the next page navigation instead of waiting for the old rotation queue to finish.\r\n- Layout recalculation now batches all reads before all writes, avoiding repeated forced reflows.\r\n- Resize observer on the header is re-attached on every banner show, preventing stale references from rapid hide/show cycles.\r\n- Rotation-message and permanent-entry row builders (~460 lines of duplicated code) replaced with a single shared factory function.\r\n- Default presets, rotation messages, and permanent entries consolidated into one `CONFIG_DEFAULTS` object.\r\n- Each Settings subsection (Appearance, Timing, Controls, Behaviour, Presets) has its own reset function; Reset and Wipe buttons delegate to these.\r\n- Row-field collection extracted into a single shared helper used by both collect functions.\r\n- Default text colour normalised to `#ffffff` in the data model for both rotation and permanent entries.\r\n- Magic numbers in the banner script replaced with named constants (`BANNER_Z_INDEX`, `POPUP_Z_INDEX`, `MOBILE_BREAKPOINT`, etc.).",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.11.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-11T16:16:30"
-      },
-      {
-        "version": "1.10.0.0",
-        "checksum": "697FAB92F68AFF68DC7E02D2D5155330",
-        "changelog": "- Add drag and drop feature to messages collections",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.10.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-09T23:44:40"
-      },
-      {
-        "version": "1.9.0.0",
-        "checksum": "CB33A7AC2AB3BE007E4494EFCFCA7EB9",
-        "changelog": "- Permanent banner can now optionally be dismissed, persistence behavior can be configured",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.9.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-09T22:45:26"
-      },
-      {
-        "version": "1.8.3.0",
-        "checksum": "167ACDC70B052675703D164FD766D6DC",
-        "changelog": "- The app now tries to open link outside the in-app web browser framework, but for unsupported platform also let the user copy the url (better transparency)",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.8.3/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-09T14:06:47"
-      },
-      {
-        "version": "1.8.2.0",
-        "checksum": "B98CC1863169CA58C0344617B06FD6A8",
-        "changelog": "- Fixed banner animation hiding first carousel arrows and title\r\n- Added new default rotation entry\r\n- Banner in dashboard visibility defaults to false and is set at the bottom of the config page",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.8.2/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-09T13:05:23"
-      },
-      {
-        "version": "1.8.1.0",
-        "checksum": "3083756627716995D41458BE89316E3C",
-        "changelog": "- Normalise line endings to inside jq before the value touches the shell",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.8.1/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-08T17:45:36"
-      },
-      {
-        "version": "1.8.0.0",
-        "checksum": "CD2E4C75273DE948B7A3B5923EFB7A7B",
-        "changelog": "- Improved admin dashboard detection, add warning for the visibility option\r\n- Fixed XSS vector: banner link URLs are now validated against an allowlist (https://, http://, /); any other scheme including javascript: is silently rejected\r\n- Fixed privilege escalation: the config save endpoint (POST /JellyFlare/config) now requires admin-level credentials (RequiresElevation policy); standard user tokens are rejected\r\n- Config and script endpoints now require authentication; unauthenticated visitors receive no banner and cannot read plugin configuration: the plugin is intended for registered users only, consistent with JS Injector\r\n- CI actions pinned to full commit SHAs to eliminate supply-chain risk from re-tagged upstream actions",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.8.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-08T17:38:27"
-      },
-      {
-        "version": "1.7.1.0",
-        "checksum": "8BA77F3EB43FB0BF2F28EE219B61DE69",
-        "changelog": "- change permanent docs image.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.7.1/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T17:34:33"
-      },
-      {
-        "version": "1.7.0.0",
-        "checksum": "8E79E16C047F1A627B586CAC56276AD0",
-        "changelog": "- add custom timeframe for banners;\r\n- add customization options such as bold text, text alignment, banner height and font size, transition speed, shuffle rotation messages, memory dismissed messages | feat: link in message to redirect to specific resources;\r\n- fixed meta.json not written as up to date as possible;\r\n- update README and docs in general to reflect current state of the project.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.7.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T17:31:22"
-      },
-      {
-        "version": "1.6.0.0",
-        "checksum": "0EFD14C06B2E5486E42C4AF91E0CA187",
-        "changelog": "- add enable/disable functionality for rotation messages;\r\n- implement permanent banner library with active selection and configuration;\r\n- add default permanent and rotation messages;\r\n- update default display and button sizes for configuration.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.6.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T12:49:19"
-      },
-      {
-        "version": "1.5.0.0",
-        "checksum": "C44262CABC534724AFF7F0A1B510C60E",
-        "changelog": "- add preset creation;\r\n- add reset buttons for categories and one for global settings;\r\n- add danger zone with reset all configuration.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.5.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T11:37:52"
-      },
-      {
-        "version": "1.4.0.0",
-        "checksum": "203D3E9F9E346CFDBF1D2A6966BA39F7",
-        "changelog": "- add configurable sizes for dismiss buttons in settings;\r\n- add option to show banner in admin dashboard.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.4.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T01:34:32"
-      },
-      {
-        "version": "1.3.0.0",
-        "checksum": "C41ECD681D3F4A3C569AB3DF9E9765DE",
-        "changelog": "- project auto bump verion declaration in the .csproj file;\r\n- add a warning subtitle to refresh the page;\r\n- separate the settings inside three tabs;\r\n- add an option to disable rotation messages.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.3.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T00:51:38"
-      },
-      {
-        "version": "1.2.0.0",
-        "checksum": "AAFDA6E8C0BAEA6C9CD2B61D29BCAE18",
-        "changelog": "- permanent banner can be disabled but still saved;\r\n- add customization to hide all button and close button.",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.2.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-02T00:16:24"
-      },
-      {
-        "version": "1.1.0.0",
-        "checksum": "AC6E4DDC7C92B91E8053C5EF80C77B1F",
-        "changelog": "- add quick access to the plugin from the dashboard sidebar",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.1.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-01T23:55:42"
-      },
-      {
-        "version": "1.0.0.0",
-        "checksum": "B372B2B47E8F98C2DF96E1B671D9ACED",
-        "changelog": "- first version, may be unstable",
-        "targetAbi": "10.11.6.0",
-        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.0.0/Jellyfin.Plugin.JellyFlare.zip",
-        "timestamp": "2026-03-01T20:43:30"
+        "version": "1.18.0.0",
+        "checksum": "AC8060C6A26CF4ECF80B06D1C2890FBC",
+        "changelog": "- Native Jellyfin 12.x build: .NET 10, built against Jellyfin 12.0 packages, targetAbi 12.0.0.0.\r\n- The Jellyfin 10.11 build is still published under the same version number. Each server installs the build that matches it, nothing to choose.\r\n\r\n**Upgrading from 10.11 to 12.x:** use the JS Injector 12 manifest (`https://raw.githubusercontent.com/n00bcodr/jellyfin-plugins/main/12/manifest.json`). File Transformation is optional on 12.x. Its 12.x build (3.0.3+) works, but a leftover 10.11 build stops the banner from injecting, so update or remove it.\r",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.18.0/Jellyfin.Plugin.JellyFlare-jf12.zip",
+        "timestamp": "2026-11-30T21:17:37"
       }
     ]
   },
