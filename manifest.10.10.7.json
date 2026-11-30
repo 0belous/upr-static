@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 304, Sources: 255.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-11-29T22:22:35.118Z",
+    "overview": "Generated: 2026-11-29T23:22:34.987Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.7",
-        "timestamp": "2026-11-29T22:22:35.118Z"
+        "timestamp": "2026-11-29T23:22:34.987Z"
       }
     ]
   },
@@ -16053,14 +16053,6 @@
         "targetAbi": "10.11.6.0",
         "timestamp": "2026-05-13T21:04:55Z",
         "version": "0.26.15.0"
-      },
-      {
-        "changelog": "## [0.26.14.8] - 2026-05-13\n\n### 🐛 Bug Fixes\n\n- Better error checks for streams\n",
-        "checksum": "24b9db25c01d9e460c1846ccc2550e3f",
-        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.26.14.8/gelato_0.26.14.8.zip",
-        "targetAbi": "10.11.6.0",
-        "timestamp": "2026-05-13T20:57:50Z",
-        "version": "0.26.14.8"
       }
     ]
   },
