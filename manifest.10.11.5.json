@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-11-30T22:09:43.920Z",
+    "overview": "Generated: 2026-11-30T23:09:52.535Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.5",
-        "timestamp": "2026-11-30T22:09:43.920Z"
+        "timestamp": "2026-11-30T23:09:52.535Z"
       }
     ]
   },
@@ -22918,6 +22918,22 @@
     "description": "Display announcement banners at the top of the Jellyfin web UI. Set up rotating messages or a permanent notice with per-entry colours, flexible scheduling, dismiss controls and link support. All configured from the Jellyfin admin dashboard.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/MorganKryze/jellyflare/main/manifest.json  \nGithub: https://github.com/MorganKryze/jellyflare",
     "imageUrl": "https://obelous.dev/plugins/images/JellyFlare.webp",
     "versions": [
+      {
+        "version": "1.18.1.0",
+        "checksum": "6389CD119161F41D4676E17BB5A653A9",
+        "changelog": "- Fix the maintenance overlay not showing on the login page. It now appears before login too, with an \"Administrator sign-in\" button so admins can still reach the login form during maintenance (other users' logins stay refused).\r\n- The banner script is now loaded for every visitor and starts as soon as someone logs in, without a page reload.\r\n\r\nNative builds for Jellyfin 10.11 and 12.x, as in 1.18.0. Your server installs the matching one automatically.\r",
+        "targetAbi": "10.11.10.0",
+        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.18.1/Jellyfin.Plugin.JellyFlare-jf10.11.zip",
+        "timestamp": "2026-11-30T22:41:25"
+      },
+      {
+        "version": "1.18.1.0",
+        "checksum": "5EA7F2E4F20F8DA172ACC345ABA66B4C",
+        "changelog": "- Fix the maintenance overlay not showing on the login page. It now appears before login too, with an \"Administrator sign-in\" button so admins can still reach the login form during maintenance (other users' logins stay refused).\r\n- The banner script is now loaded for every visitor and starts as soon as someone logs in, without a page reload.\r\n\r\nNative builds for Jellyfin 10.11 and 12.x, as in 1.18.0. Your server installs the matching one automatically.\r",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/MorganKryze/JellyFlare/releases/download/v1.18.1/Jellyfin.Plugin.JellyFlare-jf12.zip",
+        "timestamp": "2026-11-30T22:41:25"
+      },
       {
         "version": "1.18.0.0",
         "checksum": "966519663D1870A47D48364695D6016B",
