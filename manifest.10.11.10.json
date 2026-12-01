@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 318, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-01T08:10:17.822Z",
+    "overview": "Generated: 2026-12-01T09:10:36.549Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-01T08:10:17.822Z"
+        "timestamp": "2026-12-01T09:10:36.549Z"
       }
     ]
   },
@@ -10671,6 +10671,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.4.0.0",
+        "changelog": "1.4.0 (Jellyfin 12.2 to 12.4): add your own home sections. \"Add a section\" (Home tab) builds a row entirely to your liking: where its titles come from (the account's ranking, the library's new arrivals, a current TMDb list), movies, series, both or two rows, library titles, titles outside the library or both, filters (genres, excluded genres, libraries, years, rating, countries, original language, studios, people, tags), order (taste, recently added or released, best rated, daily shuffle) and size. The existing rows are preset sections of the same kind, and a priority order decides which section gets a title that would suit several. Every row, For you included, can be switched off: it is no longer offered to Home Screen Sections nor computed. Suggestions (banners such as Media Bar Enhanced) and the movies' Suggestions tab each read the section you choose, or Jellyfin's own answers, with library titles only. Hiding or switching off For you no longer makes the account's best titles vanish from the home screen, and its pinned titles (new episodes, next part of a saga, an arrived request) move to the following rows. Clearer Home tab and \"What Reco+ replaces in Jellyfin\" box; the dashboard menu icon matches the icons around it. Fixes: the option to let titles watched long ago come back in the current lists had no effect; account data files could be written over each other, and a deleted account is now forgotten at once; with exploration settings pushed to their maximums, a full computation's Seerr exploration stops after 8 minutes and carries on at the next one, instead of running for half an hour. Security: the Seerr key and the webhook token are tied to the address they were entered for (an address changed later never receives them), a write failure in the plugin's data folder raises an alert, oversized requests are refused, log masking is hardened. Your settings are kept: the former replacement switches move to the new choices, and without custom sections the home screen is unchanged.",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.4.0.0/RecoPlus_1.4.0.0.zip",
+        "checksum": "2f77b86acdcc60c3a426bb41da63e009",
+        "timestamp": "2026-12-01T08:52:06Z"
+      },
       {
         "version": "1.3.0.0",
         "changelog": "1.3.0 (Jellyfin 12.2 to 12.4): the current lists (Trending, Most popular of all time, New releases) are much more selective. Their minimum votes and ratings now come from a survey of 2,800 titles of TMDb's lists: 300 votes and 6/10 for Trending, 1,000 votes and 6.5/10 for Most popular of all time, 100 votes and 6.5/10 for New releases (20 votes let almost any title through). Trending and Most popular of all time get a minimum rating. A series needs a quarter of the votes, since TMDb counts about four times fewer for series. Upcoming titles, which have neither votes nor rating yet, no longer have a minimum-votes setting that could empty the row. Values still at the old defaults move to the new ones; values you changed stay. Settings page: each current list has its own block (what is read, order, filters), the shared filter rules are explained once, and long ranking factor names no longer spill out of their row.",
@@ -39106,6 +39114,22 @@
     "owner": "Felitendo",
     "category": "Metadata",
     "versions": [
+      {
+        "version": "1.7.5.0",
+        "changelog": "## v1.7.5.0\n### New\n- New optional \"API key\" setting under LRCLIB server. A key from lrclib.net/developers raises the rate limit, so \"Requests per minute\" can go up to 300. -> #65\n- The key is only sent to lrclib.net. If LRCLIB rejects it, the plugin logs a warning and keeps going without it.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Felitendo/jellyfin-plugin-lyrics/releases/download/v1.7.5/lyrics_1.7.5.0_jf10.11.zip",
+        "checksum": "217c2dcf1ca31c71f10ad0f0d91525ef",
+        "timestamp": "2026-12-01T08:12:42Z"
+      },
+      {
+        "version": "1.7.5.0",
+        "changelog": "## v1.7.5.0\n### New\n- New optional \"API key\" setting under LRCLIB server. A key from lrclib.net/developers raises the rate limit, so \"Requests per minute\" can go up to 300. -> #65\n- The key is only sent to lrclib.net. If LRCLIB rejects it, the plugin logs a warning and keeps going without it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Felitendo/jellyfin-plugin-lyrics/releases/download/v1.7.5/lyrics_1.7.5.0_jf12.zip",
+        "checksum": "d00fd9b171d89f0fe6af5b32c706800e",
+        "timestamp": "2026-12-01T08:12:42Z"
+      },
       {
         "version": "1.7.4.0",
         "changelog": "## v1.7.4.0\n### Fixes\n- Rate limit warnings in the log now show the real wait until the next request. Before, they only showed LRCLIB's Retry-After. -> #64",
