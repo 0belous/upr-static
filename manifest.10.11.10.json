@@ -2,8 +2,8 @@
   {
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
-    "description": "Aggregated: 319, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-01T06:09:44.128Z",
+    "description": "Aggregated: 318, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
+    "overview": "Generated: 2026-12-01T07:09:44.050Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-01T06:09:44.128Z"
+        "timestamp": "2026-12-01T07:09:44.050Z"
       }
     ]
   },
@@ -4980,281 +4980,6 @@
         "sourceUrl": "https://repo.jellyfin.org/files/plugin/tvheadend/tvheadend_13.0.0.0.zip",
         "checksum": "3b768d2adae2d0cdf8cbc471b7dbc024",
         "timestamp": "2025-10-20T01:30:26Z"
-      }
-    ]
-  },
-  {
-    "guid": "409ef72d-6014-47fd-8928-ebad581bf81b",
-    "name": "Custom Pages",
-    "overview": "Serve your own pages from Jellyfin.",
-    "description": "Custom Pages serves your own HTML pages at /pages/{slug}. Each page is public or limited to users or administrators.  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-custompages/master/manifest.json  \nGithub: https://github.com/JPKribs/jellyfin-plugin-custompages",
-    "imageUrl": "https://obelous.dev/plugins/images/CustomPages.webp",
-    "owner": "JPKribs",
-    "category": "General",
-    "versions": [
-      {
-        "version": "12.4.4.1",
-        "changelog": "\n## Changed\n- Store activity log entries have a generic name, such as Records added, and an overview that says each fact once, such as Added Holiday photos to queue, naming the administrator who clears a store\n\n## Developer\n- skills/logging.md sets how activity entries and server log lines are written",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.4.1/jellyfin-plugin-custompages-12.4.4.1.zip",
-        "checksum": "97104335bc9289c29fbfb007968001d6",
-        "timestamp": "2026-11-21T05:37:01Z"
-      },
-      {
-        "version": "12.4.4.0",
-        "changelog": "\n## Developer\n- Uses JPKribs.Jellyfin.Base 12.4.3, which writes the labels it fills into its own text in sentence case, such as a screen reader name\n- Sync Branches also runs when the release draft or publish workflow finishes, so the commits they push to master reach unstable at once",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.4.0/jellyfin-plugin-custompages-12.4.4.0.zip",
-        "checksum": "371e382e2f0bbe499400d6bb57074b2c",
-        "timestamp": "2026-11-21T02:15:15Z"
-      },
-      {
-        "version": "12.4.3.0",
-        "changelog": "\n## Added\n- The Pages, Assets, and Stores tabs, the sign in and not found pages, and the server's messages follow the viewer's language, with Jellyfin's own words in every language Jellyfin has\n\n## Changed\n- Every label, button, title, and option is written in sentence case, as Jellyfin writes them, such as Allow system access and Record limit\n- A refused save's reason on the Pages tab comes back in the language the tab is shown in\n- Store activity log entries are written in the server's display language, with names such as 4 records added\n- Buttons, confirm dialogs, the Save bar, and other shared controls use Base's wording, such as Copied on a copy field\n\n## Developer\n- Uses JPKribs.Jellyfin.Base 12.4.0, then 12.4.1, which builds Jellyfin's strings, Base's own strings, and Localization/en-us.json into the plugin and reads the page's language with BaseTranslations.RequestLanguage in place of the local Accept-Language parser\n- The plugin translations route at /pages/plugin/translations answers with { language, strings, casing } for the tabs\n- POST /pages/config/check reads the language from ?language=, the X-Jellyfin-Plugin-Language header, then Accept-Language\n- Localization/casing.json lists the words kept as written, and the build checks every string with Base's JPKT diagnostics\n- Store activity outcomes are built from keys, so their names are translated with their overviews\n- The project is organized into Api, Configuration, Web, Web/Templates, Assets, Models, Services, Tasks, and Utilities, with development tools in tools/",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.3.0/jellyfin-plugin-custompages-12.4.3.0.zip",
-        "checksum": "83b5ca8ea091a5441f2fe5e0be5de8b7",
-        "timestamp": "2026-11-20T20:32:02Z"
-      },
-      {
-        "version": "12.4.2.8",
-        "changelog": "\n## Developer\n- Raises every GitHub Action in the workflows to its latest major version, pinned to a commit digest\n- Builds the docs with Python 3.15 and mkdocs-material 9.8.2\n- Renovate brings every update in one pull request, with Base on its own, and leaves the packages Jellyfin ships to the Jellyfin version",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.8/jellyfin-plugin-custompages-12.4.2.8.zip",
-        "checksum": "47f3b60e80840ee2cc5bf57ed54997c2",
-        "timestamp": "2026-11-19T21:55:59Z"
-      },
-      {
-        "version": "12.4.2.7",
-        "changelog": "\n## Developer\n- Uses JPKribs.Jellyfin.Base 2026.11.21, which keeps a scrolling Data Table's frame in view and an open card's body on the plain surface, with no local code to replace\n- Raises Microsoft.NET.Test.Sdk to 18.12.0\n- Pins every GitHub Action in the workflows to a commit digest",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.7/jellyfin-plugin-custompages-12.4.2.7.zip",
-        "checksum": "ed60e9aec668a30565b7129531824fd8",
-        "timestamp": "2026-11-19T21:01:05Z"
-      },
-      {
-        "version": "12.4.2.6",
-        "changelog": "\n## Developer\n- Uses JPKribs.Jellyfin.Base 2026.11.20, which marks the Routes Repeater with base-repeater-layout-inline in place of inline, with no local stopgap or title text to replace\n- The screenshot kit in tools/screenshots captures every docs screenshot from the repository's files and generic sample data, with no Jellyfin server\n- The docs name the count cards, copy fields, Save Bar, and Clear Password, and the guides carry the lessons from review",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.6/jellyfin-plugin-custompages-12.4.2.6.zip",
-        "checksum": "2289e7352f1b72485be6fc7f1887651e",
-        "timestamp": "2026-11-16T09:23:41Z"
-      },
-      {
-        "version": "12.4.2.5",
-        "changelog": "\n## Changed\n- The count cards on each tab have a color each, such as green for Public and purple for Admin pages\n- Buttons, count cards, image rows, and notices on the dashboard tabs take the JPKribs.Jellyfin.Base 2026.11.19 look\n- The Published and Enabled buttons show their state as filled while on and dimmed while off\n- The Assets tab takes images through a drop zone that also opens a file picker\n- The Stores tab shows a Records bar of how many records a saved store holds out of its Record Limit\n- Dashboard labels and messages are shorter and use Title Case, such as Allow System Access, Writers Edit Own Records, and Notify Administrators\n- Asset visibility reads Anyone, User, and Admin, the same as page visibility\n- Routes are edited in Base's Repeater, which stacks each route's fields on a phone, and Clear Password beside a stored password removes it\n- A page's and a store's URL show in a copy field with a Copy button\n- Open to Writes turns orange while a store takes anonymous writes\n- The sign in, not authorized, and not found cards use Title Case headings\n- Every Save is the same full width Save Bar, with any other actions in a full width row above it\n- A failed save shows its reason, such as the route that needs its password entered again, on the Save Bar\n- Each image row shows its path in a copy field with a Copy button\n\n## Developer\n- Uses JPKribs.Jellyfin.Base 2026.11.19, with its File Picker, Usage Meter, inline Copy Field, and clearable Repeater secrets on the dashboard and AtomicFile for store writes\n- The sign in, not authorized, and not found states of a protected page use the base- classes of Base's status page\n- Adds starthere.md, agent.md, and the guides in skills/",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.5/jellyfin-plugin-custompages-12.4.2.5.zip",
-        "checksum": "9ed25e6bbae1dc466fad8ce689395a0d",
-        "timestamp": "2026-11-16T04:56:47Z"
-      },
-      {
-        "version": "12.4.2.4",
-        "changelog": "\n## Fixed\n- The arrows on collapsible sections are back to their usual size\n\n## Developer\n- Uses JPKribs.Jellyfin.Base 2026.11.13.3",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.4/jellyfin-plugin-custompages-12.4.2.4.zip",
-        "checksum": "94c1f9e852c9168dacd312b391584459",
-        "timestamp": "2026-11-13T19:59:31Z"
-      },
-      {
-        "version": "12.4.2.3",
-        "changelog": "\n## Changed\n- Activity log entries are summed per outcome and share one shape. Store additions and removals are written as one entry each once writes go quiet, such as 4 Records Added, instead of one a minute per store, and clearing a store reads 12 Records Cleared\n\n## Developer\n- Uses JPKribs.Jellyfin.Base 2026.11.13.2",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.3/jellyfin-plugin-custompages-12.4.2.3.zip",
-        "checksum": "34430e78aafb58d34152980d3527d5a1",
-        "timestamp": "2026-11-13T18:57:39Z"
-      },
-      {
-        "version": "12.4.2.2",
-        "changelog": "\n## Changed\n- The code and documentation are cleaned up with no change to what the plugin does\n- Built for Jellyfin 12.4. Servers on an earlier Jellyfin keep the previous release.\n\n## Developer\n- Moved to the Jellyfin 12.4.0 packages and ABI 12.4.0.0, with no code changes needed",
-        "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.4.2.2/jellyfin-plugin-custompages-12.4.2.2.zip",
-        "checksum": "91a9dda06ab7a22ad5064147ef4a1a76",
-        "timestamp": "2026-11-13T08:32:16Z"
-      },
-      {
-        "version": "12.2.2.1",
-        "changelog": "\n## Fixed\n- serverFetch sends the sign-in token when headers are a Headers object or name and value pairs, and leaves the page init untouched\n- A route call with an expired or invalid token answers 401 instead of a server error\n- A restricted page refuses a caller it cannot identify\n- A failed store write leaves no temp file behind, and a store file holding a null entry still loads\n- Uploading assets reports the files that were skipped\n\n## Developer\n- Built with JPKribs.Jellyfin.Base 2026.10.28.",
-        "targetAbi": "12.2.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.2.2.1/jellyfin-plugin-custompages-12.2.2.1.zip",
-        "checksum": "9acda69f3d81b414aedad2fa66799484",
-        "timestamp": "2026-11-09T16:04:15Z"
-      },
-      {
-        "version": "12.2.2.0",
-        "changelog": "\n## Developer\n- Built for Jellyfin 12.2 (target ABI 12.2.0.0). Servers on Jellyfin 12.0 or 12.1 keep the previous release.\n- Updated test dependencies (Microsoft.NET.Test.Sdk 18.11, NSubstitute 6.2, xunit 2.9.3, xunit.runner.visualstudio 4.0.1).",
-        "targetAbi": "12.2.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.2.2.0/jellyfin-plugin-custompages-12.2.2.0.zip",
-        "checksum": "dcf56722d92d17fb2f41ad46229a47a0",
-        "timestamp": "2026-10-19T23:14:19Z"
-      },
-      {
-        "version": "12.2.1.1",
-        "changelog": "\n## Security\n- Server side routes now pass back only safe response headers from their target, so a target can no longer set cookies, CORS, or framing rules on the Jellyfin address.\n- Protected pages now sign in only with this server's saved credentials, and never try tokens saved for other servers.\n- The serverFetch and pageStore helpers now send only this server's saved credentials, never a token saved for another server.\n- Protected pages can no longer read the viewer's saved tokens from the page.\n- Server side route responses that a browser would render as a page, such as HTML, XML or SVG, are now sandboxed, so they cannot run script on the Jellyfin address when opened directly.\n- A route password left untouched is no longer sent to a different host when the route's address changes.\n\n## Fixed\n- A server side route whose target is down or slow now answers 502 or 504 instead of failing with a server error.\n- Server side routes now cap request bodies at 4 MB and target responses at 16 MB.\n- Renaming a page or a route no longer silently erases the route's saved password.\n- When a page save is refused, the Pages tab now shows the reason instead of a generic error.\n- The serverFetch and pageStore helpers now work on servers configured with a base URL.\n- Stores are written as compact JSON and capped at 64 MB of records in total.\n- The store settings now warn that with Scope set to All records, anyone who can read and write may change any record.\n- Clearing a store now writes an activity log entry when the store notifies administrators.\n- A gated image whose name is the start of another image's name no longer corrupts the other image on the page.\n- The store retention task can now be cancelled.\n- The plugin summary now matches across the catalog and the dashboard.\n\n## Developer\n- Updated JPKribs.Jellyfin.Base to 2026.10.19.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.2.1.1/jellyfin-plugin-custompages-12.2.1.1.zip",
-        "checksum": "651924d030c61844c395bc86b33b6477",
-        "timestamp": "2026-10-19T20:15:58Z"
-      },
-      {
-        "version": "12.2.1.0",
-        "changelog": "\n## Developer\n- Updated JPKribs.Jellyfin.Base to 2026.10.16.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.2.1.0/jellyfin-plugin-custompages-12.2.1.0.zip",
-        "checksum": "5e2cad01968c90042afef603b83279ea",
-        "timestamp": "2026-10-16T21:36:56Z"
-      },
-      {
-        "version": "12.0.0.1",
-        "changelog": "## Developer\r\n- Rebuilt for Jellyfin 12.0 on .NET 10, with the target ABI raised to 12.0.0.0\r\n- CI builds, tests, and CodeQL now run on .NET 10",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v12.0.0.1/jellyfin-plugin-custompages-12.0.0.1.zip",
-        "checksum": "24bfe207095bab1b86a0e5fe78864286",
-        "timestamp": "2026-09-08T02:50:49Z"
-      },
-      {
-        "version": "10.11.3.3",
-        "changelog": "Fix 3.2 build issues.",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.3.3/jellyfin-plugin-custompages-10.11.3.3.zip",
-        "checksum": "6e1debd1e82ef18c3a14adc3582c1f40",
-        "timestamp": "2026-09-07T05:32:11Z"
-      },
-      {
-        "version": "10.11.3.1",
-        "changelog": "## Developer\r\n- Server routes moved under the Allow system access toggle, so a page needs one permission instead of two\r\n- Shortened the configuration page help text",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.3.1/jellyfin-plugin-custompages-10.11.3.1.zip",
-        "checksum": "8d7f7fc120fd4836e9b85f243c2a0625",
-        "timestamp": "2026-09-07T02:17:14Z"
-      },
-      {
-        "version": "10.11.3.0",
-        "changelog": "## Features\r\n- Allow local resource calls, so a page can define named server side routes and call them with serverFetch while the server forwards each to its configured target\r\n- Optional per page Allow system access toggle that runs a page without the sandbox, so its scripts can call the Jellyfin API and reach other resources on this origin\r\n- Pages on a signed in tier can now be restricted to named users, defaulting to all users at that tier\r\n\r\n## Developer\r\n- Defining a route also runs its page unsandboxed, since the helper cannot reach the route from an opaque origin\r\n- A route credential stored before encryption existed is upgraded on the next save rather than left in the clear\r\n- Route credentials are encrypted at rest and never sent to a browser, and the configuration page posts back a sentinel so an untouched field keeps the stored value\r\n- Forwarded requests carry the caller's headers minus a deny list, so the viewer's Jellyfin session is never handed to a route target\r\n- Route targets must be absolute http or https URLs fixed in configuration, so a page cannot turn a route into an open proxy\r\n- A restricted page is refused before its body is rendered, so content never reaches a viewer the list does not name\r\n- An allow list is refused on an anonymous page at save time, and fails closed at serve time if the stored list is unusable\r\n- Pages stay sandboxed by default, and an unsandboxed page still reaches the browser HTML encoded inside the wrapper's srcdoc\r\n- Bump base to 2026.07.31",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.3.0/jellyfin-plugin-custompages-10.11.3.0.zip",
-        "checksum": "42813d18505e2ba869523065db4089fd",
-        "timestamp": "2026-09-07T01:38:20Z"
-      },
-      {
-        "version": "10.11.2.2",
-        "changelog": "## Developer\r\n- Serve every page under one Content-Security-Policy so a page behaves the same at any visibility tier\r\n- Allow pages to load external resources and submit forms, which the anonymous tier previously blocked\r\n- Allow pages to be embedded by the Jellyfin origin (frame-ancestors 'self')\r\n- Serve page HTML as UTF-8 so single-file documents without a charset meta tag render correctly\r\n- Sign in correctly when the web client is signed in to more than one server\r\n- Reject unknown visibility tiers and malformed asset content types when configuration is saved\r\n- Key the decoded asset cache to the asset itself, closing a stale-bytes window around a save\r\n- Keep unsaved page edits when switching pages in the dashboard\r\n- Declare targetAbi 10.11.10.0 to match the Jellyfin packages the plugin is compiled against",
-        "targetAbi": "10.11.10.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.2.2/jellyfin-plugin-custompages-10.11.2.2.zip",
-        "checksum": "1c906e8c6d314aadf25f824ab8d19822",
-        "timestamp": "2026-07-31T22:09:55Z"
-      },
-      {
-        "version": "10.11.2.1",
-        "changelog": "## Developer\r\n- Bump Base to 2026.7.12",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.2.1/jellyfin-plugin-custompages-10.11.2.1.zip",
-        "checksum": "dacc537c783fa1976468c64262d60632",
-        "timestamp": "2026-07-11T23:31:40Z"
-      },
-      {
-        "version": "10.11.2.0",
-        "changelog": "## Features\r\n- Permission gate assets\r\n- Documenation on calling a gated asset\r\n\r\n## Fixes\r\n- Enforce asset size cap",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.2.0/jellyfin-plugin-custompages-10.11.2.0.zip",
-        "checksum": "2506e4b39fb5d94525a42413dad65ce1",
-        "timestamp": "2026-06-10T15:27:04Z"
-      },
-      {
-        "version": "10.11.1.11",
-        "changelog": "## Developer\r\n- File cleanup",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.11/jellyfin-plugin-custompages-10.11.1.11.zip",
-        "checksum": "ec600340c283c1d6b04622dc446d1479",
-        "timestamp": "2026-06-08T23:43:40Z"
-      },
-      {
-        "version": "10.11.1.10",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.23",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.10/jellyfin-plugin-custompages-10.11.1.10.zip",
-        "checksum": "a56da37723a344c5dfb32b3e74c7ab13",
-        "timestamp": "2026-06-08T23:04:45Z"
-      },
-      {
-        "version": "10.11.1.9",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.20\r\n\r\n## Fixes\r\n- Fix CSP issues for JS on Public Pages",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.9/jellyfin-plugin-custompages-10.11.1.9.zip",
-        "checksum": "3556b43da72915dac9e47255ef621c6e",
-        "timestamp": "2026-06-08T02:41:14Z"
-      },
-      {
-        "version": "10.11.1.8",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.19",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.8/jellyfin-plugin-custompages-10.11.1.8.zip",
-        "checksum": "bfe9ca30b73e9bd1dfd14717027a41ea",
-        "timestamp": "2026-06-08T00:26:02Z"
-      },
-      {
-        "version": "10.11.1.7",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.15",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.7/jellyfin-plugin-custompages-10.11.1.7.zip",
-        "checksum": "083f40c85af9a2da2095342ba4c455c3",
-        "timestamp": "2026-06-06T22:15:58Z"
-      },
-      {
-        "version": "10.11.1.6",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.14",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.6/jellyfin-plugin-custompages-10.11.1.6.zip",
-        "checksum": "2b6c29f7c290ab82d2c83e6dd9028227",
-        "timestamp": "2026-06-06T21:23:44Z"
-      },
-      {
-        "version": "10.11.1.5",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.13",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.5/jellyfin-plugin-custompages-10.11.1.5.zip",
-        "checksum": "5f2953afee7ac2516f9d6d187e326d96",
-        "timestamp": "2026-06-06T11:04:00Z"
-      },
-      {
-        "version": "10.11.1.4",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.11\r\n- Favicon changes for rendering",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.4/jellyfin-plugin-custompages-10.11.1.4.zip",
-        "checksum": "80385c2a3d86bd4c9f843c7c72f817ae",
-        "timestamp": "2026-06-06T09:56:24Z"
-      },
-      {
-        "version": "10.11.1.3",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.9\r\n- Use inhertance instead of recreating shared elements\r\n- Use the shared modal for unavailable pages",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.3/jellyfin-plugin-custompages-10.11.1.3.zip",
-        "checksum": "2bd6dfcba8581cf9e307a02c13c7550e",
-        "timestamp": "2026-06-06T08:14:36Z"
-      },
-      {
-        "version": "10.11.1.2",
-        "changelog": "## Developer\r\n- Bump to base 2026.6.7",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.2/jellyfin-plugin-custompages-10.11.1.2.zip",
-        "checksum": "00d5cf2bfd2b75b2438e9ef366936c52",
-        "timestamp": "2026-06-06T02:51:58Z"
-      },
-      {
-        "version": "10.11.1.1",
-        "changelog": "## Developer\r\n- Cleanup CSS and JS\r\n- Standardize layouts with other projects\r\n\r\n## Features\r\n- Add metrics using stat cards",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.1/jellyfin-plugin-custompages-10.11.1.1.zip",
-        "checksum": "97a5c746020e5067ab78693a052fce1a",
-        "timestamp": "2026-06-06T01:21:49Z"
-      },
-      {
-        "version": "10.11.1.0",
-        "changelog": "## Initial Release\r\n\r\nThis creates the project. This is a fairly small plugin that uses the existing  items that already exist and are usable from a plugin layout to allow hosting custom pages. This enables you to host a page that you want users to have for reference while also keeping them permission gated behind .",
-        "targetAbi": "10.11.9.0",
-        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-custompages/releases/download/v10.11.1.0/jellyfin-plugin-custompages-10.11.1.0.zip",
-        "checksum": "7751bf110815a8727c1109fa16f171d5",
-        "timestamp": "2026-06-04T23:21:13Z"
       }
     ]
   },
@@ -27742,6 +27467,14 @@
     "owner": "JPKribs",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "12.4.9.0",
+        "changelog": "\n## Added\n- Move to Bract in Settings exports the settings, designs, logo designs, and profiles as one file that Bract imports\n- The docs say how to move to Bract, the Siphonophore plugin that carries Artwork Generator forward",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-artworkgenerator/releases/download/v12.4.9.0/jellyfin-plugin-artworkgenerator-12.4.9.0.zip",
+        "checksum": "9acb0626b777d7a07b9b665d3c7d486a",
+        "timestamp": "2026-12-01T06:53:33Z"
+      },
       {
         "version": "12.4.8.1",
         "changelog": "\n## Changed\n- The server log stays quieter, with per item steps such as frame extraction retries and backdrop fallbacks written at Debug\n\n## Developer\n- skills/logging.md sets how activity entries and server log lines are written",
