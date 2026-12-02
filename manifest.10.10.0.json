@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-02T02:09:44.336Z",
+    "overview": "Generated: 2026-12-02T03:09:44.240Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.0",
-        "timestamp": "2026-12-02T02:09:44.336Z"
+        "timestamp": "2026-12-02T03:09:44.240Z"
       }
     ]
   },
@@ -25617,7 +25617,7 @@
   {
     "guid": "b8715e44-6b77-4c88-9c74-2b6f4c7b9a1e",
     "name": "Artwork Generator",
-    "description": "Artwork Generator draws posters, thumbs, backdrops, and text logos from frames of your own video, through designs you control.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-artworkgenerator/master/manifest.json  \nGithub: https://github.com/JPKribs/jellyfin-plugin-artworkgenerator",
+    "description": "Artwork Generator draws posters, thumbs, backdrops, and text logos from frames of your own video, through designs you control. It continues as Bract, which installs from https://repo.siphonophore.org/stable.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-artworkgenerator/master/manifest.json  \nGithub: https://github.com/JPKribs/jellyfin-plugin-artworkgenerator",
     "overview": "Generate artwork from your own video.",
     "imageUrl": "https://obelous.dev/plugins/images/ArtworkGenerator.webp",
     "owner": "JPKribs",

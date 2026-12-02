@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 305, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-02T02:09:44.336Z",
+    "overview": "Generated: 2026-12-02T03:09:44.240Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.2.0",
-        "timestamp": "2026-12-02T02:09:44.336Z"
+        "timestamp": "2026-12-02T03:09:44.240Z"
       }
     ]
   },
@@ -13655,12 +13655,20 @@
   {
     "guid": "b8715e44-6b77-4c88-9c74-2b6f4c7b9a1e",
     "name": "Artwork Generator",
-    "description": "Artwork Generator draws posters, thumbs, backdrops, and text logos from frames of your own video, through designs you control.  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-artworkgenerator/master/manifest.json  \nGithub: https://github.com/JPKribs/jellyfin-plugin-artworkgenerator",
+    "description": "Artwork Generator draws posters, thumbs, backdrops, and text logos from frames of your own video, through designs you control. It continues as Bract, which installs from https://repo.siphonophore.org/stable.  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/JPKribs/jellyfin-plugin-artworkgenerator/master/manifest.json  \nGithub: https://github.com/JPKribs/jellyfin-plugin-artworkgenerator",
     "overview": "Generate artwork from your own video.",
     "imageUrl": "https://obelous.dev/plugins/images/ArtworkGenerator.webp",
     "owner": "JPKribs",
     "category": "MoviesAndShows",
     "versions": [
+      {
+        "version": "12.4.9.1",
+        "changelog": "\n## Changed\n- Move to Bract in Settings names the repository Bract installs from\n- The catalog description says Artwork Generator continues as Bract",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-artworkgenerator/releases/download/v12.4.9.1/jellyfin-plugin-artworkgenerator-12.4.9.1.zip",
+        "checksum": "767f12f4aa402f1580ceddbcb130d2a6",
+        "timestamp": "2026-12-02T02:38:08Z"
+      },
       {
         "version": "12.4.9.0",
         "changelog": "\n## Added\n- Move to Bract in Settings exports the settings, designs, logo designs, and profiles as one file that Bract imports\n- The docs say how to move to Bract, the Siphonophore plugin that carries Artwork Generator forward",
@@ -18893,6 +18901,14 @@
     "category": "Anime",
     "imageUrl": "https://obelous.dev/plugins/images/MyAnimeList.webp",
     "versions": [
+      {
+        "version": "12.4.2.0",
+        "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.2.0",
+        "targetAbi": "12.4.0",
+        "sourceUrl": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/download/v12.4.2.0/myanimelist_12.4.2.0.zip",
+        "checksum": "27fe306f87af58eba624043603af1ef2",
+        "timestamp": "2026-12-02T02:37:35Z"
+      },
       {
         "version": "12.4.1.2",
         "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.1.2",
