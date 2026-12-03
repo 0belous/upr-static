@@ -2,8 +2,8 @@
   {
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
-    "description": "Aggregated: 332, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-03T16:09:45.796Z",
+    "description": "Aggregated: 331, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
+    "overview": "Generated: 2026-12-03T17:09:46.010Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-03T16:09:45.796Z"
+        "timestamp": "2026-12-03T17:09:46.010Z"
       }
     ]
   },
@@ -10849,105 +10849,6 @@
         "sourceUrl": "https://repo.xkrivo.net/jellyfin/listenbrainz/listenbrainz_2.3.0.0.zip",
         "checksum": "27ff3ac6cfbb6f6a5877c241bbdf96a2",
         "timestamp": "2023-05-12T09:31:30Z"
-      }
-    ]
-  },
-  {
-    "guid": "5a8b0f1e-7c3d-4e2a-9b6f-1d4c8e9a2f70",
-    "name": "Shoalcade",
-    "description": "Shoalcade for Jellyfin: play your own games on your Android phone (offline) and in the browser, with every save kept safe on your Jellyfin server.  \n  \nUniversal Repo \nSource: https://raw.githubusercontent.com/BBBannon/Shoalcade/main/manifest.json  \nGithub: https://github.com/BBBannon/Shoalcade",
-    "overview": "Your own game library in Jellyfin: phone app, browser player, safe saves",
-    "owner": "BBBannon",
-    "category": "General",
-    "imageUrl": "https://obelous.dev/plugins/images/Shoalcade.webp",
-    "versions": [
-      {
-        "version": "0.14.0.0",
-        "changelog": "s0.14: Add game: admins can upload a game file from the phone or Windows app into the right console folder, and Jellyfin scans it in (switch it on in the plugin settings). A transfers button shows every download and upload. Phone and Windows apps 0.17.0.",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.14.0/Shoalcade_s0.14.zip",
-        "checksum": "f737aeb20f4d7ad0bd943c54b1f9d9ac",
-        "timestamp": "2026-11-10T11:02:16Z"
-      },
-      {
-        "version": "0.13.0.0",
-        "changelog": "s0.13: Xbox 360 in the Windows app: your own discs, saves shared through Jellyfin. Phone app 0.16.0 and Windows app 0.16.0.",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.13.0/Shoalcade_s0.13.zip",
-        "checksum": "952b2da74a4ba45f20386ced3bf92ad6",
-        "timestamp": "2026-11-07T12:02:21Z"
-      },
-      {
-        "version": "0.12.0.0",
-        "changelog": "s0.12: Continue card at the top of your games, controller shortcuts (hold Select + R1, L1, R2, L2), a controller rumble switch, Smooth picture on the phone, permanent Discord link. Phone and Windows apps 0.15.0.",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.12.0/Shoalcade_s0.12.zip",
-        "checksum": "bce012db0cb141d538b7cbd0346de9a8",
-        "timestamp": "2026-11-04T10:15:52Z"
-      },
-      {
-        "version": "0.11.1.0",
-        "changelog": "s0.11.1: GameCube, Wii and PS2 snapshots from the Windows app are kept on Jellyfin. Windows app: GameCube and Wii games no longer go black or flicker, PS2 games close cleanly, an Automatic snapshot switch, console-coloured icons. Phone app 0.14.1: delete a snapshot.",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.11.1/Shoalcade_s0.11.1.zip",
-        "checksum": "dc08ab4c848447373801f34d63ff1453",
-        "timestamp": "2026-11-02T20:32:40Z"
-      },
-      {
-        "version": "0.11.0.0",
-        "changelog": "Shoalcade v0.11.0: GameCube, Wii and PS2 in the Windows app; games on more than one disc are one game (old disc saves move across by themselves); the Windows app looks like the plugin; GBA cheats typed without a space work; safer browser player; accessibility fixes",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.11.0/Shoalcade_s0.11.zip",
-        "checksum": "be1b20bc2c23822598697e64315f3a71",
-        "timestamp": "2026-11-02T09:25:29Z"
-      },
-      {
-        "version": "0.10.0.0",
-        "changelog": "Shoalcade v0.10.0: the first Windows app, internet link play, Celio Link (opt-in), fast-forward, screenshots, play time, search and filters, automatic save upload; the plugin now accepts saves from the Windows app",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.10.0/Shoalcade_s0.10.zip",
-        "checksum": "8664456da5092f84a4736f157d482b68",
-        "timestamp": "2026-11-01T13:27:51Z"
-      },
-      {
-        "version": "0.9.0.0",
-        "changelog": "s0.9 - Nintendo 3DS in the phone app (app 0.12.0), favourites, download all your saves, delete all saves of a removed game (kept hidden 7 days), update banner in the app. Release notes: https://github.com/BBBannon/Shoalcade/releases/tag/v0.9.0",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.9.0/Shoalcade_s0.9.zip",
-        "checksum": "07f12f8219ef471db0512ef3bd989d35",
-        "timestamp": "2026-10-31T09:07:27Z"
-      },
-      {
-        "version": "0.7.0.0",
-        "changelog": "s0.7 - RPG Maker removed; loading bar, Nintendo/Sony console bar, Mute and download message fixes (browser + phone app 0.10.0). Release notes: https://github.com/BBBannon/Shoalcade/releases/tag/v0.7.0",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.7.0/Shoalcade_s0.7.zip",
-        "checksum": "39240b3fd70bcf3e0cb87a6c7185400e",
-        "timestamp": "2026-10-30T07:44:19Z"
-      },
-      {
-        "version": "0.5.0.0",
-        "changelog": "s0.5 - Nintendo 64 games (browser + phone app 0.8.0). Release notes: https://github.com/BBBannon/Shoalcade/releases/tag/v0.5.0",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.5.0/Shoalcade_s0.5.zip",
-        "checksum": "b3381da40455cb12ccfa3730be95024d",
-        "timestamp": "2026-10-29T07:18:16Z"
-      },
-      {
-        "version": "0.4.0.0",
-        "changelog": "s0.4 - ROM patcher page and cheats (browser + phone app 0.7.0). Release notes: https://github.com/BBBannon/Shoalcade/releases/tag/v0.4.0",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.4.0/Shoalcade_s0.4.zip",
-        "checksum": "ddbbca808c624ffe02f14ede99a6d28a",
-        "timestamp": "2026-10-28T15:31:25Z"
-      },
-      {
-        "version": "0.3.0.0",
-        "changelog": "s0.3 - first public release. Release notes: https://github.com/BBBannon/Shoalcade/releases/tag/v0.3.0",
-        "targetAbi": "12.3.0.0",
-        "sourceUrl": "https://github.com/BBBannon/Shoalcade/releases/download/v0.3.0/Shoalcade_s0.3.zip",
-        "checksum": "b5c83559563759a863d7b59b0af4cd41",
-        "timestamp": "2026-10-28T12:13:07Z"
       }
     ]
   },
