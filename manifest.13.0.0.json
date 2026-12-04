@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 214, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-03T23:09:46.124Z",
+    "overview": "Generated: 2026-12-04T00:09:45.603Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2026-12-03T23:09:46.124Z"
+        "timestamp": "2026-12-04T00:09:45.603Z"
       }
     ]
   },
@@ -4796,6 +4796,24 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyBridge.webp",
     "repositoryUrl": "https://github.com/kinggeorges12/JellyBridge",
     "versions": [
+      {
+        "targetAbi": "12.0.0",
+        "sourceUrl": "https://github.com/kinggeorges12/JellyBridge/releases/download/v5.3/JellyBridge-5.3.12.0.zip",
+        "timestamp": "2026-12-03T23:55:30.043Z",
+        "checksum": "3F12FB3DBC52CAD427EE0743BCCB3563",
+        "dependencies": [],
+        "version": "5.3.12.0",
+        "changelog": "Jellyfin 12.0.0: JellyBridge v5.3 - New features by @Krylik thanks to guidance from @fallenbagel (and the Seerr team): User requests for favorites now process correctly through the approve requests feature, along with blocklists. Remember to upgrade your Jellyseerr instances, as the Docker image kinggeorges12/jellyseerr is DEPRECATED."
+      },
+      {
+        "targetAbi": "12.0.0",
+        "sourceUrl": "https://github.com/kinggeorges12/JellyBridge/releases/download/v5.3/JellyBridge-5.3.12.0.zip",
+        "timestamp": "2026-12-03T23:55:05.146Z",
+        "checksum": "E34A9E3B5C0BECC82FD96224F02F62C9",
+        "dependencies": [],
+        "version": "5.3.12.0",
+        "changelog": "Jellyfin 12.0.0: JellyBridge v5.3 - New features by @Krylik thanks to guidance from @fallenbagel (and the Seerr team): User requests for favorites now process correctly through the approve requests feature, along with blocklists. Remember to upgrade your Jellyseerr instances, as the Docker image kinggeorges12/jellyseerr is DEPRECATED."
+      },
       {
         "dependencies": [],
         "version": "5.2.12.0",
