@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-04T20:09:46.855Z",
+    "overview": "Generated: 2026-12-04T21:09:46.787Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.7",
-        "timestamp": "2026-12-04T20:09:46.855Z"
+        "timestamp": "2026-12-04T21:09:46.787Z"
       }
     ]
   },
@@ -10620,6 +10620,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.6.0.0",
+        "changelog": "1.6.0 (Jellyfin 12.2 to 12.4): clearer section cards and settings, edit several sections at once, better current lists. Each section card groups its settings in titled frames (source, movies or series, display, order, filters, titles outside the library), with the top-of-list composition, anchoring, years and rating, TMDb thresholds and each filter's include and exclude fields in their own frame; an opened card says how many more settings the advanced and expert levels show, with a link to show them. \"Edit several sections\" lets you tick sections and change what they share at once: common values are shown, different ones are marked, only what you touch is applied, and filters add or remove values without erasing the others. \"Add a section\" starts from a blank template too. Every box folds by its title. Ignored accounts and the accounts' country are chosen by name in a type-and-Enter field, on the settings page and on each user's page; single-country settings are dropdowns. The \"essential\" level is now \"basic\", help texts say the effect first, and labels on two or three lines no longer overlap. Current lists: Trending keeps what people actually watch (TMDb popularity 25 and rating 6, no vote minimum; measured against the box office, 9 of 11 hits instead of 6), Upcoming shows more of the most anticipated titles, and a title not released yet only appears in Upcoming (a 2027 film could lead Trending). Security: every data file the plugin reads is size-bounded, including Home Screen Sections' file. Your settings are kept; Trending and Upcoming thresholds still at the old defaults move to the new ones, values you changed stay. Going back to 1.5.0 keeps your settings.",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.6.0.0/RecoPlus_1.6.0.0.zip",
+        "checksum": "9fbee987e04d1dd5b5a73e0dd3bc029d",
+        "timestamp": "2026-12-04T20:37:14Z"
+      },
       {
         "version": "1.5.0.0",
         "changelog": "1.5.0 (Jellyfin 12.2 to 12.4): every home row is now an ordinary section. The Home tab shows one card per section, folded on one summary line and opened with a click; the order of the cards is the priority order. The rows Reco+ creates by default can be switched off, edited, duplicated, deleted and added back from a template, like any section you add. Every section offers the same settings: its source (the account's ranking, the library's new arrivals, a current TMDb list) with the settings of that source, movies, series, both or two rows, filters that include or exclude genres, tags, people, studios, countries, languages and libraries (one field per filter: type, press Enter), years and rating, separate minimum TMDb votes for movies and for series, order, share of taste and daily renewal, library titles, titles outside the library or both with their mixing, size, and whether it may repeat titles already shown higher up. \"Because you liked …\" is no longer a special row: any section can be anchored on a liked title. At the top of the Home tab, each use of Jellyfin that Reco+ fills (suggestions read by banners such as Media Bar Enhanced, the movies' Suggestions tab, \"More like this\") has its own card and settings, and a box holds what applies to every section, including genres and tags excluded everywhere (now also in \"More like this\"). The Lists tab is gone: everything is in the Home tab. Clearer settings page across every tab: shares are set with sliders showing their value, every dropdown has a visible label, account lists are sorted, each engine factor has its own settings right under it (\"seen together\" can be switched off where its settings are), developer mode moves to a Diagnostics box on the Status tab, and the page uses the Jellyfin theme's colours. The dashboard menu entry uses Jellyfin's own icon. Fixes: deleting a section placed second could leave Home Screen Sections showing an empty home; the current lists status said \"Seerr unavailable\" when Seerr was simply turned off. Your settings are kept and your home screen is unchanged after the update. Going back to an earlier version keeps your settings, except the home rows, which it shows with its own defaults. The catalogue now lists the grouped releases from 1.1.0 on; the 1.0.x development builds remain on GitHub.",
