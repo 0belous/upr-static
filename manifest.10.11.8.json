@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-04T19:09:46.464Z",
+    "overview": "Generated: 2026-12-04T20:09:46.855Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-04T19:09:46.464Z"
+        "timestamp": "2026-12-04T20:09:46.855Z"
       }
     ]
   },
@@ -19336,6 +19336,14 @@
     "owner": "jyourstone",
     "imageUrl": "https://obelous.dev/plugins/images/SmartLists.webp",
     "versions": [
+      {
+        "version": "12.3.1.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/jyourstone/jellyfin-smartlists-plugin/releases/download/v12.3.1.0/Jellyfin.Plugin.SmartLists_v12.3.1.0_12.0.0.0.zip",
+        "checksum": "13D00BBC674FEFCBB992AC694C1537C4",
+        "changelog": "Features:\n- Least Recently Watched Round Robin can now be given a starting order: a sort added after it decides the order of the shows it leaves tied, most often shows nobody has watched yet.\n- Genres rules have a new option for music, \"Only check album genres\". It matches on the album's genres alone, so a track is no longer picked up because of its artist's genres.\n\nBug Fixes:\n- Round Robin Descending combined with another sort played the whole list backwards, last episodes first. It now plays the same order with or without additional sorts.\n- Max Items on a rule group, combined with a Similarity sort, kept the first matches found instead of the most similar ones.\n- Sorting Manage Lists by Sort Title now gives the same order as Jellyfin's own playlist and collection pages. Lists sharing a Sort Title, names starting with \"The\" and names with numbers were out of place.\n\nFull changelog: https://jellyfin-smartlists-plugin.dinsten.se/changelog/stable/",
+        "timestamp": "2026-12-04"
+      },
       {
         "version": "12.2.1.0",
         "targetAbi": "12.0.0.0",
