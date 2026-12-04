@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 304, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-04T21:09:46.787Z",
+    "overview": "Generated: 2026-12-04T22:09:46.447Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.2.0",
-        "timestamp": "2026-12-04T21:09:46.787Z"
+        "timestamp": "2026-12-04T22:09:46.447Z"
       }
     ]
   },
@@ -5829,6 +5829,22 @@
     "category": "Administration",
     "imageUrl": "https://obelous.dev/plugins/images/AutheliaAuthentication.webp",
     "versions": [
+      {
+        "version": "1.0.19.1204",
+        "changelog": "### Added\n- Jellyfin 10.11 is supported again. Every release is now built once per range of Jellyfin versions:\n  10.11, 12.0 to 12.3, and 12.4 and newer, and Jellyfin installs the build that matches it",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/nikarh/jellyfin-plugin-authelia/releases/download/1.0.19/authelia-authentication_1.0.19.1204.zip",
+        "checksum": "80e5c848180fa628fef8a15f0ec64726",
+        "timestamp": "2026-12-04T21:22:03Z"
+      },
+      {
+        "version": "1.0.19.1200",
+        "changelog": "### Added\n- Jellyfin 10.11 is supported again. Every release is now built once per range of Jellyfin versions:\n  10.11, 12.0 to 12.3, and 12.4 and newer, and Jellyfin installs the build that matches it",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/nikarh/jellyfin-plugin-authelia/releases/download/1.0.19/authelia-authentication_1.0.19.1200.zip",
+        "checksum": "85e217068037a0d2b1cd6ddb3da96063",
+        "timestamp": "2026-12-04T21:22:00Z"
+      },
       {
         "version": "1.0.18.0",
         "changelog": "### Fixed\n- TLS settings: the Authelia server certificate is now always validated against the server hostname,\n  and the default system validation is used when no custom root CA is configured",
