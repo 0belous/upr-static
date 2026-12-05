@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-05T17:09:47.182Z",
+    "overview": "Generated: 2026-12-05T18:09:47.027Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.7",
-        "timestamp": "2026-12-05T17:09:47.182Z"
+        "timestamp": "2026-12-05T18:09:47.027Z"
       }
     ]
   },
@@ -5649,6 +5649,14 @@
     "overview": "Exposes an OpenSubsonic-compatible REST API at /rest/* so that Subsonic clients can browse and stream your Jellyfin music library.",
     "owner": "williamkray",
     "versions": [
+      {
+        "checksum": "278694c55a362818a733d9930ddbdeae",
+        "changelog": "f7741d9 release: bump to v10.11.6.2\nf80881a feat: share page player pins to the top as a mini player when scrolled (resolves #10)\n6912408 fix: getRandomSongs ignored genre/fromYear/toYear filters\n0811ce2 release: update manifest for v10.11.6.1 [skip ci]",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/williamkray/subfin-plugin/releases/download/v10.11.6.2/jellyfin-plugin-subfin_10.11.6.2.zip",
+        "timestamp": "2026-12-05T17:57:58Z",
+        "version": "10.11.6.2"
+      },
       {
         "checksum": "654ca616bd3afbf7cddaa8edb162dd6d",
         "changelog": "96577be release: bump to v10.11.6.1\n44fa807 fix: m4a/mp4 songs reported a format list as their suffix (resolves #8) (#9)\ndde483b release: update manifest for v10.11.6.0 [skip ci]",
