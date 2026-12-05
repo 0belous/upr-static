@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-05T06:09:46.553Z",
+    "overview": "Generated: 2026-12-05T07:09:47.061Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.11",
-        "timestamp": "2026-12-05T06:09:46.553Z"
+        "timestamp": "2026-12-05T07:09:47.061Z"
       }
     ]
   },
@@ -18307,12 +18307,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
-        "version": "0.9.6",
+        "version": "0.9.6.0",
         "changelog": "Arcade and DOS virtual controls, Automatic translation, Save Slot Sharing, Quantum Safe Encryption, Game Trailers.",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.6/JellyEmu_0.9.6.0.zip",
-        "checksum": "51af12b318a3b8e1e96006b52658eb8d",
-        "timestamp": "2026-12-04T17:00:00Z",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.6.0/JellyEmu_0.9.6.0.zip",
+        "checksum": "bd609c7c15101dd87fdf996a854a08e0",
+        "timestamp": "2026-12-05T01:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
