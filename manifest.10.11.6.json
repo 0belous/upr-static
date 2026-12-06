@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-06T05:09:48.752Z",
+    "overview": "Generated: 2026-12-06T06:09:47.672Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.6",
-        "timestamp": "2026-12-06T05:09:48.752Z"
+        "timestamp": "2026-12-06T06:09:47.672Z"
       }
     ]
   },
@@ -39258,6 +39258,22 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/JavaScriptInjector.webp",
     "versions": [
+      {
+        "changelog": "**Build for Jellyfin 12.**\n\n- Isolate inline scripts and escape script names in generated JS\n - Keep emoji and other non-BMP characters when sanitizing for XML\n - Report injected-script syntax errors against the script's name\n - Use the browser's parser for script syntax checks on the config page",
+        "targetAbi": "12.0.0.0",
+        "version": "4.2.0.0",
+        "sourceUrl": "https://github.com/n00bcodr/Jellyfin-JavaScript-Injector/releases/download/4.2.0.0/Jellyfin.Plugin.JavaScriptInjector_12.0.0.zip",
+        "checksum": "CF4143207E0245FC877F1C431797B967",
+        "timestamp": "2026-12-06T05:49:34"
+      },
+      {
+        "changelog": "**Build for Jellyfin 10.11.** On Jellyfin 12 the catalog installs the Jellyfin 12 build of this version automatically.\n\n- Isolate inline scripts and escape script names in generated JS\n - Keep emoji and other non-BMP characters when sanitizing for XML\n - Report injected-script syntax errors against the script's name\n - Use the browser's parser for script syntax checks on the config page",
+        "targetAbi": "10.11.0.0",
+        "version": "4.2.0.0",
+        "sourceUrl": "https://github.com/n00bcodr/Jellyfin-JavaScript-Injector/releases/download/4.2.0.0/Jellyfin.Plugin.JavaScriptInjector_10.11.0.zip",
+        "checksum": "8E732D09CEF92440A68B4C551B4E6223",
+        "timestamp": "2026-12-06T05:49:32"
+      },
       {
         "changelog": "**Build for Jellyfin 12.**\n\n- Make config page save button floating with unsaved-changes state\n - Add module and external URL support for scripts\n - Update README for unified manifest and module/external scripts",
         "targetAbi": "12.0.0.0",
