@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 304, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-06T18:09:47.932Z",
+    "overview": "Generated: 2026-12-06T19:09:48.413Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0",
-        "timestamp": "2026-12-06T18:09:47.932Z"
+        "timestamp": "2026-12-06T19:09:48.413Z"
       }
     ]
   },
@@ -9314,23 +9314,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
-        "version": "0.9.7.1",
-        "changelog": "Minor fix for loading wrong emulation platform for love and flash.",
+        "version": "0.9.7.4",
+        "changelog": "Fixes for mobile, ui and other changes and improvements.",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.1/JellyEmu_0.9.7.1.zip",
-        "checksum": "210e6b7d87c4cb8a729b0594881fc8fd",
-        "timestamp": "2026-12-05T22:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.9.7.0",
-        "changelog": "Retro achievement support! and a lot of major fixes, some optimization.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.0/JellyEmu_0.9.7.0.zip",
-        "checksum": "a43e2b3f0b148b11cda52b466dfba448",
-        "timestamp": "2026-12-05T21:00:00Z",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.4/JellyEmu_0.9.7.4.zip",
+        "checksum": "b0d37d588a85f9fd71861dabcbcef9ea",
+        "timestamp": "2026-12-06T12:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
