@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 214, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-06T12:09:48.160Z",
+    "overview": "Generated: 2026-12-06T13:09:47.705Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2026-12-06T12:09:48.160Z"
+        "timestamp": "2026-12-06T13:09:47.705Z"
       }
     ]
   },
@@ -866,6 +866,14 @@
     "category": "Metadata",
     "imageUrl": "https://obelous.dev/plugins/images/AnimeClickMetadata.webp",
     "versions": [
+      {
+        "version": "1.9.0.0",
+        "changelog": "Modalità senza AnimeClick: finché il sito blocca le richieste, il plugin completa le opere con TMDB, TheTVDB e AniList e traduce in italiano con l'AI. Fino a tre AI di riserva, provate in ordine quando il servizio principale rifiuta la chiave, esaurisce la quota o non risponde, ognuna con la sua pausa e con le traduzioni condivise. AniList porta trama e tag da tradurre e generi con nomi italiani fissi; paesi di produzione in italiano. Nuovo passo del setup «Senza AnimeClick». Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/jellyfin-plugin-animeclick/releases/download/v1.9.0.0/AnimeClick.Plugin.zip",
+        "checksum": "1E6CBB061920C6E039B2E8D89CDD1C3A",
+        "timestamp": "2026-12-06T12:50:05Z"
+      },
       {
         "version": "1.8.0.0",
         "changelog": "AnimeClick blocca le richieste automatiche con una verifica anti-bot di Cloudflare (HTTP 403): il plugin la riconosce, sospende le richieste e riprova da solo, usa le schede, gli elenchi episodi e le ricerche già letti anche se scaduti, non segna più le trame come «senza fonte» durante il blocco e mostra lo stato di AnimeClick in Inizio e Fonti con una verifica manuale. Ricerca più precisa per sequel («Season 2», «3rd Season», «IV»), vocali lunghe giapponesi e titoli come «22/7»; niente più data di uscita fittizia al 1° gennaio. Meno richieste ad AnimeClick e meno letture della libreria; cache che si ripulisce da sola. Lo sblocco tocca solo l'elemento scelto: stagioni ed episodi bloccati a mano restano protetti. Correzioni per lo sblocco dei titoli, il cast parziale, TheTVDB, AniList, le traduzioni AI troncate e il dataset della comunità; rimossi endpoint, impostazioni, JavaScript e CSS inutilizzati. Richiede Jellyfin 12.0 o successivo.",
@@ -3970,6 +3978,14 @@
     "owner": "Gladtbam",
     "imageUrl": "https://obelous.dev/plugins/images/ASSSubsetter.webp",
     "versions": [
+      {
+        "version": "4.3.0.0",
+        "changelog": "https://github.com/Gladtbam/jellyfin-plugin-ass-subsetter/compare/v4.2.0.0...v4.3.0.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Gladtbam/jellyfin-plugin-ass-subsetter/releases/download/v4.3.0.0/Jellyfin.Plugin.AssSubsetter_4.3.0.0.zip",
+        "checksum": "a80e20d040a19c3aaa2a20ef1c515a15",
+        "timestamp": "2026-12-06T12:28:56Z"
+      },
       {
         "version": "4.2.0.0",
         "changelog": "feat: 支持配置库存扫描并发\n\nperf: 并行执行库存扫描和发布校验\n\nperf: 按需计算字体字形指纹\n\nperf: 库存扫描只计算严格指纹\n\nfeat: 支持配置字体深度分析并发\n\nperf: 有界并行分析不同内容的字体\n\nperf: 在计划任务中复用相同字体的深度证据\n\nperf: 流式校验可复用的字体库存\n\nperf: 预计算字体保留方案搜索候选\n\nperf: 复用字体面内的字形哈希器\n\nperf: 复用已读取的 ASS 正文提取字体字符\n\nperf: 减少 SUP 调色板的重复近色搜索\n\nperf: 避免字体发布校验重复解析\n\nrefactor: 统一字幕缓存生成与发布流程\n\nperf: 复用字幕缓存的字体请求键\n\nperf: 增量维护字幕缓存配额统计\n\nperf: 缩小 SUP 字幕合成缓冲区\n\nperf: 减少无变更字体分析的数据库读取\n\nfeat: 为字体维护定时任务增加数据库整理\n\nperf: 增量写入维护状态并按需读取字体数据\n\nperf: 优化字体管理查询和库存写入\n\nperf: 按需查询字体分析摘要\n\nperf: 减少字体管理页面的数据库读取\n\nperf: 优化字体分析报告的数据库读写",
