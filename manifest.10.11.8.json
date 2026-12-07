@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-07T01:09:49.122Z",
+    "overview": "Generated: 2026-12-07T02:09:48.193Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-07T01:09:49.122Z"
+        "timestamp": "2026-12-07T02:09:48.193Z"
       }
     ]
   },
@@ -1680,6 +1680,14 @@
     "owner": "johnpc",
     "category": "General",
     "versions": [
+      {
+        "version": "0.0.0.32",
+        "changelog": "https://github.com/johnpc/jellyfin-plugin-smart-collections/releases/tag/0.0.0.32",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/johnpc/jellyfin-plugin-smart-collections/releases/download/0.0.0.32/jellyfin-plugin-smart-collections-0.0.0.32.zip",
+        "checksum": "2e4c2318f2f07da20394c5a0f028a623",
+        "timestamp": "2026-12-07T01:35:12Z"
+      },
       {
         "version": "0.0.0.31",
         "changelog": "https://github.com/johnpc/jellyfin-plugin-smart-collections/releases/tag/0.0.0.31",
