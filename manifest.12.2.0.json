@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 304, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-07T03:09:48.224Z",
+    "overview": "Generated: 2026-12-07T04:09:48.467Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.2.0",
-        "timestamp": "2026-12-07T03:09:48.224Z"
+        "timestamp": "2026-12-07T04:09:48.467Z"
       }
     ]
   },
@@ -3128,15 +3128,6 @@
         "sourceUrl": "https://github.com/Jellyfin-PG/WaybackFin/releases/download/v1.0.1/WaybackFin_1.0.1.0.zip",
         "checksum": "23e70b0023ea0d4e7f9f9b5f5822d503",
         "timestamp": "2026-07-15T00:10:00Z",
-        "dependencies": []
-      },
-      {
-        "version": "1.0.0.0",
-        "changelog": "Initial Release.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/WaybackFin/releases/download/v1.0.0/WaybackFin_1.0.0.0.zip",
-        "checksum": "62c5a485d3604463a0967b27f1634148",
-        "timestamp": "2026-07-14T00:10:00Z",
         "dependencies": []
       }
     ]
@@ -9442,50 +9433,6 @@
         ]
       },
       {
-        "version": "0.9.2.3",
-        "changelog": "Fixes for gamepad input.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.2.3/JellyEmu_0.9.2.3.zip",
-        "checksum": "5645e8b960bc536f0425f6067b952a29",
-        "timestamp": "2026-09-23T03:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.9.2.2",
-        "changelog": "Full changelog here. https://github.com/Jellyfin-PG/JellyEmu/pull/228.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.2.2/JellyEmu_0.9.2.2.zip",
-        "checksum": "06152f4cbc71c3caf9031f8915d934df",
-        "timestamp": "2026-09-23T03:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.9.2.1",
-        "changelog": "Full changelog here. https://github.com/Jellyfin-PG/JellyEmu/pull/218.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.2.1/JellyEmu_0.9.2.1.zip",
-        "checksum": "852d70e0b724bdd9149ccc3cc36d59cd",
-        "timestamp": "2026-09-15T20:30:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.9.2.0",
-        "changelog": "Full changelog here. https://github.com/Jellyfin-PG/JellyEmu/pull/210.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.2/JellyEmu_0.9.2.0.zip",
-        "checksum": "5fc2b4dc8587243b17d29505503038f4",
-        "timestamp": "2026-09-11T14:30:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
         "version": "0.9.1.0",
         "changelog": "Full changelog here. https://github.com/Jellyfin-PG/JellyEmu/pull/203.",
         "targetAbi": "10.11.0.0",
@@ -9514,17 +9461,6 @@
         "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.9.1/JellyEmu_0.8.9.1.zip",
         "checksum": "5ed3737eb852f3b82d550d555563385f",
         "timestamp": "2026-09-03T21:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.8.9.0",
-        "changelog": "Overhaul for input system.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.9/JellyEmu_0.8.9.0.zip",
-        "checksum": "9f0ca463129a6c864392e68bedcaf15f",
-        "timestamp": "2026-09-03T15:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
@@ -16500,6 +16436,17 @@
     "imageUrl": "https://obelous.dev/plugins/images/Jellyframe.webp",
     "versions": [
       {
+        "version": "1.5.6.0",
+        "changelog": "Automation, move to LiteDB, Bundle Optimization, Support for Typescript/C#/Python/Rust/Go for full API Surface.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyFrame/releases/download/v1.5.6/JellyFrame_1.5.6.zip",
+        "checksum": "61d19215e47e309c5957886b1f2f937e",
+        "timestamp": "2026-12-06T21:00:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
+      {
         "version": "1.5.5.0",
         "changelog": "Update for loom",
         "targetAbi": "10.11.0.0",
@@ -17378,171 +17325,6 @@
         "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.5.3/SkinManager_1.5.3.zip",
         "checksum": "6b5bf304ee048e0817179b109ea584f0",
         "timestamp": "2026-03-28T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.5.2.0",
-        "changelog": "Preload Cross-Origin Normalization",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.5.2/SkinManager_1.5.2.zip",
-        "checksum": "4841d9617bc2b38d2ab7c765d2f85be5",
-        "timestamp": "2026-03-27T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.5.1.0",
-        "changelog": "Version-Bound Cache Matrix",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.5.1/SkinManager_1.5.1.zip",
-        "checksum": "c1d909562fbeb6271d24fb3496f8942d",
-        "timestamp": "2026-03-27T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.5.0.0",
-        "changelog": "Offline Disk Proxy & Dynamic Networking",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.5.0/SkinManager_1.5.0.zip",
-        "checksum": "6382d2caa053cdca46a1c43b80593b3b",
-        "timestamp": "2026-03-26T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.4.2.0",
-        "changelog": "Resource Preconnecting",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.4.2/SkinManager_1.4.2.zip",
-        "checksum": "4c9c23990aade873030994ddcb9d8285",
-        "timestamp": "2026-03-26T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.4.1.0",
-        "changelog": "Preload Optimizations and Per User Themes",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.4.1/SkinManager_1.4.1.zip",
-        "checksum": "93afab4be9adfac20d97f4898803acd0",
-        "timestamp": "2026-03-26T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.7.0",
-        "changelog": "Fixes for rendering on some browsers, and variables, and casing for maximum consistency.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.7/SkinManager_1.3.7.zip",
-        "checksum": "f802327c226fb0aedbdf11a71097bc18",
-        "timestamp": "2026-03-24T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.5.0",
-        "changelog": "Fixes and Variable Change, variable structure change for maximum support along with inconsistencies.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.5/SkinManager_1.3.5.zip",
-        "checksum": "9bb0236298b5f9338f587f5219c75c59",
-        "timestamp": "2026-03-23T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.4.0",
-        "changelog": "Cache Improvements and Previews, now preview images are clickable, and cache was improved only for stylesheets.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.4/SkinManager_1.3.4.zip",
-        "checksum": "642711db1150466a6ba0d9b51e8b4b73",
-        "timestamp": "2026-03-23T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.3.0",
-        "changelog": "Update with cdn for themes, changes for gradient support, with theme creators having control over what should or shouldn't be a gradient.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.3/SkinManager_1.3.3.zip",
-        "checksum": "468db7b84cb2cc209e279abc27be9b35",
-        "timestamp": "2026-03-23T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.2.0",
-        "changelog": "Fixes for cache not evicting on skin/theme change.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.2/SkinManager_1.3.2.zip",
-        "checksum": "d70b5495d88d6680502308fdea091de3",
-        "timestamp": "2026-03-21T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.1.0",
-        "changelog": "Fixes and improvements for injection method and url checks.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.1/SkinManager_1.3.1.zip",
-        "checksum": "8b37b1bef3df27e9093cdcc1cd5756b9",
-        "timestamp": "2026-03-21T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.3.0.0",
-        "changelog": "Browser side cache with versioning for themes, and css theme addons via vars.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.3.0/SkinManager_1.3.0.zip",
-        "checksum": "5126506c1384ed7ec2ff677e7c842939",
-        "timestamp": "2026-03-21T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.2.1.0",
-        "changelog": "Fixes for versioning and configuration.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.2.1/SkinManager_1.2.1.zip",
-        "checksum": "6620ba0b135be435c9f19df819b704b4",
-        "timestamp": "2026-03-21T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.2.0.0",
-        "changelog": "Theme Variables, now you can customize themes using the gear icon with the selected theme.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.2.0/SkinManager_1.2.0.zip",
-        "checksum": "01619a6c945028d8d86e0df29ccf3c39",
-        "timestamp": "2026-03-21T00:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.0.0.0",
-        "changelog": "Initial release.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/Skin-Manager/releases/download/v1.0.0/SkinManager_1.0.0.zip",
-        "checksum": "a062ed2045ee1139c28ae932ae96cf1d",
-        "timestamp": "2026-03-20T00:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
