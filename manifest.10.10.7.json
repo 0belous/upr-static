@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-07T15:09:48.872Z",
+    "overview": "Generated: 2026-12-07T16:09:50.322Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.7",
-        "timestamp": "2026-12-07T15:09:48.872Z"
+        "timestamp": "2026-12-07T16:09:50.322Z"
       }
     ]
   },
@@ -36547,6 +36547,14 @@
     "owner": "Felitendo",
     "category": "Metadata",
     "versions": [
+      {
+        "version": "1.7.6.0",
+        "changelog": "## v1.7.6.0\n### New\n- New \"Log every song\" setting under Scheduled task. It writes the result for every song the task checks to the Jellyfin log. -> #66\n\n### Fixes\n- \"Skip repeated misses\" now works. Before, songs without lyrics were searched again on every run. -> #66\n- After a Jellyfin restart, \"Limit work per run\" now continues where the last run stopped instead of starting over.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Felitendo/jellyfin-plugin-lyrics/releases/download/v1.7.6/lyrics_1.7.6.0_jf10.11.zip",
+        "checksum": "ebee92351c670b8960aee2224a997214",
+        "timestamp": "2026-12-07T15:42:34Z"
+      },
       {
         "version": "1.7.5.0",
         "changelog": "## v1.7.5.0\n### New\n- New optional \"API key\" setting under LRCLIB server. A key from lrclib.net/developers raises the rate limit, so \"Requests per minute\" can go up to 300. -> #65\n- The key is only sent to lrclib.net. If LRCLIB rejects it, the plugin logs a warning and keeps going without it.",
