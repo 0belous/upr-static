@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 256.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-06T22:09:48.245Z",
+    "overview": "Generated: 2026-12-06T23:09:48.051Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-06T22:09:48.245Z"
+        "timestamp": "2026-12-06T23:09:48.051Z"
       }
     ]
   },
@@ -18387,12 +18387,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
-        "version": "0.9.7.4",
-        "changelog": "Fixes for mobile, ui and other changes and improvements.",
+        "version": "0.9.7.5",
+        "changelog": "Offscreen emulation rendering, pause game on modal, virtual controller for nds, render optimizations for virtual controller.",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.4/JellyEmu_0.9.7.4.zip",
-        "checksum": "b0d37d588a85f9fd71861dabcbcef9ea",
-        "timestamp": "2026-12-06T12:00:00Z",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.5/JellyEmu_0.9.7.5.zip",
+        "checksum": "1881f5616686e04646289a3c2a1ea712",
+        "timestamp": "2026-12-06T17:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
