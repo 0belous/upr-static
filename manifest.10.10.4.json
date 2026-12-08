@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 301, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-08T14:05:41.848Z",
+    "overview": "Generated: 2026-12-08T15:05:41.898Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.4",
-        "timestamp": "2026-12-08T14:05:41.848Z"
+        "timestamp": "2026-12-08T15:05:41.898Z"
       }
     ]
   },
@@ -3329,7 +3329,7 @@
     "versions": [
       {
         "version": "0.3.1.1",
-        "changelog": "- fix(changelog): filter merge commits from release notes\n- fix(navigation): restrict admin link injection to plugin sidebar\n",
+        "changelog": "- fix(navigation): restrict admin link injection to plugin sidebar\n",
         "targetAbi": "10.11.11.0",
         "sourceUrl": "https://github.com/spkesDE/jellyfin-media-preview-plugin/releases/download/v0.3.1.1/MediaPreview.zip",
         "checksum": "d425f922c41418b76eaff287bc58fbb7",
