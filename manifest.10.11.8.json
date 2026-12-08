@@ -2,8 +2,8 @@
   {
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
-    "description": "Aggregated: 316, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-08T21:05:41.961Z",
+    "description": "Aggregated: 317, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
+    "overview": "Generated: 2026-12-08T22:05:41.779Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-08T21:05:41.961Z"
+        "timestamp": "2026-12-08T22:05:41.779Z"
       }
     ]
   },
@@ -35353,6 +35353,25 @@
       }
     ],
     "imageUrl": "https://obelous.dev/plugins/images/AniWorldDownloader.webp"
+  },
+  {
+    "guid": "e9ca8b8e-ca6d-40e7-85dc-58e536df8eb3",
+    "name": "Skin Manager",
+    "description": "Skin manager helps you to download and install most popular skins for jellyfin  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/danieladov/JellyfinPluginManifest/master/manifest.json  \nGithub: https://github.com/danieladov/JellyfinPluginManifest",
+    "overview": "Skins for jellyfin",
+    "owner": "danieladov",
+    "imageUrl": "https://obelous.dev/plugins/images/SkinManager.webp",
+    "category": "General",
+    "versions": [
+      {
+        "version": "3.0.0.0",
+        "changelog": "Jellyfin 12 support (.NET 10), redesigned UI with Presets/Customize tabs, live preview, 29-skin catalog, Library (import/export & custom manifest sources), and History with automatic Custom CSS backups.",
+        "targetAbi": "12.0",
+        "sourceUrl": "https://github.com/danieladov/jellyfin-plugin-skin-manager/releases/download/3.0.0.0/Jellyfin-Plugin-SkinManager.zip",
+        "checksum": "8e19eed20efca042b14d5b8e68ac060d",
+        "timestamp": "2026-12-08T21:53:41"
+      }
+    ]
   },
   {
     "guid": "eaa1f0a3-7e4c-4c6f-9b80-0a2c1c5e2f01",
