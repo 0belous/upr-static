@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 213, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-08T15:05:41.898Z",
+    "overview": "Generated: 2026-12-08T16:05:42.441Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2026-12-08T15:05:41.898Z"
+        "timestamp": "2026-12-08T16:05:42.441Z"
       }
     ]
   },
@@ -3047,6 +3047,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
       {
+        "version": "1.7.1.0",
+        "changelog": "1.7.1 (Jellyfin 12.2 to 12.4): fixes for the home screen after an update and for the settings page.\n\n- Reco+ rows no longer go missing for some accounts after an update or a restart\n- Rows of titles outside the library stay after leaving the home screen and coming back\n- The settings page no longer keeps a processor core busy\n- The settings page is readable on a phone\n- Help bubbles close as soon as the mouse leaves them\n\nSettings are kept. Full notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.7.1.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.7.1.0/RecoPlus_1.7.1.0.zip",
+        "checksum": "31799cf9ec4bef634acbde7b314c1d28",
+        "timestamp": "2026-12-08T15:18:56Z"
+      },
+      {
         "version": "1.7.0.0",
         "changelog": "1.7.0 (Jellyfin 12.2 to 12.4): home activity measurement, a \"Best rated of all time\" section and fairer current lists.\n\n- Home activity measurement, off by default, with erase and pseudonymised export\n- \"Best rated of all time\" section; all-time lists corrected for the era\n- Titles outside the library appear at once\n- Warnings when Home Screen Sections, File Transformation or Plugin Pages is missing\n- Fixes for the home screen without Home Screen Sections and for the settings page\n\nSettings are kept. Full notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.7.0.0",
         "targetAbi": "12.2.0.0",
@@ -3401,6 +3409,14 @@
     "owner": "JPKribs",
     "category": "Music",
     "versions": [
+      {
+        "version": "12.4.7.2",
+        "changelog": "\n## Developer\n- Uses Siphonophore.Stolon 12.4.37",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-youtubeaudio/releases/download/v12.4.7.2/jellyfin-plugin-youtubeaudio-12.4.7.2.zip",
+        "checksum": "26885094a9799444c4e8cf4866509fd4",
+        "timestamp": "2026-12-08T15:53:00Z"
+      },
       {
         "version": "12.4.7.1",
         "changelog": "\n## Fixed\n- A catalog lookup, a cover, or a YouTube thumbnail was read into memory at any size. Each is capped at 10 MB, and a larger one is skipped so the song downloads without it\n- A server shutdown waited out a running cover crop and could race a playlist import that was adding songs. Both stop with the server, and the import carries on at the next start\n- A run of downloads matched on Apple Music read the whole library once per song. It reads it once per run\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.34, whose StreamLimits.ReadCappedAsync caps every response body\n- Raises github/codeql-action to v4.39.5 and xunit.runner.visualstudio to 4.0.2\n- skills/code.md has the Inside Jellyfin rules, and skills/testing.md names NSubstitute for Jellyfin interfaces",
@@ -6161,6 +6177,14 @@
     "overview": "Sucht und lädt Inhalte aus den Mediatheken über die MediathekViewWeb-API.",
     "versions": [
       {
+        "version": "0.8.4.4",
+        "changelog": "## Änderungen\r\n\r\n1. MediathekViewWeb ist als Metadaten Provider verfügbar. \r\n      Es können dann z.B. Metadaten für Tagesshow oder andere Sendungen geliefert werden, welche keine TMDB Einträge haben. Ohne das lokale Metadaten Dateien genutzt werden müssen.\r\n2. Direct Play funktioniert jetzt in den Kanälen (Virtuellen Mediathek)\r\n3. Die BaseURL für MediathekViewWeb und MediathekViews Zapp können eingestellt werden. (Für Testzwecke gedacht)\r\n\r\n## What's Changed\r\n* Add configurable API Base-URLs for MediathekView by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/213\r\n* Enable direct play for virtual Mediathek items by @Oniel10 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/215\r\n* feat: MediathekViewWeb als Metadatenprovider (#208) by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/218\r\n* Update version number to 0.8.4.4 by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/219\r\n\r\n## New Contributors\r\n* @Oniel10 made their first contribution in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/215\r\n\r\n**Full Changelog**: https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/compare/v0.8.4.0...v0.8.4.4",
+        "timestamp": "2026-12-08T15:53:14Z",
+        "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/v0.8.4.4/mediathek-downloader_0.8.4.4.zip",
+        "checksum": "c6fbb1f7e932d367d17c91fc952b0a6f",
+        "targetAbi": "12.0.0.0"
+      },
+      {
         "version": "0.8.4.0",
         "changelog": "## Neue Funktionen\r\n### Virtuelle Abos\r\nEs können Abos erstellte werden welche keine Medien herunterladen sondern sie in Jellyfin mittels dem `Channels` Feature bereitstellen\r\n### Download Qualität Festlegen\r\nDie Download Qualität kann jetzt festgelegt werden. Dafür  kann die Minimale und Maximale Bildqualität die für den Download zulässig ist eingestellt werden. Sowie ob höhere oder niedrigere Auflösung bevorzugt wird.\r\n<img width=\"821\" height=\"350\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4adceb5f-4c3e-4389-b077-8117e96b5032\" />\r\n### Parallele Downloads\r\nDas Update erlaubt außerdem Parallele Downloads. Standermässig sind diese Deaktiviert aber es kann auf bis zu 10 gleichzeitige Downloads gesetzt werden.\r\n<img width=\"836\" height=\"458\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b35bf784-a08a-435e-b7b6-4702bbe4a11b\" />\r\n\r\n\r\n## What's Changed\r\n* Restrict release trigger types to 'published' only by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/173\r\n* Feldbeschreibungen für Abonnement-Einstellungen auf der Seite \"Abo-Standardwerte\" anzeigen by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/175\r\n* Fix download history deduplication for re-published/non-series items by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/177\r\n* Feature: Virtuelle Abos via Jellyfin Kanal (ohne Download) by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/179\r\n* build(deps): bump @vitest/mocker from 4.1.10 to 4.1.11 in /Jellyfin.Plugin.MediathekViewDL/Configuration/Web/VueJS in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/189\r\n* Cleanup Things by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/196\r\n* build(deps): bump the npm_and_yarn group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/198\r\n* build(deps-dev): bump vite from 8.1.5 to 8.3.5 in /Jellyfin.Plugin.MediathekViewDL/Configuration/Web/VueJS in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/203\r\n* Refactor MediathekView API into standalone project MediathekView.Api by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/204\r\n* build(deps): bump the npm_and_yarn group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/205\r\n* #202 improvement downloadqualitaet festlegen by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/206\r\n* feat: Parallele Downloads by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/210\r\n* Bump version to 0.8.4.0 in build.yaml by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/212\r\n\r\n## New Contributors\r\n* @CuriousApe2020 made their first contribution in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/175\r\n\r\n**Full Changelog**: https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/compare/v0.8.3.0...v0.8.4.0",
         "timestamp": "2026-11-06T15:15:32Z",
@@ -6678,6 +6702,14 @@
     "owner": "JPKribs",
     "category": "LiveTV",
     "versions": [
+      {
+        "version": "12.4.7.1",
+        "changelog": "\n## Developer\n- Uses Siphonophore.Stolon 12.4.37",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-livechannels/releases/download/v12.4.7.1/jellyfin-plugin-livechannels-12.4.7.1.zip",
+        "checksum": "0ef06bd9f8dc805ac6f7777798de0930",
+        "timestamp": "2026-12-08T15:53:07Z"
+      },
       {
         "version": "12.4.7.0",
         "changelog": "\n## Added\n- A Transitions section in each channel and in Popular, with the Warm up card, Next up cards and Bumpers\n- Bumpers, videos of the channel's own that play in full between scheduling blocks, after every item, or after about one item in three, from a video or a folder, in random order or in order\n- Show bumpers in guide, which lists each bumper under its Guide name, or folds its time into the item before it\n- A Style for the warm up and Next up cards, drawn over the card's own lines, any placeholder style, or a custom image, GIF or video\n- Show the logo and countdown over the file and Show the item's details over the file, which play a custom file alone when off\n- A Tone for the warm up and Next up cards, Chord, Chime, Hum or Silent\n- A looping Preview of each card, the Next up card naming a sample movie\n\n## Changed\n- The card shown while a channel starts is the Warm up card, with a Placement of On channel start, On connection, which also plays it for anyone who joins a channel already playing, or Disabled\n- Show Up Next cards is now a Placement for Next up cards, Between items, Before bumpers, After bumpers, or Disabled, and a channel plays one card between two items\n- The warm up and Next up cards share one look, with the same header, a countdown, and a progress bar along the bottom\n- The artwork on a Next up card has a thin border, and the logo has more room around it\n- A Next up card is deleted once it has played, and each channel keeps at most three cards and two backdrops\n\n## Fixed\n- Card and bumper renders kept running after their stream closed or the server stopped. They stop with it\n\n## Developer\n- Uses Siphonophore.Stolon 12.4.34\n- GET livechannels/NextUpPreview and GET livechannels/WarmUpPreview return a looping GIF of a card in a style and tone, and take style, mediaPath, tone and showDetails\n- Channels gain WarmUpPlacement, WarmUpLook, NextUpPlacement, NextUpLook, BumperPlacement, BumperPath, BumperOrder, BumperName and BumpersInGuide. A saved or imported ShowBumpers of false sets NextUpPlacement to Disabled",
