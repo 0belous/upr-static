@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 304, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-11T18:19:51.345Z",
+    "overview": "Generated: 2026-12-11T19:19:53.794Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-12-11T18:19:51.345Z"
+        "timestamp": "2026-12-11T19:19:53.794Z"
       }
     ]
   },
@@ -4823,6 +4823,14 @@
     "owner": "firestaerter3",
     "category": "General",
     "versions": [
+      {
+        "version": "2.0.38.0",
+        "changelog": "Before you update, if you named folders yourself: only an id such as [tmdbid-123], [tvdbid-123] or [imdbid-tt123] at the end of a folder name is now ignored when the plugin looks for an existing folder. A folder you named with another bracket, such as \"Show [1080p]\", is no longer recognised as \"Show\". The next sync makes a new folder for it, and the files in the old one count as orphans, so they are deleted if orphan cleanup is on.\n\nBefore you turn on the new language labels: they rename every movie file of that provider, including films with a single version. Jellyfin sees a renamed file as a new item, so watched status, favourites and resume points of those movies are lost. Nothing is renamed while the setting is empty, which is the default.\n\nNew:\n- Language labels for movie versions, on the Movies tab with \"Group movies with the same TMDB id into one folder\" on. Rules (regex=LABEL) are matched against the provider's category names, so versions show as \"DE\" and \"EN\" instead of identical names. Thanks to Infrecon.\n- \"Treat live channels as a local source\" under Live TV, off by default, for users with \"Force transcoding of remote media sources\" on. Jellyfin can then copy live audio and video instead of re-encoding them, but remote clients with a low bitrate limit may get the whole stream transcoded.\n- \"Include program images in the guide\" under Live TV, on by default. Turn it off if Jellyfin's metadata/livetv folder keeps growing. Channel logos stay.\n\nFixed:\n- Ticking one Live TV channel in a category that was not selected added the whole category. A ticked channel now means it syncs, in both category modes.\n- A series whose title ends in a bracket, such as \"Show [MULTI-SUB]\", was fetched again on every incremental sync, and \"Show\" could be written into its folder.\n- A series whose provider lists the same episode number twice was fetched again on every sync.\n- With two or more providers on one library path, each tried to clean up the other's episodes. Episodes were then never cleaned up, or deleted and written back on every sync.\n- A series could get a second folder when its id changed, only with orphan cleanup off and SmartSkipExisting set to false in the configuration file. Thanks to ibaniski.\n- Movie lookups during a sync now ask TheMovieDb only, not every movie metadata provider on the server.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/firestaerter3/Jellyfin-Xtream-Library/releases/download/v2.0.38.0/jellyfin-xtream-library_2.0.38.0.zip",
+        "checksum": "b84ef296da70fdd09525585e008dfd29",
+        "timestamp": "2026-12-05T20:56:28Z"
+      },
       {
         "version": "2.0.31.0",
         "changelog": "Fixed: some series never appeared in the library and nothing was logged, for example The Walking Dead or The Amazing Race. Some providers send a series' episodes as a list instead of the usual layout, and the plugin read that as \"no episodes\". It now reads both. A series that really has no episodes is now logged as skipped, with its name.\n\nNew, on by default: when the guide gives a show or series a wide image, the plugin uses the portrait poster of the same image if the image source (Gracenote) has one, so it is no longer cropped in poster rows such as On Now. Switch it off under Live TV with \"Prefer portrait program images\".\n\nNew, off by default: a badge on the posters of the movies, series, seasons and episodes this plugin creates, so a title in search results can be told apart from the same title in another library. Switch it on under Metadata with \"Show a badge on posters\". You can set the text (default IPTV), the corner (default bottom right) and which item types get it. Your image files are not changed, and switching it off shows the plain posters again without a restart.",
