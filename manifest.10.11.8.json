@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-11T14:19:56.522Z",
+    "overview": "Generated: 2026-12-11T15:19:50.749Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-11T14:19:56.522Z"
+        "timestamp": "2026-12-11T15:19:50.749Z"
       }
     ]
   },
@@ -39445,6 +39445,20 @@
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/fscorrupt/posterizarr/releases/download/4.0.2/Posterizarr.Plugin_v4.0.2-jf12.zip",
         "checksum": "16EB03826E501B7744F1D1D6778C2CFC"
+      },
+      {
+        "version": "4.0.10.0",
+        "changelog": "Official Release 4.0.10",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/fscorrupt/posterizarr/releases/download/4.0.10/Posterizarr.Plugin_v4.0.10.zip",
+        "checksum": "897A188A3B4DCE1A04B5A0098E0C097F"
+      },
+      {
+        "version": "4.0.10.0",
+        "changelog": "Official Release 4.0.10",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/fscorrupt/posterizarr/releases/download/4.0.10/Posterizarr.Plugin_v4.0.10-jf12.zip",
+        "checksum": "4D41E13BCAE176A6DDD325D003DE51E4"
       },
       {
         "version": "4.0.1",
