@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 330, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-13T20:19:53.754Z",
+    "overview": "Generated: 2026-12-13T21:19:54.065Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-13T20:19:53.754Z"
+        "timestamp": "2026-12-13T21:19:54.065Z"
       }
     ]
   },
@@ -17293,6 +17293,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/Bazarr.webp",
     "versions": [
       {
+        "version": "2.0.6.0",
+        "changelog": "See release notes on GitHub",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/enoch85/bazarr-jellyfin/releases/download/v2.0.6/Jellyfin.Plugin.Bazarr.zip",
+        "checksum": "990133c497b7a3bc4ca26ef50b284e9e",
+        "timestamp": "2026-12-13T20:35:46Z"
+      },
+      {
         "version": "2.0.5.0",
         "changelog": "See release notes on GitHub",
         "targetAbi": "12.0.0.0",
@@ -24364,6 +24372,14 @@
     "supportUrl": "https://github.com/ElieMFR/NotifySync",
     "imageUrl": "https://obelous.dev/plugins/images/NotifySync.webp",
     "versions": [
+      {
+        "version": "6.1.2.0",
+        "changelog": "<a style='color:white;text-decoration:none' href=\"https://github.com/ElieMFR/NotifySync/releases/tag/6.1.2.0\">📋 <span style='text-decoration:underline'>Release Notes v6.1.2.0</span></a>",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/ElieMFR/NotifySync/releases/download/6.1.2.0/NotifySync.zip",
+        "checksum": "B776E1102EAD99A6286786F6B68D4CC9",
+        "timestamp": "2026-12-13T20:17:00Z"
+      },
       {
         "version": "6.1.1.0",
         "changelog": "<a style='color:white;text-decoration:none' href=\"https://github.com/ElieMFR/NotifySync/releases/tag/6.1.1.0\">📋 <span style='text-decoration:underline'>Release Notes v6.1.1.0</span></a>",
@@ -32236,6 +32252,22 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/StarTrack.webp",
     "versions": [
+      {
+        "version": "1.8.4.1",
+        "changelog": "NEW: Year in Review, a recap of each member's year with films, hours, top five, month by month and ratings charts, favourite genres, directors and actors, most liked and longest review, and a one-line summary to copy. Reviews: a roomier editor with formatting and preview; write in full screen and rate, log the watch and save from there; drafts survive leaving the page; spoiler reviews sit under a blurred cover until clicked; likes on members' reviews. The Letterboxd sync imports your reviews with spoiler flag and formatting, backfills older ones on a full sync, and no longer deletes reviews written in StarTrack; Serializd pushes carry the spoiler flag. Short review previews no longer cover posters, and the rating panel is easier to use with a TV remote and on phones.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/ZL154/jellyfin-plugin-startrack/releases/download/v1.8.4/Jellyfin.Plugin.InternalRating_1.8.4.1.zip",
+        "checksum": "7764c55de31d922f5f2002ef89b483c8",
+        "timestamp": "2026-12-13T21:14:00Z"
+      },
+      {
+        "version": "1.8.4.0",
+        "changelog": "NEW: Year in Review, a recap of each member's year with films, hours, top five, month by month and ratings charts, favourite genres, directors and actors, most liked and longest review, and a one-line summary to copy. Reviews: a roomier editor with formatting and preview; write in full screen and rate, log the watch and save from there; drafts survive leaving the page; spoiler reviews sit under a blurred cover until clicked; likes on members' reviews. The Letterboxd sync imports your reviews with spoiler flag and formatting, backfills older ones on a full sync, and no longer deletes reviews written in StarTrack; Serializd pushes carry the spoiler flag. Short review previews no longer cover posters, and the rating panel is easier to use with a TV remote and on phones.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/ZL154/jellyfin-plugin-startrack/releases/download/v1.8.4/Jellyfin.Plugin.InternalRating_1.8.4.0.zip",
+        "checksum": "7ef80f34e7b634979767d661d36d108a",
+        "timestamp": "2026-12-13T21:14:00Z"
+      },
       {
         "version": "1.8.3.1",
         "changelog": "FIXES: during a binge the post-playback rating prompt now asks about each episode that finished, by name, instead of nothing or the episode just started, and waits behind one already on screen so none are skipped (#34, thanks autolusi). Yamtrack sync no longer adds every film again on every sync, filed as Planning: it reads what Yamtrack already tracks, updates those entries, adds only the rest, marks rated titles Completed and keeps half stars, and if it cannot read your Yamtrack it writes nothing and says why - including when the Yamtrack build has no REST API, which the published Yamtrack image does not ship yet (#35, thanks captmaltese). Films your library shows under a translated title now match Letterboxd and the sync services under their original title (#36, thanks freakens). StarTrack no longer makes the server's /api-docs/openapi.json fail: a type name it shared with Jellyfin broke it for the whole server since 1.2.0. An expired Trakt login now says to reconnect instead of showing a bare 400 error.",
