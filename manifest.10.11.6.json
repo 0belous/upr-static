@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-14T16:19:51.319Z",
+    "overview": "Generated: 2026-12-14T17:19:51.892Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.6",
-        "timestamp": "2026-12-14T16:19:51.319Z"
+        "timestamp": "2026-12-14T17:19:51.892Z"
       }
     ]
   },
@@ -21089,6 +21089,14 @@
     "owner": "CatNoir2006",
     "overview": "Sucht und lädt Inhalte aus den Mediatheken über die MediathekViewWeb-API.",
     "versions": [
+      {
+        "version": "0.8.4.5",
+        "changelog": "## What's Changed\r\n* Feature: MediathekViewWeb als Untertitelprovider (ISubtitleProvider) (#137) by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/220\r\n* build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /Jellyfin.Plugin.MediathekViewDL/Configuration/Web/VueJS in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/221\r\n* Bump version to 0.8.4.5 by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/222\r\n\r\n\r\n**Full Changelog**: https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/compare/v0.8.4.4...v0.8.4.5",
+        "timestamp": "2026-12-14T16:39:36Z",
+        "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/v0.8.4.5/mediathek-downloader_0.8.4.5.zip",
+        "checksum": "cce49bb86dd2009741ede745467fa88e",
+        "targetAbi": "12.0.0.0"
+      },
       {
         "version": "0.8.4.4",
         "changelog": "## Änderungen\r\n\r\n1. MediathekViewWeb ist als Metadaten Provider verfügbar. \r\n      Es können dann z.B. Metadaten für Tagesshow oder andere Sendungen geliefert werden, welche keine TMDB Einträge haben. Ohne das lokale Metadaten Dateien genutzt werden müssen.\r\n2. Direct Play funktioniert jetzt in den Kanälen (Virtuellen Mediathek)\r\n3. Die BaseURL für MediathekViewWeb und MediathekViews Zapp können eingestellt werden. (Für Testzwecke gedacht)\r\n\r\n## What's Changed\r\n* Add configurable API Base-URLs for MediathekView by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/213\r\n* Enable direct play for virtual Mediathek items by @Oniel10 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/215\r\n* feat: MediathekViewWeb als Metadatenprovider (#208) by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/218\r\n* Update version number to 0.8.4.4 by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/219\r\n\r\n## New Contributors\r\n* @Oniel10 made their first contribution in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/215\r\n\r\n**Full Changelog**: https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/compare/v0.8.4.0...v0.8.4.4",
