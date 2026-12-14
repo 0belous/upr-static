@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-14T10:19:50.823Z",
+    "overview": "Generated: 2026-12-14T11:19:51.301Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-14T10:19:50.823Z"
+        "timestamp": "2026-12-14T11:19:51.301Z"
       }
     ]
   },
@@ -6908,6 +6908,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/ListenBrainz.webp",
     "versions": [
+      {
+        "version": "6.6.3.2",
+        "changelog": "This version contains the following changes:\n  - Fix fallback matching during playlist sync\n",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://repo.xkrivo.net/jellyfin/listenbrainz/listenbrainz_6.6.3.2.zip",
+        "checksum": "c9f40d9ebbf4cf23af83961368ebefba",
+        "timestamp": "2026-12-14T10:53:29Z"
+      },
       {
         "version": "6.6.2.1",
         "changelog": "This version contains the following changes:\n  - Migration system for plugin configuration file\n  - Re-matching playlists after a set time\n  - Improvements to playlist sync mechanism\n  - Other under-the-hood fixes\n",
