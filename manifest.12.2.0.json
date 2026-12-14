@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 304, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-14T20:19:51.473Z",
+    "overview": "Generated: 2026-12-14T21:19:51.217Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.2.0",
-        "timestamp": "2026-12-14T20:19:51.473Z"
+        "timestamp": "2026-12-14T21:19:51.217Z"
       }
     ]
   },
@@ -9280,39 +9280,6 @@
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
-      },
-      {
-        "version": "0.8.7.0",
-        "changelog": "Fix for http over local area, fix for firefox fetching js assets, assets server for retroarch, and log display during loading, display controller connected in input, move community from github to cloudflare worker.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.7/JellyEmu_0.8.7.0.zip",
-        "checksum": "0026add0f1fbc5967d7f9cbd20219817",
-        "timestamp": "2026-08-22T15:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.8.6.1",
-        "changelog": "Scriban update, ui render improvements, default fixes for cores, and fixes for invalid cores in core selection.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.6.1/JellyEmu_0.8.6.1.zip",
-        "checksum": "da741db127e7af29689a4290a2ec300c",
-        "timestamp": "2026-08-19T15:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.8.5.0",
-        "changelog": "Bios support, community tab, provider fixes.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.5/JellyEmu_0.8.5.0.zip",
-        "checksum": "a2a0ddc90548e2d9ade501f56fb2d5de",
-        "timestamp": "2026-08-17T18:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
       }
     ]
   },
@@ -16329,23 +16296,23 @@
     "imageUrl": "https://obelous.dev/plugins/images/Jellyframe.webp",
     "versions": [
       {
+        "version": "1.5.7.0",
+        "changelog": "Added generative AI features with quantum safe encryption for data and secured apis, now you can bring your ideas to life without lifting a finger.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyFrame/releases/download/v1.5.7/JellyFrame_1.5.7.zip",
+        "checksum": "a4c73f839d79bc93407106e7f814e435",
+        "timestamp": "2026-12-14T14:00:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
+      {
         "version": "1.5.6.0",
         "changelog": "Automation, move to LiteDB, Bundle Optimization, Support for Typescript/C#/Python/Rust/Go for full API Surface.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/Jellyfin-PG/JellyFrame/releases/download/v1.5.6/JellyFrame_1.5.6.zip",
         "checksum": "61d19215e47e309c5957886b1f2f937e",
         "timestamp": "2026-12-06T21:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "1.5.5.0",
-        "changelog": "Update for loom",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyFrame/releases/download/v1.5.5/JellyFrame_1.5.5.zip",
-        "checksum": "8f0a156cd0b46520dfbbf3a9e1496641",
-        "timestamp": "2026-11-16T19:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
