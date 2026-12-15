@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 301, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-15T06:19:52.165Z",
+    "overview": "Generated: 2026-12-15T07:19:51.909Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.3",
-        "timestamp": "2026-12-15T06:19:52.165Z"
+        "timestamp": "2026-12-15T07:19:51.909Z"
       }
     ]
   },
@@ -17180,12 +17180,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
-        "version": "0.9.7.10",
-        "changelog": "Bios/core options fix, save browser for sram and states, sram cloud sync/manual/auto.",
+        "version": "0.9.7.11",
+        "changelog": "Fix for click on hover to emulate, for sram download, change for sram save/load for better syncthing.",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.10/JellyEmu_0.9.7.10.zip",
-        "checksum": "43313775cbba295891acc706bdc57a2e",
-        "timestamp": "2026-12-14T18:00:00Z",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.11/JellyEmu_0.9.7.11.zip",
+        "checksum": "a868e67132d9eb8d1de5a8ce1223347c",
+        "timestamp": "2026-12-15T01:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
