@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-15T00:19:51.800Z",
+    "overview": "Generated: 2026-12-15T01:19:51.587Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.5",
-        "timestamp": "2026-12-15T00:19:51.800Z"
+        "timestamp": "2026-12-15T01:19:51.587Z"
       }
     ]
   },
@@ -32535,6 +32535,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/MediaBarEnhanced.webp",
     "versions": [
+      {
+        "version": "3.13.0.0",
+        "changelog": "- feat: Add option to automatically pause trailers and slideshow when scrolled out of view\n- feat: Add optional movie/series poster display inside Media Bar slides\n- feat: Add responsive typography scaling for larger displays with optional Text Scale (%) multiplier\n- feat: Add keyboard and remote volume up/down controls\n- fix: Trailer buttons work on mobile\n- fix: Resolve slideshow cycle may freeze after navigating away, switching tabs, or hovering\n- fix: Support trailer playback and library selection when Jellyfin libraries are grouped\n- fix: Respect user UI language instead of overriding it with server metadata language",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/CodeDevMLH/jellyfin-plugin-media-bar-enhanced/releases/download/v3.13.0.0/Jellyfin.Plugin.MediaBarEnhanced_v3.13.0.0.zip",
+        "checksum": "b1b8c16e8262e0eea88ff4f8037a5ca6",
+        "timestamp": "2026-12-15T01:13:08Z"
+      },
       {
         "version": "3.12.0.0",
         "changelog": "- feat: Add option to pause slideshow and trailers during external media playback (Cast / MPV Shim)\n- feat: Add option to randomize background images when multiple are available",
