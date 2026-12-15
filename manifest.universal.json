@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 330, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-15T19:19:52.618Z",
+    "overview": "Generated: 2026-12-15T20:19:52.222Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-15T19:19:52.618Z"
+        "timestamp": "2026-12-15T20:19:52.222Z"
       }
     ]
   },
@@ -16638,6 +16638,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.8.0.0",
+        "changelog": "1.8.0 (Jellyfin 12.2 to 12.4): titles already seen, set per section.\n\n- The saga rule, titles watched long ago and titles already marked are set in each section\n- Experimental: push back another version of a title already watched (remake, reboot)\n- Settings not measured yet are shown only in experimental mode\n- Editing several sections reworked; an anchored section can give several rows\n- Data folder better protected; fixes on the settings and users pages\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.8.0.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.8.0.0/RecoPlus_1.8.0.0.zip",
+        "checksum": "f63e71ad9fbad1a8622e468d4940d8e8",
+        "timestamp": "2026-12-15T19:57:29Z"
+      },
       {
         "version": "1.7.1.0",
         "changelog": "1.7.1 (Jellyfin 12.2 to 12.4): fixes for the home screen after an update and for the settings page.\n\n- Reco+ rows no longer go missing for some accounts after an update or a restart\n- Rows of titles outside the library stay after leaving the home screen and coming back\n- The settings page no longer keeps a processor core busy\n- The settings page is readable on a phone\n- Help bubbles close as soon as the mouse leaves them\n\nSettings are kept. Full notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.7.1.0",
