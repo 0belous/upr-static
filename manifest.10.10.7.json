@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 301, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-16T14:19:58.917Z",
+    "overview": "Generated: 2026-12-16T15:20:01.564Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.7",
-        "timestamp": "2026-12-16T14:19:58.917Z"
+        "timestamp": "2026-12-16T15:20:01.564Z"
       }
     ]
   },
@@ -14994,8 +14994,8 @@
   },
   {
     "guid": "93a5b760-3774-43b3-8d99-09a473434680",
-    "name": "Allociné Ratings",
-    "imageUrl": "https://obelous.dev/plugins/images/AllocinéRatings.webp",
+    "name": "Allocine Ratings",
+    "imageUrl": "https://obelous.dev/plugins/images/AllocineRatings.webp",
     "description": "Displays press and spectator ratings from Allociné on movie and series detail pages, plus the Classiques, Le club Aime, Les Indés, and Club Scream editorial badges.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/charlesbel/Jellyfin.Plugin.Allocine/master/manifest.json  \nGithub: https://github.com/charlesbel/Jellyfin.Plugin.Allocine",
     "overview": "Ratings from Allociné for Jellyfin.",
     "owner": "charlesbel",
