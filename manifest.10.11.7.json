@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 317, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-16T11:19:53.085Z",
+    "overview": "Generated: 2026-12-16T12:19:52.890Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.7",
-        "timestamp": "2026-12-16T11:19:53.085Z"
+        "timestamp": "2026-12-16T12:19:52.890Z"
       }
     ]
   },
@@ -15361,6 +15361,14 @@
     "owner": "charlesbel",
     "category": "Metadata",
     "versions": [
+      {
+        "version": "0.8.0.0",
+        "changelog": "- New setting \"Exclure les bibliothèques\": the plugin ignores the chosen libraries. Their titles are never sent to AlloCiné or Wikidata, and their items get no score, badge, or ID.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/charlesbel/Jellyfin.Plugin.Allocine/releases/download/v0.8.0/Jellyfin.Plugin.Allocine.zip",
+        "checksum": "3f338510f745153cea5ee8478c4e7bd8",
+        "timestamp": "2026-12-16T11:29:22Z"
+      },
       {
         "version": "0.7.0.0",
         "changelog": "- Scheduled refresh resolves IMDb/TMDb IDs with one Wikidata SPARQL request per 50 items instead of four requests per item.\n- Movie ratings are fetched for 50 movies per aliased AlloCiné GraphQL request, and the per-item pacing is skipped for answers already prefetched.\n- Fix the GraphQL ratings query, which asked for flags MovieFlags does not have and silently fell back to the public page for every movie.",
