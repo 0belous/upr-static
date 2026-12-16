@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 301, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-16T20:19:53.175Z",
+    "overview": "Generated: 2026-12-16T21:19:52.892Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.3",
-        "timestamp": "2026-12-16T20:19:53.175Z"
+        "timestamp": "2026-12-16T21:19:52.892Z"
       }
     ]
   },
@@ -17180,12 +17180,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
-        "version": "0.9.7.13",
-        "changelog": "Embed showcase, multi bios selection, expanded systems for bios, core cache deletion option.",
+        "version": "0.9.7.14",
+        "changelog": "Fixes for session time tracking, statistics, and sram format variable and download name, also vertically and horizontally centered render canvas.",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.13/JellyEmu_0.9.7.13.zip",
-        "checksum": "f8ef7e38f8d74c5e8ca0f589f4e9c949",
-        "timestamp": "2026-12-16T13:00:00Z",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.7.14/JellyEmu_0.9.7.14.zip",
+        "checksum": "436f0a8954ba4d6196fd149a7215e2c6",
+        "timestamp": "2026-12-16T15:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
