@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-17T02:19:53.466Z",
+    "overview": "Generated: 2026-12-17T03:19:56.596Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.5",
-        "timestamp": "2026-12-17T02:19:53.466Z"
+        "timestamp": "2026-12-17T03:19:56.596Z"
       }
     ]
   },
@@ -29300,6 +29300,14 @@
     "owner": "builtbyproxy",
     "category": "General",
     "versions": [
+      {
+        "version": "2.16.3.0",
+        "changelog": "When Letterboxd lists no diary entry for a viewing you review, Jellyscribe posts the review as a new entry on that date. Two Jellyfin users sharing one Letterboxd account who reviewed the same viewing at the same moment each got a new entry, so the diary showed the viewing twice. Those reviews are now handled one at a time, and for two minutes Jellyscribe remembers the entry it has just posted, so the second review is refused with the usual message asking you to edit the review on Letterboxd.",
+        "targetAbi": "10.11.9.0",
+        "sourceUrl": "https://lbsync-telemetry.lachlanbyoung.workers.dev/dl/v2.16.3/jellyfin-plugin-letterboxd-v2.16.3.zip",
+        "checksum": "ca9eceeebffba8e1186c4530512d0578",
+        "timestamp": "2026-12-17T02:25:06Z"
+      },
       {
         "version": "2.16.2.0",
         "changelog": "When two Jellyfin users share one Letterboxd account and both review the same viewing at the same moment, the second review could replace the first. Reviews of a film for one Letterboxd account are now added one at a time, so the second no longer replaces the first: it goes on another diary entry for that day if there is one, and is otherwise refused with the usual message asking you to edit the review on Letterboxd.",
