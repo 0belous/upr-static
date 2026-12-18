@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-18T17:19:58.180Z",
+    "overview": "Generated: 2026-12-18T18:19:54.498Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.0.0",
-        "timestamp": "2026-12-18T17:19:58.180Z"
+        "timestamp": "2026-12-18T18:19:54.498Z"
       }
     ]
   },
@@ -824,6 +824,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/JellyfinHelper.webp",
     "versions": [
+      {
+        "version": "3.1.1.5",
+        "changelog": "v3.1.1.5 - Trakt cache and memory-pressure fixes\n\n- Keep eligible Trakt recommendations during temporary refresh delays\n- Explain delayed refreshes instead of showing a misleading empty list\n- Restore recommendations after relinking; isolate user refresh failures\n- Show Trakt tabs without waiting for personal recommendations\n- Preload Discovery results and keep completed loads across tab switches\n- Report pending Trakt refreshes while background work continues\n- Recheck deferred lists once automatically; clarify empty Trakt messages\n- Respect Trakt retry delays and account for reclaimable ZFS cache\n- Preserve container and heap memory safeguards\n- Requires Jellyfin 12.4; no data or settings reset\n\nTests\n- Regression and UI checks cover refresh delays, relinking, user isolation and memory limits",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JellyPlugins/jellyfin-helper/releases/download/3.1.1.5/JellyfinHelper_3.1.1.5.zip",
+        "checksum": "3b49272430c193b294e126e6732b5ccc",
+        "timestamp": "2026-12-18T18:03:43Z"
+      },
       {
         "version": "3.1.1.4",
         "changelog": "v3.1.1.4 - Bug fixes and recommendation adjustments\n\n- Fixed recommendation, model-compatibility and feedback bugs\n- Updated training diagnostics; fixed Discovery and poster handling\n- Playlist recovery, cleanup and log-privacy fixes\n- Requires Jellyfin 12.4; no media, history or settings reset",
