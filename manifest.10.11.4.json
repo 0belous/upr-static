@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-18T15:19:54.808Z",
+    "overview": "Generated: 2026-12-18T16:19:55.458Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.4",
-        "timestamp": "2026-12-18T15:19:54.808Z"
+        "timestamp": "2026-12-18T16:19:55.458Z"
       }
     ]
   },
@@ -21140,6 +21140,14 @@
     "owner": "CatNoir2006",
     "overview": "Sucht und lädt Inhalte aus den Mediatheken über die MediathekViewWeb-API.",
     "versions": [
+      {
+        "version": "0.8.5.0",
+        "changelog": "## What's Changed\r\n* Untertitel-Suche bietet keine Treffer anderer Länge an by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/230\r\n* fix: Plugin-Seite bleibt nach Navigation leer bis zum Neuladen by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/228\r\n* fix: Datum/Uhrzeit im Titel in deutscher Zeit statt UTC by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/229\r\n* Halbfertige Untertitel-Dateien nach Verbindungsabbruch by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/232\r\n* Bibliotheks-Scan nach Downloads nur einmal starten by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/235\r\n* ci: Beta-Pipeline mit separatem manifest-beta.json by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/238\r\n* ci: Beta-Workflow per push auf master statt pull_request_target auslösen by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/239\r\n* ci: Beta-Workflow schreibt nicht mehr auf master by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/240\r\n* Downloads nicht doppelt einreihen, solange sie noch warten by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/231\r\n* Temp-Bereinigung durchsucht auch die Standardordner für Serien u… by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/236\r\n* feat: Einrichtungs-Tour durch die echte Oberfläche statt Assistent by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/242\r\n* build(deps-dev): bump vite from 8.3.5 to 8.4.4 in /Jellyfin.Plugin.MediathekViewDL/Configuration/Web/VueJS in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/243\r\n* feat: Dateinamen & NFO – Sendedatum, Titel bereinigen, Zusatz, dreistellige Folgen (#237) by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/244\r\n* feat: Plugin-Bild für Katalog und Plugin-Übersicht by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/246\r\n* feat: Downloads robuster – ZDF-Ersatzserver und Livestream-Erkennung (#237) by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/245\r\n* fix: abgerissene Downloads fortsetzen und nicht als fertig übernehmen (#223) by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/227\r\n* feat: Filter – Wochentage, Staffeln bei arte, eingebrannte Untertitel (#237) by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/247\r\n* feat: Sprachauswahl pro Abo und Schalter für klare Sprache (#237) by @CuriousApe2020 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/248\r\n* Update version to 0.8.5.0 in build.yaml by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/249\r\n\r\n\r\n**Full Changelog**: https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/compare/v0.8.4.5...v0.8.5.0",
+        "timestamp": "2026-12-18T15:23:24Z",
+        "sourceUrl": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/releases/download/v0.8.5.0/mediathek-downloader_0.8.5.0.zip",
+        "checksum": "74227ef4c221cbb10c11992177441c64",
+        "targetAbi": "12.0.0.0"
+      },
       {
         "version": "0.8.4.5",
         "changelog": "## What's Changed\r\n* Feature: MediathekViewWeb als Untertitelprovider (ISubtitleProvider) (#137) by @CatNoirBot in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/220\r\n* build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /Jellyfin.Plugin.MediathekViewDL/Configuration/Web/VueJS in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/221\r\n* Bump version to 0.8.4.5 by @CatNoir2006 in https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/pull/222\r\n\r\n\r\n**Full Changelog**: https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL/compare/v0.8.4.4...v0.8.4.5",
