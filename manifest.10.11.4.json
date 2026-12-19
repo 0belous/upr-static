@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-19T21:19:55.600Z",
+    "overview": "Generated: 2026-12-19T22:19:56.134Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.4",
-        "timestamp": "2026-12-19T21:19:55.600Z"
+        "timestamp": "2026-12-19T22:19:56.134Z"
       }
     ]
   },
@@ -34650,6 +34650,14 @@
     "repositoryUrl": "https://github.com/aussierk/jellyfin-plugin-oidc",
     "category": "Authentication",
     "versions": [
+      {
+        "version": "2.2.0.0",
+        "changelog": "New: link existing accounts to SSO from the settings page, including local and administrator accounts. New: a password sign-in page at /sso/OIDC/LocalLogin for when the login form is hidden. New: separate audio and video transcoding permissions. Fix: a first sign-in refused for having no matching role no longer leaves a new account behind. Fix: sign-in works through a server proxy (the Jellyfin server must still resolve the provider's hostnames itself). Fix: sign-in works with a base URL behind a reverse proxy. Fix: removing or replacing a link is saved immediately. Sign-in failures are shown on a readable page. Security hardening and a dependency update. Upgrade notes: Jellyfin 12.4 or later is required. If Jellyfin has a Base URL and your proxy does not add it, Server Base URL must include it. If the identity map file cannot be read, SSO sign-in is refused until it is fixed.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/aussierk/jellyfin-plugin-oidc/releases/download/v2.2.0.0/oidc-rbac.zip",
+        "checksum": "7914fa988e1bdbf234a560e41470906e",
+        "timestamp": "2026-12-19T22:17:14Z"
+      },
       {
         "version": "2.1.0.1",
         "changelog": "Fix: re-added missing Pocket ID preset and other small UI fixes",
