@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-18T23:20:38.960Z",
+    "overview": "Generated: 2026-12-19T00:19:56.550Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.0",
-        "timestamp": "2026-12-18T23:20:38.960Z"
+        "timestamp": "2026-12-19T00:19:56.550Z"
       }
     ]
   },
@@ -12304,12 +12304,20 @@
   {
     "guid": "7f4c9a2e-3b18-4d6f-9e52-8a1c6d4b2f90",
     "name": "JellyLive",
-    "description": "Theme-adaptive Xtream / TiviMate-style Live TV, VOD, and 6-hour EPG UI for Jellyfin with M3U categories, resizable VOD browser, optional fallback XMLTV EPG, and native multi-user playback.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/FitimZulfiju/jellyfin-plugin-jellylive/main/manifest.json  \nGithub: https://github.com/FitimZulfiju/jellyfin-plugin-jellylive",
-    "overview": "Theme-adaptive Xtream / TiviMate-style Live TV, VOD, and 6-hour EPG UI for Jellyfin.",
+    "description": "Theme-adaptive Live TV, VOD, and EPG Guide UI for Jellyfin with M3U categories, resizable VOD browser, configurable 6/12/24h EPG timeline, built-in themes, optional fallback XMLTV EPG, and native multi-user playback.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/FitimZulfiju/jellyfin-plugin-jellylive/main/manifest.json  \nGithub: https://github.com/FitimZulfiju/jellyfin-plugin-jellylive",
+    "overview": "Theme-adaptive Live TV, VOD, and EPG Guide UI for Jellyfin.",
     "owner": "FitimZulfiju",
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "Per-user Settings modal, 6 built-in themes + Jellyfin inheritance with themed scrollbars, 6/12/24h EPG window with auto-sized draggable splitters, dummy-EPG filtering & per-channel fallback XMLTV, 1-click Refresh EPG, unified topbar activity pill, and Show all / Load all.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v1.0.0.0/jellylive_1.0.0.0.zip",
+        "checksum": "37b7acfacf6864b4128b5ebde9cc3f87",
+        "timestamp": "2026-12-19T00:17:57Z"
+      },
       {
         "version": "0.5.0.0",
         "changelog": "Mobile top-layer search dialog (Android WebView fix), global loading overlay, compact 3-row mobile topbar, mobile Live TV controls layout fix, 150-row progressive channel rendering, and automatic per-boot cache-busting.",
@@ -18310,6 +18318,14 @@
     "overview": "Cap the resolution a user may be served, measured against the media's actual height.",
     "description": "Quality Gate lets Jellyfin administrators cap the resolution a user may be served. The cap is measured against the media's actual height, read from its video stream, so it holds whatever the file is called. Media above the cap is served as a capped transcode, or as a lower-resolution version of the same item where one exists, and requests for the original file are refused. Useful for bandwidth management and tiered access.  \n  \nUniversal Repo [✓✓✓] \nSource: https://geiserx.github.io/quality-gate/manifest.json  \nGithub: https://github.com/GeiserX/quality-gate",
     "versions": [
+      {
+        "version": "3.10.0.0",
+        "changelog": "See https://github.com/GeiserX/quality-gate/releases",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/GeiserX/quality-gate/releases/download/v3.10.0.0/quality-gate_3.10.0.0.zip",
+        "checksum": "611ef7cb118084b9b24d32cf92af8c3c",
+        "timestamp": "2026-12-18T23:43:59Z"
+      },
       {
         "version": "3.9.2.0",
         "changelog": "See https://github.com/GeiserX/quality-gate/releases",
