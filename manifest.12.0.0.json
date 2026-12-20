@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-20T06:19:57.752Z",
+    "overview": "Generated: 2026-12-20T07:19:57.379Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.0.0",
-        "timestamp": "2026-12-20T06:19:57.752Z"
+        "timestamp": "2026-12-20T07:19:57.379Z"
       }
     ]
   },
@@ -6821,8 +6821,8 @@
   {
     "guid": "7f4c9a2e-3b18-4d6f-9e52-8a1c6d4b2f90",
     "name": "JellyLive",
-    "description": "Theme-adaptive Live TV, VOD, and EPG Guide UI for Jellyfin with M3U categories, resizable VOD browser, configurable 6/12/24h EPG timeline, built-in themes, optional fallback XMLTV EPG, and native multi-user playback.  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/FitimZulfiju/jellyfin-plugin-jellylive/main/manifest.json  \nGithub: https://github.com/FitimZulfiju/jellyfin-plugin-jellylive",
-    "overview": "Theme-adaptive Live TV, VOD, and EPG Guide UI for Jellyfin.",
+    "description": "Fast, theme-adaptive Live TV, VOD Movies/Series, and EPG Guide UI for Jellyfin. Connect direct M3U, Xtream Codes, and Stalker Portal (MAC) sources with smart auto-detect and category filtering - no native tuner setup required - plus native Jellyfin Live TV support, optional XMLTV fallback EPG, TMDB metadata enrichment, custom hover-reveal player controls (-10s/+10s, Prev/Next Episode, speed, Stop, PiP, multi-device Cast picker), instant in-memory tab switching, and per-user synced Favorites & Recently Watched.  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/FitimZulfiju/jellyfin-plugin-jellylive/main/manifest.json  \nGithub: https://github.com/FitimZulfiju/jellyfin-plugin-jellylive",
+    "overview": "All-in-one IPTV player & EPG Guide for Jellyfin: Live TV, VOD Movies/Series, M3U, Xtream Codes & Stalker portals, TMDB metadata, and custom hover controls.",
     "owner": "FitimZulfiju",
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
