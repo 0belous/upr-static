@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-20T00:19:55.778Z",
+    "overview": "Generated: 2026-12-20T01:19:55.727Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-12-20T00:19:55.778Z"
+        "timestamp": "2026-12-20T01:19:55.727Z"
       }
     ]
   },
@@ -5749,6 +5749,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.8.1.0",
+        "changelog": "1.8.1 (Jellyfin 12.2 to 12.4): a fix for the settings page after the update to 1.8.0.\n\nSorry for the trouble: after updating to 1.8.0, the settings page could show its texts without any setting when the browser or a proxy in front of Jellyfin still kept a file of 1.7.\n\n- The settings page now always loads the components of its own version\n- If it is still given another version, it says so and tells what to do\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.8.1.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.8.1.0/RecoPlus_1.8.1.0.zip",
+        "checksum": "e67a3fc522d0f090b2324f17048b1c1d",
+        "timestamp": "2026-12-20T01:17:47Z"
+      },
       {
         "version": "1.8.0.0",
         "changelog": "1.8.0 (Jellyfin 12.2 to 12.4): titles already seen, set per section.\n\n- The saga rule, titles watched long ago and titles already marked are set in each section\n- Experimental: push back another version of a title already watched (remake, reboot)\n- Settings not measured yet are shown only in experimental mode\n- Editing several sections reworked; an anchored section can give several rows\n- Data folder better protected; fixes on the settings and users pages\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.8.0.0",
