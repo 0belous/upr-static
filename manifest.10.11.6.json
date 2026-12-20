@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-20T13:31:08.702Z",
+    "overview": "Generated: 2026-12-20T14:31:09.944Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.6",
-        "timestamp": "2026-12-20T13:31:08.702Z"
+        "timestamp": "2026-12-20T14:31:09.944Z"
       }
     ]
   },
@@ -3811,6 +3811,14 @@
     "overview": "Smart transcoding monitor that only alerts for format/codec incompatibility",
     "imageUrl": "https://obelous.dev/plugins/images/TranscodeGuard.webp",
     "versions": [
+      {
+        "version": "1.0.1.61",
+        "changelog": "## What's Changed\n\n- feat(gpu): spread overflow transcodes over the GPUs (b82b8d8)\n- refactor(gpu): settle the CodeQL notes on the overflow (50df672)\n- feat(gpu): send transcodes that do not fit to GPUs in another server (8da2bda)\n- refactor(limits): share the check for a job that is still running (f411990)\n- refactor(gpu): run short commands outside the nvidia-smi provider (9fc90a2)\n- chore(release): update the plugin catalogue for 1.0.1.60 (cab4895)\n\n**Full Changelog**: https://github.com/voc0der/jellyfin-plugin-transcode-guard/compare/1.0.1.60...1.0.1.61\n",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/voc0der/jellyfin-plugin-transcode-guard/releases/download/1.0.1.61/Transcode_Guard_1.0.1.61.zip",
+        "checksum": "84769dd5126458d7db87681652d23a97",
+        "timestamp": "2026-12-20T14:08:09Z"
+      },
       {
         "version": "1.0.1.60",
         "changelog": "## What's Changed\n\n- test(coverage): cover the tick, calibration, guard fallbacks and message edges, and hold 98.5% (ccd6f38)\n- refactor(monitor): drop a catch Task.Run never reaches (27f038f)\n- refactor(browser): search for the injector over a list of assemblies (f708ce7)\n- refactor(monitor): read a session's last activity directly (d25da5d)\n- test(coverage): cover the production wiring and failure paths, and hold 95% (12c0440)\n- refactor(events): catch each failure in the event store once (f6d2956)\n- chore(deps): update all non-major dependencies (#113) (b042575)\n- chore(release): update the plugin catalogue for 1.0.1.59 (9e3627e)\n\n**Full Changelog**: https://github.com/voc0der/jellyfin-plugin-transcode-guard/compare/1.0.1.59...1.0.1.60\n",
@@ -12318,6 +12326,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.0.0.1",
+        "changelog": "v2.0.0.1: Redact raw StreamUrl from non-admin live/VOD/series API responses so embedded M3U credentials never leak, add plain-language Stalker Portal test diagnostics and safe server logging (endpoint + status only), add Stalker Portal troubleshooting & credential storage docs, and surface Jellyfin 12.4.0+ requirement prominently at the top of the README",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.1/jellylive_2.0.0.1.zip",
+        "checksum": "1844efcc28e009052b087e6aa33bf078",
+        "timestamp": "2026-12-20T07:27:54Z"
+      },
       {
         "version": "1.0.1.0",
         "changelog": "v1.0.1.0: Preserve Show All / Load All list limits and scroll position on selection, add selective (×) and Clear all [N] badge for Recently Watched, fix XMLTV program description parsing bug, and add automated xUnit, Node.js, and Playwright E2E test suites",
