@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T05:31:09.645Z",
+    "overview": "Generated: 2026-12-21T06:31:09.320Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.4",
-        "timestamp": "2026-12-21T05:31:09.645Z"
+        "timestamp": "2026-12-21T06:31:09.320Z"
       }
     ]
   },
@@ -12342,6 +12342,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.1.0.0",
+        "changelog": "v2.1.0.0: Modern mobile UI redesign (compact header with centered search, floating activity pill, inline bottom tab bar with VOD picker sheet, native category dropdowns, touch video controls), VOD display modes (Grid, List, Compact), Live TV display modes (List, Compact, Grid), direct IPTV Live TV Favorites, and Import from Native Live TV migration modal in Admin",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.0/jellylive_2.1.0.0.zip",
+        "checksum": "e06b5980039920b6a633daca20b1c870",
+        "timestamp": "2026-12-21T06:29:01Z"
+      },
       {
         "version": "2.0.0.5",
         "changelog": "v2.0.0.5: Fix race condition where the zero-library JellyLive Home banner (#lf-home-section) stayed stuck above My Media even when native Live TV or other Home sections existed. Now removes the fallback immediately on non-Home routes or when native Live TV is detected, waits for My Media before injecting, and places the card inline inside My Media when media libraries exist without Live TV",
