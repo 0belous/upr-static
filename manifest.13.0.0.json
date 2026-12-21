@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 214, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T09:31:09.766Z",
+    "overview": "Generated: 2026-12-21T10:31:09.689Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2026-12-21T09:31:09.766Z"
+        "timestamp": "2026-12-21T10:31:09.689Z"
       }
     ]
   },
@@ -7496,6 +7496,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/NewBadges.webp",
     "versions": [
+      {
+        "version": "2.10.1.0",
+        "changelog": "Rettelse til Jellyfin 12.4.\n\nJellyfin 12.4 har ændret måden, baggrundsbilledet på detaljesider vises på.\nNew Badges' eget baggrundsbillede blev derfor aldrig ryddet op: der hobede sig\net lag op for hver detaljeside, du åbnede, og et gammelt lag kunne ligge oven\npå Jellyfins næste baggrundsbillede. Nu bruger det Jellyfins egne pladser og\nryddes op sammen med dem.\n\nIngen ændring på Jellyfin 12.0-12.3.\n\nKun Jellyfin 12. På 10.11 bliver du på 2.3.1.0.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Langeboi/JellyfinPlugins/releases/download/newbadges-v2.10.1.0/newbadges_2.10.1.0.zip",
+        "checksum": "5279853f49209e77c931b28f02ad742a",
+        "timestamp": "2026-12-21T10:08:00Z"
+      },
       {
         "version": "2.10.0.0",
         "changelog": "Burger-menu på brede skærme.\n\nJellyfin 12 viser kun burger-knappen i smalle vinduer. Denne version lægger en\nburger-knap i venstre side af app-baren på brede skærme også. Den åbner den\nsamme menu - med ekstra-punkterne øverst og Seerr Requests-linksene - og\nskjules igen, mens en video spiller.\n\nSlås til under \"Burger menu on desktop screens\". Ingen effekt på Jellyfin 10.11\neller i smalle vinduer.\n\nKun Jellyfin 12. På 10.11 bliver du på 2.3.1.0.",
