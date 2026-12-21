@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T21:31:11.884Z",
+    "overview": "Generated: 2026-12-21T22:31:11.588Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.0",
-        "timestamp": "2026-12-21T21:31:11.884Z"
+        "timestamp": "2026-12-21T22:31:11.588Z"
       }
     ]
   },
@@ -12358,6 +12358,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.1.0.4",
+        "changelog": "v2.1.0.4: Fix JellyLive access toggles (hide drawer/Home entry points and redirect #/jellylive when Enable JellyLive UI is off; fix Open JellyLive TV pill when Open by default is off) and add README section 'Migrating from native Jellyfin Live TV' (import first, verify, then optionally remove native tuners)",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.4/jellylive_2.1.0.4.zip",
+        "checksum": "515cca4fa049adffeebe06f86f96b439",
+        "timestamp": "2026-12-21T22:05:14Z"
+      },
       {
         "version": "2.1.0.3",
         "changelog": "v2.1.0.3: Mobile layout fixes from real Android testing - single-row compact top bar (no wrapping on narrow phones), wider bottom VOD tab with breathing room around label/count/chevron, fixed clipped EPG category dropdown with snug spacing, and compact mobile EPG grid with 2-line channel names",
@@ -35210,6 +35218,14 @@
     "description": "AudioMuse-AI Jellyfin Plugin integrates Jellyfin with the AudioMuse-AI backend. This plugin works only with the AudioMuse-AI side container, which must be installed separately. After installing both, configure the plugin with the side container's endpoint. Learn more: https://github.com/NeptuneHub/AudioMuse-AI  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/neptunehub/audiomuse-ai-plugin/master/manifest.json  \nGithub: https://github.com/neptunehub/audiomuse-ai-plugin",
     "imageUrl": "https://obelous.dev/plugins/images/AudioMuseAI.webp",
     "versions": [
+      {
+        "version": "12.2.0.0",
+        "changelog": "- fix (ab4408a)\n- Merge pull request #28 from NeptuneHub/docs/music-assistant-provider-link (9d238bb)\n- docs: link to the Music Assistant setup guide (c83f274)\n- readme update for new smart fade docs (e924b52)\n- Merge branch 'master' of https://github.com/NeptuneHub/audiomuse-ai-plugin (da800ef)\n- radme.md - update transition api (ee59b32)\n- Update README with AudioMuse-AI v3.7.3 details (7aa85cc)\n- readme update (29bc5cf)\n- ci: Update manifest.json for release v12.1.0 (65c4f35)",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/NeptuneHub/audiomuse-ai-plugin/releases/download/v12.2.0/audiomuse-ai_12.2.0.0.zip",
+        "checksum": "2eff4f92017ba7be50eb2651c2fb4d67",
+        "timestamp": "2026-12-21T21:52:56Z"
+      },
       {
         "version": "12.1.0.0",
         "changelog": "- smart_fade and transition api proxy (62955d1)\n- Add link to AudioMuse-AI third party plugins catalog (d736abc)\n- Fix typos and improve repository list formatting (3bcb512)\n- ci: Update manifest.json for release v12.0.0 (5e6059f)",
