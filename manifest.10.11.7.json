@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T03:31:09.274Z",
+    "overview": "Generated: 2026-12-21T04:31:09.011Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.7",
-        "timestamp": "2026-12-21T03:31:09.274Z"
+        "timestamp": "2026-12-21T04:31:09.011Z"
       }
     ]
   },
@@ -12342,6 +12342,22 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.0.0.5",
+        "changelog": "v2.0.0.5: Fix race condition where the zero-library JellyLive Home banner (#lf-home-section) stayed stuck above My Media even when native Live TV or other Home sections existed. Now removes the fallback immediately on non-Home routes or when native Live TV is detected, waits for My Media before injecting, and places the card inline inside My Media when media libraries exist without Live TV",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.5/jellylive_2.0.0.5.zip",
+        "checksum": "af5036871086af56109fbc3fcd973029",
+        "timestamp": "2026-12-21T04:25:05Z"
+      },
+      {
+        "version": "2.0.0.4",
+        "changelog": "v2.0.0.4: Stack Live TV channel number above logo/fallback badge to free up horizontal space, fix seek bar jumping on auto-remuxed AAC VOD streams (probed real duration + server-side -ss seeking), clear stale AAC seek state on stop/switch, and expand browser-incompatible audio codec detection (ec3, ac4, lpcm, wmav1, wmalossless, amr_nb, amr_wb)",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.4/jellylive_2.0.0.4.zip",
+        "checksum": "f7873bd3706280ba7b89d21c949ec1d2",
+        "timestamp": "2026-12-21T04:05:29Z"
+      },
       {
         "version": "2.0.0.3",
         "changelog": "v2.0.0.3: Fix mobile modal clipping (scrollable User Settings form with sticky Cancel/Save footer, responsive dvh sizing and safe-area padding across Admin Category Filter, Sync Progress, VOD Details, and Cast menu) and add automatic silent audio remux for direct VOD Movies/Series (probes AC3/EAC3/DTS/TrueHD via ffprobe, remuxes audio-only to AAC with ffmpeg -c:v copy, and flashes a subtle info notice in the top-bar activity pill)",
