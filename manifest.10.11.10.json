@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T19:31:09.985Z",
+    "overview": "Generated: 2026-12-21T20:31:10.169Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-21T19:31:09.985Z"
+        "timestamp": "2026-12-21T20:31:10.169Z"
       }
     ]
   },
@@ -41900,6 +41900,22 @@
     "category": "Metadata",
     "imageUrl": "https://obelous.dev/plugins/images/JustWatch.webp",
     "versions": [
+      {
+        "version": "10.11.2.0",
+        "changelog": "10.11.2.0 - Season links use each JustWatch site's own season word (stagione-1, Staffel-1, saison-1, ...) instead of always season-1. Run \"Resolve JustWatch links\" once to fix stored season ids.\n",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/IDisposable/jellyfin-plugin-justwatch/releases/download/v10.11.2.0/justwatch_10.11.2.0.zip",
+        "checksum": "23ca217f37e9c7bb2749a698810a573a",
+        "timestamp": "2026-12-21T19:34:23Z"
+      },
+      {
+        "version": "12.0.2.0",
+        "changelog": "10.11.2.0 - Season links use each JustWatch site's own season word (stagione-1, Staffel-1, saison-1, ...) instead of always season-1. Run \"Resolve JustWatch links\" once to fix stored season ids.\n",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/IDisposable/jellyfin-plugin-justwatch/releases/download/v10.11.2.0/justwatch_12.0.2.0.zip",
+        "checksum": "2ed19f1b269beebe75677058ec3a0c4a",
+        "timestamp": "2026-12-21T19:34:22Z"
+      },
       {
         "version": "10.11.1.0",
         "changelog": "10.11.1.0 - Build for Jellyfin ABI 12.x\n",
