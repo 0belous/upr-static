@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 332, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T02:31:08.895Z",
+    "overview": "Generated: 2026-12-21T03:31:09.274Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-21T02:31:08.895Z"
+        "timestamp": "2026-12-21T03:31:09.274Z"
       }
     ]
   },
@@ -19063,6 +19063,22 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.0.0.3",
+        "changelog": "v2.0.0.3: Fix mobile modal clipping (scrollable User Settings form with sticky Cancel/Save footer, responsive dvh sizing and safe-area padding across Admin Category Filter, Sync Progress, VOD Details, and Cast menu) and add automatic silent audio remux for direct VOD Movies/Series (probes AC3/EAC3/DTS/TrueHD via ffprobe, remuxes audio-only to AAC with ffmpeg -c:v copy, and flashes a subtle info notice in the top-bar activity pill)",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.3/jellylive_2.0.0.3.zip",
+        "checksum": "0640c5a1f4ce3bea8166727ed150c852",
+        "timestamp": "2026-12-21T03:08:48Z"
+      },
+      {
+        "version": "2.0.0.2",
+        "changelog": "v2.0.0.2: Fix Xtream cache sync JSON parse error (add User-Agent/Accept headers, strip UTF-8 BOM, handle indexed JSON object maps, normalize trailing slashes/backslashes in saved and tested URLs, and return readable redacted HTTP/content errors on empty or non-JSON responses). Also apply the same BOM/non-JSON guard and backslash trimming to StalkerClient and send User-Agent/BOM trim in M3uSourceClient",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.2/jellylive_2.0.0.2.zip",
+        "checksum": "982b8e7e04ac2037321911447471c938",
+        "timestamp": "2026-12-21T02:42:15Z"
+      },
       {
         "version": "2.0.0.1",
         "changelog": "v2.0.0.1: Redact raw StreamUrl from non-admin live/VOD/series API responses so embedded M3U credentials never leak, add plain-language Stalker Portal test diagnostics and safe server logging (endpoint + status only), add Stalker Portal troubleshooting & credential storage docs, and surface Jellyfin 12.4.0+ requirement prominently at the top of the README",
