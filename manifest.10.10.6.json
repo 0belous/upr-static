@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T23:31:09.675Z",
+    "overview": "Generated: 2026-12-22T00:31:11.019Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2026-12-21T23:31:09.675Z"
+        "timestamp": "2026-12-22T00:31:11.019Z"
       }
     ]
   },
@@ -17223,6 +17223,17 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
+      {
+        "version": "0.9.8.3",
+        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/339.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.3/JellyEmu_0.9.8.3.zip",
+        "checksum": "ab11f7fc4205d1e08d8a8c52f9eb524e",
+        "timestamp": "2026-12-21T18:00:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
       {
         "version": "0.9.7.14",
         "changelog": "Fixes for session time tracking, statistics, and sram format variable and download name, also vertically and horizontally centered render canvas.",

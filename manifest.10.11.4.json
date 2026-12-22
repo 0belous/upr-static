@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-21T23:31:09.675Z",
+    "overview": "Generated: 2026-12-22T00:31:11.019Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.4",
-        "timestamp": "2026-12-21T23:31:09.675Z"
+        "timestamp": "2026-12-22T00:31:11.019Z"
       }
     ]
   },
@@ -12359,6 +12359,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.2.0.0",
+        "changelog": "v2.2.0.0: Per-User Source Views (lightweight profiles sharing credentials & cache with Duplicate View, Duplicate, Select All/Clear, strict non-admin isolation, and server-side API + stream proxy enforcement), 85vw x 85vh split Filter Modal with draggable divider and per-channel/item toggles, optional 'Inherit Jellyfin native Live TV access for unassigned users' toggle, VOD Tab Libraries (All/Custom) alongside direct IPTV sources, and live version footer in user Settings modal. Closes #13",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.2.0.0/jellylive_2.2.0.0.zip",
+        "checksum": "96b6a0f4a5fa75d1d03874a0b9a59e14",
+        "timestamp": "2026-12-21T23:36:36Z"
+      },
+      {
         "version": "2.1.0.4",
         "changelog": "v2.1.0.4: Fix JellyLive access toggles (hide drawer/Home entry points and redirect #/jellylive when Enable JellyLive UI is off; fix Open JellyLive TV pill when Open by default is off) and add README section 'Migrating from native Jellyfin Live TV' (import first, verify, then optionally remove native tuners)",
         "targetAbi": "12.0.0.0",
@@ -18300,6 +18308,17 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
+      {
+        "version": "0.9.8.3",
+        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/339.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.3/JellyEmu_0.9.8.3.zip",
+        "checksum": "ab11f7fc4205d1e08d8a8c52f9eb524e",
+        "timestamp": "2026-12-21T18:00:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
       {
         "version": "0.9.7.14",
         "changelog": "Fixes for session time tracking, statistics, and sram format variable and download name, also vertically and horizontally centered render canvas.",
@@ -41151,6 +41170,14 @@
     "owner": "Kuschel-code",
     "category": "Video Enhancement",
     "versions": [
+      {
+        "version": "1.8.3.43",
+        "changelog": "v1.8.3.43: Fixes for upscaled videos, the queue and access rights. Upscaled videos keep their colours (they were converted with the wrong matrix and not tagged, so HD looked shifted), their audio sync, aspect ratio, rotation, all audio tracks and subtitles. A failed or cancelled job no longer deletes an earlier result. With Persist queue across restarts turned on (it is off by default), the queue now really continues after a server restart. Security: starting and cancelling jobs, listing jobs and reading frames from library items now require an administrator; any signed-in user could do that before. API scripts that use a viewer account need an administrator's key. Saving while the AI service is offline keeps the selected model, settings export and import are complete, and the copy output codec, which stored PNG frames, is replaced by libx264. The plugin works with the current AI service container; fixes in the service itself come with the 1.8.3.43 Docker images, which are published separately. Alpha testers: this update replaces the alpha and does not contain its setup wizard, video comparison, library profiles or night mode. Requires Jellyfin 12.0 or newer. GPU, HDR and TV app playback remain unverified.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Kuschel-code/JellyfinUpscalerPlugin/releases/download/v1.8.3.43/JellyfinUpscalerPlugin-1.8.3.43.zip",
+        "checksum": "bb00075f0f97c7406cf5a7cf290d447c",
+        "timestamp": "2026-12-21T23:42:15Z"
+      },
       {
         "version": "1.8.3.37",
         "changelog": "v1.8.3.37: Real-time upscaling now starts for users who are not Jellyfin administrators; the player read its settings through the admin-only plugin configuration and got a 403. Three security fixes: a library file name could run script in the admin dashboard, the library list and the job queue were open to every signed-in user, and the WebGPU AI mode sent the viewer's Jellyfin token to HuggingFace with its model downloads. New Pre-upscaled tab (from tumo07's PR #101). ImageSharp 4.1.3 replaces 3.x, which had open security advisories. In the AI service: AMD runs on ROCm, the NVIDIA and Intel images check at build time that their GPU provider loads, the Vulkan/ncnn path upscales correctly, and the model catalog names each model's licence (SPAN x2, Remacri x4 and CodeFormer are non-commercial upstream and are now marked so). Those parts need the 1.8.3.37 Docker image, which is not published as a release yet. Requires Jellyfin 12.0 or newer. Target-hardware playback, GPU and HDR acceptance remain unverified.",
