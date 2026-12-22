@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-22T04:31:10.185Z",
+    "overview": "Generated: 2026-12-22T05:31:10.021Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0",
-        "timestamp": "2026-12-22T04:31:10.185Z"
+        "timestamp": "2026-12-22T05:31:10.021Z"
       }
     ]
   },
@@ -6867,6 +6867,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.3.0.0",
+        "changelog": "v2.3.0.0: User-side Category & Channel Filtering (Layer 2 on top of admin rules) across Live TV, Movies, and Series with item counts, search, Select/Deselect all, Reset all, and optional server-verified PBKDF2-SHA256 Filter PIN; top-right VOD rating badges, non-destructive release year extraction from movie titles, shared date/favorite footer row, contextual VOD/JF origin chips, Lucide icons across modals & filters, and rem CSS cleanup. Closes #15",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.3.0.0/jellylive_2.3.0.0.zip",
+        "checksum": "c9feebe60b694f4a12d599bb03e7230a",
+        "timestamp": "2026-12-22T04:39:55Z"
+      },
       {
         "version": "2.2.0.0",
         "changelog": "v2.2.0.0: Per-User Source Views (lightweight profiles sharing credentials & cache with Duplicate View, Duplicate, Select All/Clear, strict non-admin isolation, and server-side API + stream proxy enforcement), 85vw x 85vh split Filter Modal with draggable divider and per-channel/item toggles, optional 'Inherit Jellyfin native Live TV access for unassigned users' toggle, VOD Tab Libraries (All/Custom) alongside direct IPTV sources, and live version footer in user Settings modal. Closes #13",
