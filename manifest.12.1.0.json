@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-23T13:31:12.656Z",
+    "overview": "Generated: 2026-12-23T14:31:11.660Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-12-23T13:31:12.656Z"
+        "timestamp": "2026-12-23T14:31:11.660Z"
       }
     ]
   },
@@ -3240,6 +3240,14 @@
     "description": "KometaThemes scarica le sigle di apertura e chiusura degli anime da animethemes.moe e le mette sulle pagine di serie, stagioni e film di Jellyfin. Ogni stagione riceve le sue sigle, abbinata alle voci dello stesso franchise su animethemes.moe, i file portano il titolo del brano, e una pagina nel pannello mostra e controlla ogni abbinamento. Richiede Jellyfin 12.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/iCosiSenpai/iCosiSenpai-Plugins/main/manifest.json  \nGithub: https://github.com/iCosiSenpai/iCosiSenpai-Plugins",
     "overview": "Le sigle degli anime sulle pagine di Jellyfin.",
     "versions": [
+      {
+        "version": "2.2.0.0",
+        "changelog": "KometaThemes torna a funzionare: a novembre 2026 animethemes.moe ha spento l'API REST letta da tutte le versioni precedenti, che da allora non trovavano più nulla di nuovo. Ora legge la nuova API GraphQL: voci e file sono gli stessi, quindi ciò che è già nelle cartelle non viene riscaricato. Quando il sito non risponde la pagina lo dice, con il motivo e il pulsante Try again; il controllo si ferma subito, risulta fallito nelle attività pianificate e non tocca i file. Nuovi: Try all again per gli anime che richiedono attenzione, filtro No themes, ricerca senza accenti, attività divisa per giorno con filtri, numero di file e spazio occupato, anime e scheda che restano aperti dopo un ricaricamento, mappa degli episodi più leggibile. Corretti: una risposta incompleta non vale più come «non trovato»; un controllo interrotto conserva ciò che ha scaricato; una cartella non scrivibile dà un solo errore chiaro; le sigle aggiunte da te vengono riconosciute; le impostazioni più severe sostituiscono anche i file già scaricati; le stagioni in più parti (fino a quattro, come Bleach: Thousand-Year Blood War) sono abbinate per intero; una stagione abbinata a mano riceve le sue sigle anche se la serie non ha riscontro; togliere un abbinamento sbagliato toglie anche le sue sigle; le modifiche fatte dopo il primo salvataggio delle impostazioni non vanno più perse. Migliorati uso da tastiera, accessibilità e schermi piccoli. Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/KometaThemes/releases/download/v2.2.0.0/KometaThemes.zip",
+        "checksum": "b5cda903d0b376f7a21dae91e54c1c39",
+        "timestamp": "2026-12-23T14:18:11Z"
+      },
       {
         "version": "2.1.0.0",
         "changelog": "Le stagioni vengono abbinate alle voci che animethemes.moe raggruppa con la serie, per data di uscita, numero di episodi, numero nel titolo e ordine del franchise: funziona anche senza AniList (la cui API è spenta dal 21 ottobre 2026) e senza date, unisce i due cour di una stessa stagione saltando i riassunti, divide una voce lunga tra più stagioni dando a ciascuna le sigle dei suoi episodi e salta film, OVA e spin-off nel mezzo. Corretto l'abbinamento per titolo, che nella 2.0 non funzionava mai: un filtro sbagliato restituiva le voci senza sigle, e un abbinamento manuale cancellava i file invece di scaricarli. La ricerca per titolo ora legge sinonimi e abbreviazioni, uniforma le traslitterazioni, usa il nome della cartella e l'anno e distingue film, serie e remake. Aperture e chiusure hanno limiti separati, quindi le serie lunghe tengono le ending; si usano le versioni che sfumano nell'episodio quando manca una pulita e si evitano i video con sottotitoli impressi. Jellyfin registra le sigle con un aggiornamento leggero che non interroga i provider di metadati. Nella pagina dell'anime un elenco Stagioni mostra come suona ogni stagione e Cambia abbinamento propone prima le voci dello stesso franchise; corrette le locandine stirate nella libreria. Tolti gli ID aniSearch, che animethemes.moe non conserva. Richiede Jellyfin 12.0 o successivo.",
