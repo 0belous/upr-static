@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-23T14:31:11.660Z",
+    "overview": "Generated: 2026-12-23T15:31:12.648Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.3.0",
-        "timestamp": "2026-12-23T14:31:11.660Z"
+        "timestamp": "2026-12-23T15:31:12.648Z"
       }
     ]
   },
@@ -3240,6 +3240,14 @@
     "description": "KometaThemes scarica le sigle di apertura e chiusura degli anime da animethemes.moe e le mette sulle pagine di serie, stagioni e film di Jellyfin. Ogni stagione riceve le sue sigle, abbinata alle voci dello stesso franchise su animethemes.moe, i file portano il titolo del brano, e una pagina nel pannello mostra e controlla ogni abbinamento. Richiede Jellyfin 12.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/iCosiSenpai/iCosiSenpai-Plugins/main/manifest.json  \nGithub: https://github.com/iCosiSenpai/iCosiSenpai-Plugins",
     "overview": "Le sigle degli anime sulle pagine di Jellyfin.",
     "versions": [
+      {
+        "version": "2.2.1.0",
+        "changelog": "Un anime che animethemes.moe non ha non è più un vicolo cieco: la sua pagina ha il pulsante Add from YouTube, che porta dritto al campo per incollare il link, con accanto la ricerca su YouTube già pronta per quell'anime; se i link YouTube sono spenti spiega cosa sono e propone di accenderli. Dopo aver aggiunto le sue sigle l'anime risulta pronto invece di restare segnalato a ogni controllo, e KometaThemes continua a cercarlo su animethemes.moe. Il numero proposto per una sigla aggiunta è il primo libero. Nel progetto: test automatici per gli abbinamenti fatti e tolti a mano, un controllo settimanale che animethemes.moe risponda ancora al plugin e prove anche su Jellyfin 12.3 e 12.4. Comprende la 2.2.0.0, che ha fatto tornare a funzionare KometaThemes dopo la chiusura della vecchia API di animethemes.moe. Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/KometaThemes/releases/download/v2.2.1.0/KometaThemes.zip",
+        "checksum": "da7cb4715c073b2cf9c9aa404d994d35",
+        "timestamp": "2026-12-23T15:25:01Z"
+      },
       {
         "version": "2.2.0.0",
         "changelog": "KometaThemes torna a funzionare: a novembre 2026 animethemes.moe ha spento l'API REST letta da tutte le versioni precedenti, che da allora non trovavano più nulla di nuovo. Ora legge la nuova API GraphQL: voci e file sono gli stessi, quindi ciò che è già nelle cartelle non viene riscaricato. Quando il sito non risponde la pagina lo dice, con il motivo e il pulsante Try again; il controllo si ferma subito, risulta fallito nelle attività pianificate e non tocca i file. Nuovi: Try all again per gli anime che richiedono attenzione, filtro No themes, ricerca senza accenti, attività divisa per giorno con filtri, numero di file e spazio occupato, anime e scheda che restano aperti dopo un ricaricamento, mappa degli episodi più leggibile. Corretti: una risposta incompleta non vale più come «non trovato»; un controllo interrotto conserva ciò che ha scaricato; una cartella non scrivibile dà un solo errore chiaro; le sigle aggiunte da te vengono riconosciute; le impostazioni più severe sostituiscono anche i file già scaricati; le stagioni in più parti (fino a quattro, come Bleach: Thousand-Year Blood War) sono abbinate per intero; una stagione abbinata a mano riceve le sue sigle anche se la serie non ha riscontro; togliere un abbinamento sbagliato toglie anche le sue sigle; le modifiche fatte dopo il primo salvataggio delle impostazioni non vanno più perse. Migliorati uso da tastiera, accessibilità e schermi piccoli. Richiede Jellyfin 12.0 o successivo.",
@@ -6985,12 +6993,20 @@
   {
     "guid": "82c71cde-a52b-44f1-a18e-d93eb6a35ed0",
     "name": "HoverTrailer",
-    "description": "Netflix-style trailer previews on hover for movies and series in Jellyfin  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/Fovty/HoverTrailer/master/manifest.json  \nGithub: https://github.com/Fovty/HoverTrailer",
-    "overview": "Plays the trailer of a movie or series when you hover over its card. Local trailer files and YouTube trailers are supported, with configurable position, size, background blur and player controls.",
+    "description": "Netflix-style trailer previews on hover for movies, series and seasons in Jellyfin  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/Fovty/HoverTrailer/master/manifest.json  \nGithub: https://github.com/Fovty/HoverTrailer",
+    "overview": "Plays the trailer of a movie, series or season when you hover over its card. Local trailer files and YouTube trailers are supported, with configurable position, size, background blur and player controls.",
     "owner": "Fovty",
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/HoverTrailer.webp",
     "versions": [
+      {
+        "version": "0.5.0.0",
+        "changelog": "- New: trailer previews on season cards. A season plays its own trailer if there is a local file for it (#28).\n- New: \"Use the Series Trailer for Seasons\". A season without its own trailer plays the one of its series. On by default (#28).\n- Fixed: the Halo blur follows the preview while you drag or resize it. It used to stay at the old spot until you scrolled.\n- Fixed: clicking or hovering the picture of a local trailer no longer goes through to the card underneath, which closed the preview and opened the details page. The control bar now also appears when you point at the picture.\n- Fixed: resizing a preview in a bottom corner no longer pushes its controls off-screen. The bottom left corner stays in place.\n- Fixed: a remembered position near the edge no longer puts a local trailer partly off-screen.\n- Fixed: the seek bar no longer freezes after a click on its handle.\n- Fixed: with preview audio off, unmuting a local trailer uses the configured volume instead of 100%.\n- Fixed: fullscreen shows the whole picture of a local trailer instead of cropping it, and trailers no longer have rounded corners there.\n- Fixed: progress bars no longer stay behind on cards.\n- Fixed: a click on the move handle without dragging no longer pins the preview to its current position.\n- Fixed: the settings page no longer ignores Save when a field hidden by the current mode has an invalid value.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Fovty/HoverTrailer/releases/download/v0.5.0.0/HoverTrailer-0.5.0.0-server.zip",
+        "checksum": "dd16c6ea532968b79084486228a846fd",
+        "timestamp": "2026-12-23T15:26:02Z"
+      },
       {
         "version": "0.4.2.0",
         "changelog": "- Fixed: clicking a card no longer starts its trailer a moment later. With a hover delay above two seconds the trailer used to play invisibly over the details page or the movie, with the page blurred (#27).\n- Fixed: a running or pending preview closes when you navigate to another page or start playing a video.\n- Fixed: a local trailer that fails to load no longer blocks every later preview. Direct play falls back to Jellyfin's remux once, then the preview closes with a message.\n- Fixed: a YouTube trailer that is private, removed or not embeddable closes with \"Trailer unavailable\" instead of leaving YouTube's error page on screen.\n- Fixed: the background blur stays on when one trailer replaces another.\n- Fixed: without Persistent preview, the preview closes when Jellyfin redraws or removes its card.\n- Fixed: the settings page keeps 0 for border radius, volume and opacity instead of resetting it to the default.",

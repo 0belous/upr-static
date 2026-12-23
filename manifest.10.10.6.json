@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-23T14:31:11.660Z",
+    "overview": "Generated: 2026-12-23T15:31:12.648Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2026-12-23T14:31:11.660Z"
+        "timestamp": "2026-12-23T15:31:12.648Z"
       }
     ]
   },
@@ -11659,8 +11659,8 @@
   {
     "guid": "82c71cde-a52b-44f1-a18e-d93eb6a35ed0",
     "name": "HoverTrailer",
-    "description": "Netflix-style trailer previews on hover for movies and series in Jellyfin  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/Fovty/HoverTrailer/master/manifest.json  \nGithub: https://github.com/Fovty/HoverTrailer",
-    "overview": "Plays the trailer of a movie or series when you hover over its card. Local trailer files and YouTube trailers are supported, with configurable position, size, background blur and player controls.",
+    "description": "Netflix-style trailer previews on hover for movies, series and seasons in Jellyfin  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/Fovty/HoverTrailer/master/manifest.json  \nGithub: https://github.com/Fovty/HoverTrailer",
+    "overview": "Plays the trailer of a movie, series or season when you hover over its card. Local trailer files and YouTube trailers are supported, with configurable position, size, background blur and player controls.",
     "owner": "Fovty",
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/HoverTrailer.webp",
