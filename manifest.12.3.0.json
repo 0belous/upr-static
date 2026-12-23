@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-22T23:31:11.190Z",
+    "overview": "Generated: 2026-12-23T00:31:12.362Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.3.0",
-        "timestamp": "2026-12-22T23:31:11.190Z"
+        "timestamp": "2026-12-23T00:31:12.362Z"
       }
     ]
   },
@@ -6884,12 +6884,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
-        "version": "2.3.1.0",
-        "changelog": "v2.3.1.0: Fix mobile fullscreen landscape cropping (override mobile max-height/aspect-ratio on :fullscreen, :-webkit-full-screen, and fake fullscreen with body scroll lock and exit icon sync); add compact bottom-right Player Settings popup (sliders icon) with Fit / Fill (crop) / Stretch aspect modes and 0.5x-2x playback speed; improve Picture-in-Picture with WebKit support, state sync, and error toasts; align mobile spacing with desktop rem values. Closes #17",
+        "version": "2.3.2.0",
+        "changelog": "v2.3.2.0: Fix real-phone landscape fullscreen cutoff & aspect ratio controls (pin .lf-video with position:absolute inset:0, lock fullscreen to fixed 100%x100% with safe-area padding, remove native video/webkitEnterFullscreen fallback so Player Settings stays accessible, enforce inline object-fit !important, add best-effort landscape orientation lock/unlock)",
         "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.3.1.0/jellylive_2.3.1.0.zip",
-        "checksum": "fd806ca61658cc0c090786eb84da1a9d",
-        "timestamp": "2026-12-22T23:19:11Z"
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.3.2.0/jellylive_2.3.2.0.zip",
+        "checksum": "6a4500b365fa5932003390b8594ecbd7",
+        "timestamp": "2026-12-23T00:02:38Z"
       }
     ]
   },
