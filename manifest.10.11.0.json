@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-22T22:31:11.933Z",
+    "overview": "Generated: 2026-12-22T23:31:11.190Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.0",
-        "timestamp": "2026-12-22T22:31:11.933Z"
+        "timestamp": "2026-12-22T23:31:11.190Z"
       }
     ]
   },
@@ -12383,156 +12383,12 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
-        "version": "2.3.0.0",
-        "changelog": "v2.3.0.0: User-side Category & Channel Filtering (Layer 2 on top of admin rules) across Live TV, Movies, and Series with item counts, search, Select/Deselect all, Reset all, and optional server-verified PBKDF2-SHA256 Filter PIN; top-right VOD rating badges, non-destructive release year extraction from movie titles, shared date/favorite footer row, contextual VOD/JF origin chips, Lucide icons across modals & filters, and rem CSS cleanup. Closes #15",
+        "version": "2.3.1.0",
+        "changelog": "v2.3.1.0: Fix mobile fullscreen landscape cropping (override mobile max-height/aspect-ratio on :fullscreen, :-webkit-full-screen, and fake fullscreen with body scroll lock and exit icon sync); add compact bottom-right Player Settings popup (sliders icon) with Fit / Fill (crop) / Stretch aspect modes and 0.5x-2x playback speed; improve Picture-in-Picture with WebKit support, state sync, and error toasts; align mobile spacing with desktop rem values. Closes #17",
         "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.3.0.0/jellylive_2.3.0.0.zip",
-        "checksum": "c9feebe60b694f4a12d599bb03e7230a",
-        "timestamp": "2026-12-22T04:39:55Z"
-      },
-      {
-        "version": "2.2.0.0",
-        "changelog": "v2.2.0.0: Per-User Source Views (lightweight profiles sharing credentials & cache with Duplicate View, Duplicate, Select All/Clear, strict non-admin isolation, and server-side API + stream proxy enforcement), 85vw x 85vh split Filter Modal with draggable divider and per-channel/item toggles, optional 'Inherit Jellyfin native Live TV access for unassigned users' toggle, VOD Tab Libraries (All/Custom) alongside direct IPTV sources, and live version footer in user Settings modal. Closes #13",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.2.0.0/jellylive_2.2.0.0.zip",
-        "checksum": "96b6a0f4a5fa75d1d03874a0b9a59e14",
-        "timestamp": "2026-12-21T23:36:36Z"
-      },
-      {
-        "version": "2.1.0.4",
-        "changelog": "v2.1.0.4: Fix JellyLive access toggles (hide drawer/Home entry points and redirect #/jellylive when Enable JellyLive UI is off; fix Open JellyLive TV pill when Open by default is off) and add README section 'Migrating from native Jellyfin Live TV' (import first, verify, then optionally remove native tuners)",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.4/jellylive_2.1.0.4.zip",
-        "checksum": "515cca4fa049adffeebe06f86f96b439",
-        "timestamp": "2026-12-21T22:05:14Z"
-      },
-      {
-        "version": "2.1.0.3",
-        "changelog": "v2.1.0.3: Mobile layout fixes from real Android testing - single-row compact top bar (no wrapping on narrow phones), wider bottom VOD tab with breathing room around label/count/chevron, fixed clipped EPG category dropdown with snug spacing, and compact mobile EPG grid with 2-line channel names",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.3/jellylive_2.1.0.3.zip",
-        "checksum": "5caeded127f7295299e305820eb8cf82",
-        "timestamp": "2026-12-21T19:26:04Z"
-      },
-      {
-        "version": "2.1.0.2",
-        "changelog": "v2.1.0.2: Mobile VOD tab polish - separate count badge matching the picker menu (fixes mashed VOD12410 label) and replace the tiny dot-like triangle with a crisp CSS upward chevron",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.2/jellylive_2.1.0.2.zip",
-        "checksum": "79623fb32c92d0c0c4ddcc53722e4333",
-        "timestamp": "2026-12-21T18:07:36Z"
-      },
-      {
-        "version": "2.1.0.1",
-        "changelog": "v2.1.0.1: Fix Xtream Codes sync failing with binary/garbled text on providers that compress list responses (gzip, deflate, brotli - including panels that omit Content-Encoding). Add explicit decompression with magic-byte fallback, readable redacted hex diagnostics for undecodable payloads, server-side warning logs, and proper text wrapping inside the sync modal error box",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.1/jellylive_2.1.0.1.zip",
-        "checksum": "318c5c5f9369e01abe31972ca2d5105e",
-        "timestamp": "2026-12-21T07:06:13Z"
-      },
-      {
-        "version": "2.1.0.0",
-        "changelog": "v2.1.0.0: Modern mobile UI redesign (compact header with centered search, floating activity pill, inline bottom tab bar with VOD picker sheet, native category dropdowns, touch video controls), VOD display modes (Grid, List, Compact), Live TV display modes (List, Compact, Grid), direct IPTV Live TV Favorites, and Import from Native Live TV migration modal in Admin",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.1.0.0/jellylive_2.1.0.0.zip",
-        "checksum": "e06b5980039920b6a633daca20b1c870",
-        "timestamp": "2026-12-21T06:29:01Z"
-      },
-      {
-        "version": "2.0.0.5",
-        "changelog": "v2.0.0.5: Fix race condition where the zero-library JellyLive Home banner (#lf-home-section) stayed stuck above My Media even when native Live TV or other Home sections existed. Now removes the fallback immediately on non-Home routes or when native Live TV is detected, waits for My Media before injecting, and places the card inline inside My Media when media libraries exist without Live TV",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.5/jellylive_2.0.0.5.zip",
-        "checksum": "af5036871086af56109fbc3fcd973029",
-        "timestamp": "2026-12-21T04:25:05Z"
-      },
-      {
-        "version": "2.0.0.4",
-        "changelog": "v2.0.0.4: Stack Live TV channel number above logo/fallback badge to free up horizontal space, fix seek bar jumping on auto-remuxed AAC VOD streams (probed real duration + server-side -ss seeking), clear stale AAC seek state on stop/switch, and expand browser-incompatible audio codec detection (ec3, ac4, lpcm, wmav1, wmalossless, amr_nb, amr_wb)",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.4/jellylive_2.0.0.4.zip",
-        "checksum": "f7873bd3706280ba7b89d21c949ec1d2",
-        "timestamp": "2026-12-21T04:05:29Z"
-      },
-      {
-        "version": "2.0.0.3",
-        "changelog": "v2.0.0.3: Fix mobile modal clipping (scrollable User Settings form with sticky Cancel/Save footer, responsive dvh sizing and safe-area padding across Admin Category Filter, Sync Progress, VOD Details, and Cast menu) and add automatic silent audio remux for direct VOD Movies/Series (probes AC3/EAC3/DTS/TrueHD via ffprobe, remuxes audio-only to AAC with ffmpeg -c:v copy, and flashes a subtle info notice in the top-bar activity pill)",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.3/jellylive_2.0.0.3.zip",
-        "checksum": "0640c5a1f4ce3bea8166727ed150c852",
-        "timestamp": "2026-12-21T03:08:48Z"
-      },
-      {
-        "version": "2.0.0.2",
-        "changelog": "v2.0.0.2: Fix Xtream cache sync JSON parse error (add User-Agent/Accept headers, strip UTF-8 BOM, handle indexed JSON object maps, normalize trailing slashes/backslashes in saved and tested URLs, and return readable redacted HTTP/content errors on empty or non-JSON responses). Also apply the same BOM/non-JSON guard and backslash trimming to StalkerClient and send User-Agent/BOM trim in M3uSourceClient",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.2/jellylive_2.0.0.2.zip",
-        "checksum": "982b8e7e04ac2037321911447471c938",
-        "timestamp": "2026-12-21T02:42:15Z"
-      },
-      {
-        "version": "2.0.0.1",
-        "changelog": "v2.0.0.1: Redact raw StreamUrl from non-admin live/VOD/series API responses so embedded M3U credentials never leak, add plain-language Stalker Portal test diagnostics and safe server logging (endpoint + status only), add Stalker Portal troubleshooting & credential storage docs, and surface Jellyfin 12.4.0+ requirement prominently at the top of the README",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.0.0.1/jellylive_2.0.0.1.zip",
-        "checksum": "1844efcc28e009052b087e6aa33bf078",
-        "timestamp": "2026-12-20T07:27:54Z"
-      },
-      {
-        "version": "1.0.1.0",
-        "changelog": "v1.0.1.0: Preserve Show All / Load All list limits and scroll position on selection, add selective (×) and Clear all [N] badge for Recently Watched, fix XMLTV program description parsing bug, and add automated xUnit, Node.js, and Playwright E2E test suites",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v1.0.1.0/jellylive_1.0.1.0.zip",
-        "checksum": "814c5ee8f1a1729e66af47d00f2e64ac",
-        "timestamp": "2026-12-19T23:26:17Z"
-      },
-      {
-        "version": "1.0.0.0",
-        "changelog": "Per-user Settings modal, 6 built-in themes + Jellyfin inheritance with themed scrollbars, 6/12/24h EPG window with auto-sized draggable splitters, dummy-EPG filtering & per-channel fallback XMLTV, 1-click Refresh EPG, unified topbar activity pill, and Show all / Load all.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v1.0.0.0/jellylive_1.0.0.0.zip",
-        "checksum": "37b7acfacf6864b4128b5ebde9cc3f87",
-        "timestamp": "2026-12-19T00:17:57Z"
-      },
-      {
-        "version": "0.5.0.0",
-        "changelog": "Mobile top-layer search dialog (Android WebView fix), global loading overlay, compact 3-row mobile topbar, mobile Live TV controls layout fix, 150-row progressive channel rendering, and automatic per-boot cache-busting.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v0.5.0.0/jellylive_0.5.0.0.zip",
-        "checksum": "725ffca0c1721e3a5605b172d2f4d88e",
-        "timestamp": "2026-12-09T18:56:14Z"
-      },
-      {
-        "version": "0.4.9.0",
-        "changelog": "Release v0.4.9.0 — HTML-only FileTransformation guard, mobile search tap/focus & debounce fix, 18s stream watchdog + Stop button, unified fast Refresh All.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v0.4.9.0/jellylive_0.4.9.0.zip",
-        "checksum": "cce1e2b418351ff49ff447d00bd32c24",
-        "timestamp": "2026-12-09T17:07:59Z"
-      },
-      {
-        "version": "0.4.8.0",
-        "changelog": "Fix FileTransformation injecting into login chunk.js, fix mobile search tap/focus & debounce, add 18s stream watchdog + Stop button, unify Refresh All.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v0.4.8.0/jellylive_0.4.8.0.zip",
-        "checksum": "01656846f56c1c5f04b8d03d9d918f36",
-        "timestamp": "2026-12-09T17:00:00Z"
-      },
-      {
-        "version": "0.4.7.0",
-        "changelog": "Release v0.4.7.0 — see GitHub Release notes.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v0.4.7.0/jellylive_0.4.7.0.zip",
-        "checksum": "6ea9769b9521cc1a28bcca02577addc7",
-        "timestamp": "2026-12-07T05:53:00Z"
-      },
-      {
-        "version": "0.4.6.0",
-        "changelog": "Release v0.4.6.0 — see GitHub Release notes.",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v0.4.6.0/livefin_0.4.6.0.zip",
-        "checksum": "131cad650042785cdd3134050206032a",
-        "timestamp": "2026-12-07T03:46:49Z"
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.3.1.0/jellylive_2.3.1.0.zip",
+        "checksum": "fd806ca61658cc0c090786eb84da1a9d",
+        "timestamp": "2026-12-22T23:19:11Z"
       }
     ]
   },
