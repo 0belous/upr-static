@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-23T05:31:11.056Z",
+    "overview": "Generated: 2026-12-23T06:31:13.251Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0",
-        "timestamp": "2026-12-23T05:31:11.056Z"
+        "timestamp": "2026-12-23T06:31:13.251Z"
       }
     ]
   },
@@ -6883,6 +6883,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.4.0.0",
+        "changelog": "v2.4.0.0: Player selector (HTML5/Jellyfin default, JellyLive OSD, VLC/mpv/IINA/.m3u/custom URL template with server-synced prefs), Jellyfin-style OSD controls (Favorites heart, Bookmark, Quality selector, Playback Info, live time-shifting & clickable LIVE pill, elapsed/remaining & Ends at, rating chip, theme-synced accent, YouTube-style double-tap seek with flash pill), full-height Live TV/Movies/Series players with slide-over Guide/Episodes drawers (right drawer desktop, bottom sheet mobile), mobile vertical volume slider popup & icon-only toolbar buttons, automatic M3U x-tvg-url/url-tvg EPG support, server-synced theme/UI prefs, and modular Web/js + Web/styles split",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.4.0.0/jellylive_2.4.0.0.zip",
+        "checksum": "4c23c7dbf1d85cb7d02b83eee3996c63",
+        "timestamp": "2026-12-23T05:48:38Z"
+      },
       {
         "version": "2.3.2.0",
         "changelog": "v2.3.2.0: Fix real-phone landscape fullscreen cutoff & aspect ratio controls (pin .lf-video with position:absolute inset:0, lock fullscreen to fixed 100%x100% with safe-area padding, remove native video/webkitEnterFullscreen fallback so Player Settings stays accessible, enforce inline object-fit !important, add best-effort landscape orientation lock/unlock)",
