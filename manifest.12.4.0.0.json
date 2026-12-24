@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 308, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-24T18:31:12.836Z",
+    "overview": "Generated: 2026-12-24T19:31:14.149Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0.0",
-        "timestamp": "2026-12-24T18:31:12.836Z"
+        "timestamp": "2026-12-24T19:31:14.149Z"
       }
     ]
   },
@@ -2900,6 +2900,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.4.0.0",
+        "changelog": "Sei modi in più per ricevere i messaggi, ognuno con la sua guida: Gotify, Pushover, Slack, Matrix, Apprise (più di cento altri servizi, con un file compose già pronto) e webhook per i tuoi programmi, come Home Assistant o n8n. Se un servizio resta spento per un po’, i messaggi aspettano invece di perdersi. Con Apprise è l’amministratore a collegare le persone. Versione di prova: Gotify, Matrix e Apprise sono provati con i programmi veri, Pushover e Slack solo fin dove non serve un account.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.4.0/neverfin_0.4.0.0.zip",
+        "checksum": "1d1490b7628835e215ebfeedd97f7eba",
+        "timestamp": "2026-12-24T18:28:46Z"
+      },
       {
         "version": "0.3.0.0",
         "changelog": "Ognuno decide dove arrivano i propri messaggi. Nuova pagina personale per tutti gli utenti, all’indirizzo del tuo Jellyfin seguito da /NeverFin: si entra con il proprio account, si collegano i canali, si manda una prova, si sceglie la lingua. Nuovi canali: ntfy (pubblico o su un tuo server), Discord ed email, ognuno con la sua guida. Nuovo “Prova e correggi”: guarda che cosa direbbe NeverFin di una stagione e, se sbaglia, indica l’anime, l’opera o il capitolo giusto. L’aggiornamento conserva bot, telefoni collegati e messaggi in attesa. Versione di prova: Telegram, Discord ed email non sono ancora stati provati con account veri.",
