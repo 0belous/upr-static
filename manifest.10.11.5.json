@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-24T08:31:14.251Z",
+    "overview": "Generated: 2026-12-24T09:31:12.862Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.5",
-        "timestamp": "2026-12-24T08:31:14.251Z"
+        "timestamp": "2026-12-24T09:31:12.862Z"
       }
     ]
   },
@@ -12414,6 +12414,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.5.2.0",
+        "changelog": "v2.5.2.0: Added Stalker portal Series seasons/episodes support (both series[] episode arrays and nested season_id portals) and episode playback resolution, wired the stream diagnostics card into direct VOD Movies and Series episodes, added server-side MKV/AVI -> fragmented MP4/AAC auto-remux in StreamProxyService (single connection, zero extra probes), removed parallel VOD /probe requests to prevent max-1-connection HTTP 429 bursts, parsed real Duration from ffmpeg stderr (exposed via /duration) plus SourceVodItemDto.Duration and unknown-duration UI handling so Movies and Series show rock-steady timing even when Stalker returns TIME=N/a, added HTTP 456 fast-fail auth mapping, and caught ResolveTargetAsync errors in ProbeAudio",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.5.2.0/jellylive_2.5.2.0.zip",
+        "checksum": "d6935209a35b6229d895e53fd2f920d1",
+        "timestamp": "2026-12-24T09:18:01Z"
+      },
       {
         "version": "2.5.1.0",
         "changelog": "v2.5.1.0: Fixed Stalker portal live playback (bind session with get_profile after handshake, use canonical ffrt http://localhost/ch/{id} for stale /play/live.php cmds, pass mac on create_link, fill empty stream= from channel id, 15s create_link cache to prevent HTTP 429 bursts, split MAG200 portal UA from plain VLC/3.0.20 stream UA), added fast HTTP 415 handoff for live video/mp2t streams so hls.js jumps straight to mpegts.js instead of hanging on Tuning, forwarded custom User-Agent for non-Stalker sources, caught HttpRequestException in /diagnose and stream proxy so HTTP 429/460/511 render clear diagnostic cards, stopped retrying/falling back on hard auth/block codes (401/403/409/429/451/460/461/511), lowered hls.js manifest/level retries to 1, and removed URL paths from non-2xx proxy logs so Xtream credentials are never logged",
