@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 319, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-24T05:31:59.440Z",
+    "overview": "Generated: 2026-12-24T06:31:12.254Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.4",
-        "timestamp": "2026-12-24T05:31:59.440Z"
+        "timestamp": "2026-12-24T06:31:12.254Z"
       }
     ]
   },
@@ -12414,6 +12414,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.5.0.0",
+        "changelog": "v2.5.0.0: Bundled hls.min.js & mpegts.min.js locally (zero external CDN dependency), added backend stream diagnostics endpoint (/diagnose) with IPTVnator-style error card (Retry, Copy redacted JSON diagnostics, collapsible Technical details), fixed Live TV 10s buffer freeze & channel-zap race (Issue #22), removed unused external players and defaulted to JellyLive OSD, added server-synced VOD Favorites & Recents across devices, mobile Live TV Categories & VOD bottom sheets with soft-keyboard viewport lift, sort/filter popover menus with combined direction toggles & Reset filters, mobile-only Channels header search & dynamic VOD search placeholder, 2-column Settings theme picker with solid footer & bounded scrollbar, mobile fullscreen bar lock, scrollable Live TV OSD settings (hidden speed row), animated Episodes border cue, transparent theme-adaptive scrollbars, and modular template/JS refactor",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/jellyfin-plugin-jellylive/releases/download/v2.5.0.0/jellylive_2.5.0.0.zip",
+        "checksum": "e5700724d078b7a0fc2e86e946b381b3",
+        "timestamp": "2026-12-24T05:28:10Z"
+      },
       {
         "version": "2.4.0.0",
         "changelog": "v2.4.0.0: Player selector (HTML5/Jellyfin default, JellyLive OSD, VLC/mpv/IINA/.m3u/custom URL template with server-synced prefs), Jellyfin-style OSD controls (Favorites heart, Bookmark, Quality selector, Playback Info, live time-shifting & clickable LIVE pill, elapsed/remaining & Ends at, rating chip, theme-synced accent, YouTube-style double-tap seek with flash pill), full-height Live TV/Movies/Series players with slide-over Guide/Episodes drawers (right drawer desktop, bottom sheet mobile), mobile vertical volume slider popup & icon-only toolbar buttons, automatic M3U x-tvg-url/url-tvg EPG support, server-synced theme/UI prefs, and modular Web/js + Web/styles split",
