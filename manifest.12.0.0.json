@@ -2,8 +2,8 @@
   {
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
-    "description": "Aggregated: 306, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-24T16:31:13.551Z",
+    "description": "Aggregated: 307, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
+    "overview": "Generated: 2026-12-24T17:31:14.768Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.0.0",
-        "timestamp": "2026-12-24T16:31:13.551Z"
+        "timestamp": "2026-12-24T17:31:14.768Z"
       }
     ]
   },
@@ -2888,6 +2888,25 @@
         "sourceUrl": "https://github.com/SpeeDFireCZE/jellycanvas/releases/download/1.0.0/jellycanvas_1.0.0.0.zip",
         "checksum": "e96671fda4ecd85b11301fe90de3350a",
         "timestamp": "2026-09-14T12:39:19Z"
+      }
+    ]
+  },
+  {
+    "guid": "4397420c-0d99-442c-90c1-6dd636036e5b",
+    "name": "NeverFin",
+    "description": "Quando finisci una stagione di un anime, NeverFin ti scrive sul telefono da quale capitolo del manga, manhwa o light novel continuare a leggere e che cosa guardare dopo. Segue gli ID, non indovina: se un dato non è sicuro, lo dice. Richiede Jellyfin 12.0 o successivo.  \n  \nUniversal Repo [✓✓✓] \nSource: https://raw.githubusercontent.com/iCosiSenpai/iCosiSenpai-Plugins/main/manifest.json  \nGithub: https://github.com/iCosiSenpai/iCosiSenpai-Plugins",
+    "overview": "La stagione è finita, la storia no: da dove continuare a leggere e che cosa guardare dopo.",
+    "owner": "iCosiSenpai",
+    "category": "Notifications",
+    "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
+    "versions": [
+      {
+        "version": "0.2.0.0",
+        "changelog": "Prima versione completa: quando finisci una stagione di un anime, un messaggio su Telegram ti dice da quale capitolo e volume continuare a leggere, quanto manca, se l'opera è conclusa e che cosa guardare dopo, con ciò che hai già in libreria. Una guida nella pagina del plugin collega bot e telefono in circa tre minuti. Se i dati non sono sicuri, il messaggio lo dice invece di indovinare. Versione di prova: per ora i telefoni li collega l'amministratore, e le associazioni sbagliate non si correggono ancora a mano.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.2.0/neverfin_0.2.0.0.zip",
+        "checksum": "0517784523615222853e591ae38345f5",
+        "timestamp": "2026-12-24T02:57:06Z"
       }
     ]
   },
