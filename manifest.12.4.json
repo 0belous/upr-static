@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 308, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-24T20:31:14.733Z",
+    "overview": "Generated: 2026-12-24T21:31:17.647Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-24T20:31:14.733Z"
+        "timestamp": "2026-12-24T21:31:17.647Z"
       }
     ]
   },
@@ -2900,6 +2900,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.6.0.0",
+        "changelog": "Segui una serie e ricevi un messaggio solo quando cambia qualcosa davvero: un seguito annunciato, una data, un’uscita, l’arrivo nella tua libreria, un nuovo volume. Ogni cosa una volta sola. Su Telegram ci sono i pulsanti Seguila, Già letto e Non mi interessa; le stesse scelte stanno nella tua pagina, in “Le tue serie”, e valgono per tutta la storia. Se nella libreria mancano gli ultimi episodi, il messaggio dice quali. Chi ha l’account disattivato non riceve più niente. L’aggiornamento conserva tutto; le serie finite prima non sono nell’elenco. Versione di prova: Telegram, Discord ed email non sono ancora provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.6.0/neverfin_0.6.0.0.zip",
+        "checksum": "e1cfe5f621758c7a408fd2844776441e",
+        "timestamp": "2026-12-24T20:46:30Z"
+      },
       {
         "version": "0.5.0.0",
         "changelog": "Ognuno decide che cosa sapere, dove e quando. Nella pagina personale ci sono tre profili pronti (Essenziale, Consigliato, Tutto) oppure “Scelgo io”: dove continuare a leggere, che cosa guardare e “non c’è altro”, ciascuno sul canale che vuoi. I messaggi arrivano subito, oppure tutti insieme una volta al giorno o alla settimana, con ore di silenzio, un massimo al giorno e il tuo fuso orario: ciò che aspetta non si perde. L’amministratore sceglie i valori iniziali e quali canali si possono collegare da soli. Cambia una cosa: se una storia finisce e non c’è altro, NeverFin non scrive più, salvo con il profilo Tutto. L’aggiornamento conserva tutto. Versione di prova: Telegram, Discord ed email non sono ancora provati con account veri.",
