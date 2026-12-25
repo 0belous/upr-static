@@ -2,8 +2,8 @@
   {
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
-    "description": "Aggregated: 321, Sources: 257.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-25T00:31:15.962Z",
+    "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
+    "overview": "Generated: 2026-12-25T01:06:38.994Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.7",
-        "timestamp": "2026-12-25T00:31:15.962Z"
+        "timestamp": "2026-12-25T01:06:38.994Z"
       }
     ]
   },
@@ -5414,6 +5414,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.7.0.0",
+        "changelog": "Se vuoi, un’AI scrive le prime righe del messaggio e la riga sullo schermo. I dati li mette sempre NeverFin: ogni testo passa un controllo, e se contiene un numero, un titolo o un link inventato parte il messaggio normale. Una guida per ogni servizio: Claude, OpenAI, DeepSeek, OpenCode, Ollama in casa o nel cloud, o uno compatibile. Scegli tono, istruzioni e un limite di richieste al giorno; nella pagina vedi tutto quello che l’AI riceve. Se non la accendi non cambia niente. L’aggiornamento conserva tutto. Versione di prova: con un account vero è provato solo DeepSeek; i modelli molto piccoli di Ollama non passano il controllo; Telegram, Discord ed email non sono ancora provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.7.0/neverfin_0.7.0.0.zip",
+        "checksum": "1d278c044befeff2e16df20d37cfa4a5",
+        "timestamp": "2026-12-25T00:27:49Z"
+      },
       {
         "version": "0.6.0.0",
         "changelog": "Segui una serie e ricevi un messaggio solo quando cambia qualcosa davvero: un seguito annunciato, una data, un’uscita, l’arrivo nella tua libreria, un nuovo volume. Ogni cosa una volta sola. Su Telegram ci sono i pulsanti Seguila, Già letto e Non mi interessa; le stesse scelte stanno nella tua pagina, in “Le tue serie”, e valgono per tutta la storia. Se nella libreria mancano gli ultimi episodi, il messaggio dice quali. Chi ha l’account disattivato non riceve più niente. L’aggiornamento conserva tutto; le serie finite prima non sono nell’elenco. Versione di prova: Telegram, Discord ed email non sono ancora provati con account veri.",
@@ -26504,6 +26512,289 @@
         "sourceUrl": "https://github.com/xiaolee-lab/jellyfin-plugin-strmposter/releases/download/v1.0.0.0/StrmPosterForJellyfin.zip"
       }
     ]
+  },
+  {
+    "guid": "b7f2c2f8-9d84-4a3e-8f6c-1e5a0d7c9b10",
+    "name": "AngelFin",
+    "description": "Community-powered content filtering: mute or skip unwanted content during playback.  \n  \nUniversal Repo [✓] \nSource: https://chiappone.github.io/angelfin-plugin/manifest.json  \nGithub: https://github.com/chiappone/angelfin-plugin",
+    "overview": "Playback enforcement and filter generation for AngelFin filters in Jellyfin 12.4.",
+    "owner": "chiappone",
+    "category": "General",
+    "versions": [
+      {
+        "version": "0.5.3.2",
+        "changelog": "Release v0.5.3.2: require administrator sign-in for all plugin routes\n\nSecurity: every /AngelFin/* plugin route now requires Jellyfin administrator\nsign-in (the RequiresElevation policy). Anonymous requests return 401, including\n/ AngelFin, /AngelFin/dashboard, /AngelFin/generate, /AngelFin/styles.css and\n/AngelFin/claims. Update to this release. The settings page and dashboard cards\ncontinue to work for signed-in administrators via scripted requests carrying the\nweb client's Authorization header.\n\nExternal scripts and the legacy mute watcher must send a Jellyfin API key in the\nAuthorization header when calling plugin routes; Jellyfin API keys carry the\nadministrator role in Jellyfin 12.4.\n\nAlso includes truthful scan evidence (subtitle quality gate, track choice,\ncoverage/method/analysis evidence), selective subtitle dedupe, revision publish\ntargeting, and release/rollback hardening.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.3.2/AngelFin_0.5.3.2.zip",
+        "checksum": "436771F3EF5B899B64D08DB9E39C8225",
+        "timestamp": "2026-12-24T18:05:28Z"
+      },
+      {
+        "version": "0.5.3.1",
+        "changelog": "fix(session): resolve active audio track by absolute media-stream index (v0.5.3.1)\n\nAudioStreamIndex is Jellyfin's absolute media stream index (video=0, first\naudio=1) but AudioTrackBindingService indexed the filtered audio-only\nlanguage list with it, so single-audio-track files resolved null and all\nlanguage mutes degraded to report-only. Snapshots now carry AudioTracks\n(index, language, default flag); binding looks the selected track up by its\nreal Index, falls back to the single/unambiguous default track when no index\nis reported, and stays unknown for missing/non-audio indexes. Coordinator\nchange detection tracks the same list. ISO 639-1/2 equivalence preserved.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.3.1/AngelFin_0.5.3.1.zip",
+        "checksum": "F09654186EBC585D855CD1C1E0F935F2",
+        "timestamp": "2026-12-23T19:33:53Z"
+      },
+      {
+        "version": "0.5.3.0",
+        "changelog": "docs: spec v0.3.2 and PLG fix notes for playback caps/clustering/seek/audio binding",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.3.0/AngelFin_0.5.3.0.zip",
+        "checksum": "0C3C5C7C45180796F2D903F4CF4863C3",
+        "timestamp": "2026-12-23T18:45:27Z"
+      },
+      {
+        "version": "0.5.2.4",
+        "changelog": "feat(community): record publication identity on fetch deploy (v0.5.2.4)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.2.4/AngelFin_0.5.2.4.zip",
+        "checksum": "F6AB261A49C74D87921E553E34E29120",
+        "timestamp": "2026-12-22T04:06:53Z"
+      },
+      {
+        "version": "0.5.2.3",
+        "changelog": "feat(dashboard): drop Edition column; Published cell is a single published/unpublished pill (v0.5.2.3)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.2.3/AngelFin_0.5.2.3.zip",
+        "checksum": "469B2B88F43D006E33A2CC49ABD6EAB9",
+        "timestamp": "2026-12-22T03:55:59Z"
+      },
+      {
+        "version": "0.5.2.2",
+        "changelog": "feat(dashboard): Compatibility wording; drop Revision/Match status/Bound edition columns (v0.5.2.2)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.2.2/AngelFin_0.5.2.2.zip",
+        "checksum": "BA77A6109E8ECEB9D7AC163BBB0CEF2D",
+        "timestamp": "2026-12-22T03:42:20Z"
+      },
+      {
+        "version": "0.5.2.1",
+        "changelog": "fix(inventory): load persisted snapshot at construction; series fit uses episode coordinates (v0.5.2.1)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.2.1/AngelFin_0.5.2.1.zip",
+        "checksum": "4884847EF8267195651F1223E94516DB",
+        "timestamp": "2026-12-22T01:52:38Z"
+      },
+      {
+        "version": "0.5.2.0",
+        "changelog": "feat(dashboard): pre-flight Library fit indicator for loaded filters (v0.5.2.0)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.2.0/AngelFin_0.5.2.0.zip",
+        "checksum": "71724644F67E43831D6AD6805E080198",
+        "timestamp": "2026-12-22T01:44:02Z"
+      },
+      {
+        "version": "0.5.1.1",
+        "changelog": "fix(browse): use delegated button for settings-shell Browse Install (v0.5.1.1)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.1.1/AngelFin_0.5.1.1.zip",
+        "checksum": "851ED3D39F79D20E301F9A8E518B6B71",
+        "timestamp": "2026-12-22T01:15:36Z"
+      },
+      {
+        "version": "0.5.1.0",
+        "changelog": "feat(jcf): JCF sidecar import for playback matching (v0.5.1.0)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.1.0/AngelFin_0.5.1.0.zip",
+        "checksum": "09DAE8320DE3E6C8AB4BF06C8183202C",
+        "timestamp": "2026-12-22T00:33:14Z"
+      },
+      {
+        "version": "0.5.0.8",
+        "changelog": "fix(subtitles): reject wrong-show episode subtitles by prefix title match and runtime check (v0.5.0.8)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.8/AngelFin_0.5.0.8.zip",
+        "checksum": "1DA191306D351FCA9C79C412F36FC149",
+        "timestamp": "2026-12-21T23:27:26Z"
+      },
+      {
+        "version": "0.5.0.7",
+        "changelog": "feat: search loaded filters in the plugin dashboard (v0.5.0.7)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.7/AngelFin_0.5.0.7.zip",
+        "checksum": "CC58648E3718BDF1771B4655B7BC0D28",
+        "timestamp": "2026-12-21T22:52:04Z"
+      },
+      {
+        "version": "0.5.0.6",
+        "changelog": "feat: delete local filters from the plugin dashboard (v0.5.0.6)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.6/AngelFin_0.5.0.6.zip",
+        "checksum": "C807B52B4BC0E03CF0E81C78246135F3",
+        "timestamp": "2026-12-21T22:08:52Z"
+      },
+      {
+        "version": "0.5.0.5",
+        "changelog": "fix(series): truncate boundary entries at the coverage cap; re-finalize republishes a revision (v0.5.0.5)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.5/AngelFin_0.5.0.5.zip",
+        "checksum": "C633D6FE8ACE1008EAAC8D84A9D9FD1F",
+        "timestamp": "2026-12-19T21:39:55Z"
+      },
+      {
+        "version": "0.5.0.4",
+        "changelog": "fix(series): clamp per-episode captive caps at assembly; isolate bad episodes (v0.5.0.4)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.4/AngelFin_0.5.0.4.zip",
+        "checksum": "F2745335C5A9CCFC6E8C1C0CEF6450CA",
+        "timestamp": "2026-12-19T21:16:38Z"
+      },
+      {
+        "version": "0.5.0.3",
+        "changelog": "fix(api): series batch enqueue — map Series item MediaType for the Series guard (v0.5.0.3)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.3/AngelFin_0.5.0.3.zip",
+        "checksum": "5146A6419E7C8EF07438DDBEFEE19F3D",
+        "timestamp": "2026-12-19T19:51:08Z"
+      },
+      {
+        "version": "0.5.0.2",
+        "changelog": "fix(api): include series in generation picker search — Series items are folders (v0.5.0.2)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.2/AngelFin_0.5.0.2.zip",
+        "checksum": "CA48763B0FDF82E8103AF44A2727B376",
+        "timestamp": "2026-12-19T19:18:06Z"
+      },
+      {
+        "version": "0.5.0.1",
+        "changelog": "fix(generation): chunk long subtitle classification; stop 100s HttpClient cap (v0.5.0.1)\n\nHoppers (2026) has 8,968 subtitle cues; classifying the whole track in\none LLM request exceeded the 100s .NET HttpClient default timeout even\nthough LlmChatClient intends a longer per-request timeout. The resulting\nTaskCanceledException was caught as caller cancellation, re-queueing the\njob forever every 15-min tick and stalling the nightly run to timeout.\n\n- LlmChatClient: own HttpClient uses Timeout.InfiniteTimeSpan so the\n  per-request CTS governs; timeout throws TimeoutException (not OCE)\n  when the caller token is not cancelled.\n- LlmClassifier: classify cues in chunks (<=1,200 cues / ~48k chars per\n  request) and merge entries.\n- GenerationRunnerTask: only re-queue (checkpoint) when the caller token\n  is cancelled; internal OperationCanceledException fails the job.\n- Pipeline LLM timeout raised 180s -> 300s.\n- Tests added for chunking, timeout-vs-cancellation, and runner failure.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.1/AngelFin_0.5.0.1.zip",
+        "checksum": "10691C135F58D1C7890769F1882DC0F3",
+        "timestamp": "2026-12-19T16:02:04Z"
+      },
+      {
+        "version": "0.4.80.0",
+        "changelog": "fix(generation): chunk long subtitle classification; stop 100s HttpClient cap (v0.4.80.0)\n\nHoppers (2026) has 8,968 subtitle cues; classifying the whole track in\none LLM request exceeded the 100s .NET HttpClient default timeout even\nthough LlmChatClient intends a 300s per-request timeout. The resulting\nTaskCanceledException was caught as caller cancellation, re-queueing the\njob forever every 15-min tick and stalling the nightly run to timeout.\n\n- LlmChatClient: own HttpClient uses Timeout.InfiniteTimeSpan so the\n  per-request CTS governs; timeout throws TimeoutException (not OCE)\n  when the caller token is not cancelled.\n- LlmClassifier: classify cues in chunks (<=1,200 cues / ~48k chars per\n  request) and merge entries.\n- GenerationRunnerTask: only re-queue (checkpoint) when the caller token\n  is cancelled; internal OperationCanceledException fails the job.\n- Pipeline LLM timeout raised 180s -> 300s.\n- Tests added for chunking, timeout-vs-cancellation, and runner failure.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.80.0/AngelFin_0.4.80.0.zip",
+        "checksum": "ACFCC164836EC47C0B3E7C5790398A35",
+        "timestamp": "2026-12-19T15:59:07Z"
+      },
+      {
+        "version": "0.5.0.0",
+        "changelog": "docs: PLG-074g evidence — wave 4a commit 98f3fbe + dashboard series tests",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.0.0/AngelFin_0.5.0.0.zip",
+        "checksum": "8BDE330A03C0F413785313BC878A3854",
+        "timestamp": "2026-12-19T05:04:31Z"
+      },
+      {
+        "version": "0.4.79.0",
+        "changelog": "v0.4.79.0: schema v3 series filter document + loader + series enforcement (series filters wave 1a)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.79.0/AngelFin_0.4.79.0.zip",
+        "checksum": "A55D3D66CD77DA4657F2D79ACD6FED42",
+        "timestamp": "2026-12-18T23:51:17Z"
+      },
+      {
+        "version": "0.4.78.0",
+        "changelog": "v0.4.78.0: remove spoiler-free summary from dashboard Generation Title column",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.78.0/AngelFin_0.4.78.0.zip",
+        "checksum": "0B490B2CC800F2EF1E7499957D23F6B2",
+        "timestamp": "2026-12-18T22:16:09Z"
+      },
+      {
+        "version": "0.4.77.0",
+        "changelog": "v0.4.77.0: paginate dashboard Filters/Generation tables (25/page), hoist per-row job lookups",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.77.0/AngelFin_0.4.77.0.zip",
+        "checksum": "88D711CE310C4986C8A7884911EC6095",
+        "timestamp": "2026-12-18T21:57:33Z"
+      },
+      {
+        "version": "0.4.76.0",
+        "changelog": "v0.4.76.0: bound subtitlecat per-page last-resort fallback",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.76.0/AngelFin_0.4.76.0.zip",
+        "checksum": "7AD6A6A77DFB81296B742E6DDB226273",
+        "timestamp": "2026-12-18T15:50:09Z"
+      },
+      {
+        "version": "0.4.75.0",
+        "changelog": "v0.4.75.0: subtitlecat — idempotent detail URLs, -orig.srt originals, per-page candidate fallback",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.75.0/AngelFin_0.4.75.0.zip",
+        "checksum": "383E633EB7C90FE33F12EE72DD340457",
+        "timestamp": "2026-12-18T15:43:46Z"
+      },
+      {
+        "version": "0.4.74.0",
+        "changelog": "v0.4.74.0: summarize final filter entries in generated drafts",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.74.0/AngelFin_0.4.74.0.zip",
+        "checksum": "758D824DE7D4BDB97778FB58AF40851D",
+        "timestamp": "2026-12-18T04:25:26Z"
+      },
+      {
+        "version": "0.4.73.0",
+        "changelog": "v0.4.73.0: switch Community registry URL to https://angelfin.media",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.73.0/AngelFin_0.4.73.0.zip",
+        "checksum": "372A2A1AB1D530E4CA425BAFBDF4361E",
+        "timestamp": "2026-12-17T19:42:32Z"
+      },
+      {
+        "version": "0.4.72.0",
+        "changelog": "v0.4.72.0: keep drafts schema-valid (zero-width LLM spans)\n\nA live Fight Club regeneration (v0.4.71.0) was rejected by the Community\nregistry 400: the LLM echoed startMs == endMs for 27 cue entries and\nschema v1 requires 0 <= startMs < endMs — so the draft never published\nand no evidence frames could attach.\n\n- LlmResponseParser: zero-width/reversed model spans expand to\n  [startMs, startMs + MinSpanMs (1000 ms)]\n- GenerationPipeline.NormalizeForDraft (assemble-draft): drops degenerate\n  spans, clamps entries to the edition runtime, sorts and splits >600 s\n- 9 new tests (885 total)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.72.0/AngelFin_0.4.72.0.zip",
+        "checksum": "266AB3F15BD9BD3557AED811A07115B7",
+        "timestamp": "2026-12-16T21:07:43Z"
+      },
+      {
+        "version": "0.4.71.0",
+        "changelog": "v0.4.71.0: attach cropped trickplay evidence frames to published revisions\n\nAfter the runner publishes a draft (PENDING_REVIEW), upload one cropped\ntrickplay thumbnail per surviving vision hit so reviewers see the frame\ninline under the matching entry in the Community review queue.\n\n- TrickplayTileCropper (SkiaSharp 3.119.4, matching the Jellyfin 12.4\n  server; the plugin references it but does not ship SkiaSharp.dll)\n- VisionEvidenceBuilder: confirm candidates (VisionConfirmResult now\n  carries ConfirmedEntries), sweep hits artifact, evidence/frame-NNNN.jpg\n  + evidence.json written at assemble-draft (cap 100 frames, 3 hits per\n  sweep entry, skip entries only, deduped, ascending)\n- ICommunityDraftClient.UploadEvidenceAsync (chunks 64 items/request);\n  CommunityEvidenceUploader best-effort, guards paths, never throws\n- Runner uploads after publish only for PENDING_REVIEW and records\n  GenerationJob.CommunityEvidenceError on failure; manual retry publish\n  path also uploads\n- ARCHITECTURE-v2 v0.2.6 documents the ephemeral reviewer-evidence\n  exception; plugin-repo.py notes SkiaSharp is server-supplied\n- 26 new tests (876 total)",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.71.0/AngelFin_0.4.71.0.zip",
+        "checksum": "03447C61E13A539245E6C594D687A8C8",
+        "timestamp": "2026-12-16T20:52:23Z"
+      },
+      {
+        "version": "0.4.70.0",
+        "changelog": "v0.4.70.0: disable reasoning on classification/vision LLM calls\n\nReasoning models (DeepSeek-V4.1-Flash on the DGX Spark endpoint) spent\nthe entire max_tokens budget on hidden reasoning and returned EMPTY\nmessage.content with finish_reason=length. Every vision-sweep sheet\nparsed as 'no hits' and llm-classify returned 0 entries while the job\nstill reported all stages Completed — regenerating Fight Club produced\n68 language mutes and 0 skips despite a full 17-sheet vision run.\n\n- LlmChatClient sends reasoning_effort=none on OpenAI-compatible text\n  and vision requests; strict servers that 400/422 on the field get one\n  retry without it and the rejection is remembered per endpoint+model.\n- VisionSweepService.SweepWithStatsAsync reports SheetsTotal /\n  SheetsAnalyzed / SheetsFailed; the vision-sweep stage detail now says\n  'N/M sheet(s) analyzed — X failed/unparseable' instead of a bare\n  0-hit summary.\n- Vision services get the warning logger wired via DI so per-sheet\n  failures land in the Jellyfin log.\n- Tests for reasoning_effort payloads, the retry+remember path, and\n  sheet accounting.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.70.0/AngelFin_0.4.70.0.zip",
+        "checksum": "7E63D30835DA8C8E105530AE516126BE",
+        "timestamp": "2026-12-16T19:06:01Z"
+      },
+      {
+        "version": "0.4.69.0",
+        "changelog": "v0.4.69.0: vision method disclosure requires trickplay sheets\n\nBuildDraftMeta derived method.vision/visionConfirm/visionSweep from config\ntoggles alone, so an item with no trickplay sheets (vision stages\nshort-circuited to done) still produced vision:true and the community\nreview queue showed \"vision confirmed\". Vision flags now also require\ntrickplay sheets to be located for the item; otherwise vision is false\nand the description says \"no vision analysis\".",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.69.0/AngelFin_0.4.69.0.zip",
+        "checksum": "5247EE64B8028D3CA498DC59410EBA49",
+        "timestamp": "2026-12-15T21:31:13Z"
+      },
+      {
+        "version": "0.4.68.0",
+        "changelog": "v0.4.68.0: hardcode production Community registry URL\n\nThe Community registry base URL is no longer a configurable\nPluginConfiguration field: the plugin targets the production app at\nhttps://community.angelfin.app. The Connection section shows the URL as\na read-only link and keeps the Test connection button working with the\ndevice token; the registry probe always uses the hardcoded URL.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.68.0/AngelFin_0.4.68.0.zip",
+        "checksum": "10FB14314E98FF499829A0F889AC5EB0",
+        "timestamp": "2026-12-15T20:03:54Z"
+      },
+      {
+        "version": "0.4.67.0",
+        "changelog": "v0.4.67.0: show the AngelFin logo in the Jellyfin plugin list\n\n- assets/icon.png: 256x256 PNG rendered from angelfin-site/favicon.svg\n  (dark rounded tile, mint fin, lavender halo).\n- plugin-repo.py package: ships icon.png at the zip root and writes\n  meta.json imagePath=icon.png, so the installed plugin reports\n  HasImage=true and serves GET /Plugins/{id}/{version}/Image.\n- plugin.json gains imageUrl (https://chiappone.github.io/angelfin-plugin/icon.png);\n  the manifest upsert writes it at the package level (catalog card + the URL\n  Jellyfin downloads the image from at install).\n- release workflow publishes assets/icon.png to gh-pages beside manifest.json.\n- Bump version 0.4.66.0 -> 0.4.67.0; README + PLG-070 evidence updated.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.67.0/AngelFin_0.4.67.0.zip",
+        "checksum": "B70955B4EC4B6A803FD244B97F047F86",
+        "timestamp": "2026-12-15T19:48:36Z"
+      },
+      {
+        "version": "0.4.66.0",
+        "changelog": "v0.4.66.0: PLG-070 — plugin packaging, repository manifest, release CI\n\n- plugin.json: plugin identity for packaging (guid, name, description,\n  overview, owner, category, targetAbi 12.4.0.0, GitHub repository).\n- scripts/plugin-repo.py (stdlib only): 'version' reads Directory.Build.props;\n  'package' builds deterministic dist/AngelFin_<version>.zip (DLL + deps.json\n  + meta.json) with MD5 checksum and dist/package.json; 'manifest' upserts the\n  release idempotently into a Jellyfin plugin-repository manifest.json.\n- .github/workflows/release.yml: every push to main builds Release, runs the\n  test suite and packages; when v<version> has no GitHub release yet it creates\n  the release with the zip attached and pushes the updated manifest.json to\n  gh-pages, served as the Jellyfin repository URL\n  https://chiappone.github.io/angelfin-plugin/manifest.json.\n- README: Install in Jellyfin section (repository URL, catalog flow) and\n  packaging/release docs; scripts/README.md dev-loop path fixed + release note.\n- Tests: GenerationRunnerTaskTests stage-progress assertion now uses a\n  synchronous IProgress instead of Progress<T> (thread-pool callbacks raced\n  the assertion and flaked the suite).\n- Bump version 0.4.65.0 -> 0.4.66.0; tick PLG-070 in BACKLOG-plugin.md.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.4.66.0/AngelFin_0.4.66.0.zip",
+        "checksum": "E783FDA5E3EAAB67D73333CDD7B62C04",
+        "timestamp": "2026-12-15T19:25:09Z"
+      }
+    ],
+    "imageUrl": "https://obelous.dev/plugins/images/AngelFin.webp"
   },
   {
     "guid": "b8298e01-2697-407a-b44d-aa8dc795e850",
