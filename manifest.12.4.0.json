@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-25T16:03:56.370Z",
+    "overview": "Generated: 2026-12-25T17:04:11.388Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0",
-        "timestamp": "2026-12-25T16:03:56.370Z"
+        "timestamp": "2026-12-25T17:04:11.388Z"
       }
     ]
   },
@@ -2900,6 +2900,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.9.2.0",
+        "changelog": "Ora è già acceso: NeverFin segue da solo le serie che finisci, e ti scrive quando c’è una novità. Prima bisognava premere Seguila. Se smetti di seguirne una, resta così anche quando finisci la stagione dopo. Collegare Telegram richiede due gesti: incolli la risposta di BotFather, anche tutta intera, e premi Avvia sul telefono; il codice compare da solo e il messaggio di benvenuto vale come prova. L’aggiornamento conserva tutto, e le stagioni finite prima non si aggiungono. Versione di prova: Discord ed email non sono ancora provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.9.2/neverfin_0.9.2.0.zip",
+        "checksum": "48966c87b30cbbc3c5e15b8fc885e1c6",
+        "timestamp": "2026-12-25T16:06:48Z"
+      },
       {
         "version": "0.9.1.0",
         "changelog": "Dove c’è da scegliere, la pagina ora dice qual è la scelta migliore, per chi e perché: canali, servizi AI, che cosa ricevere e quando. Per quasi tutti il canale è Telegram: è l’unico dove con un tocco sotto il messaggio segui una serie, e ti arrivano anche le novità. Telegram è stato provato con un bot vero e un telefono, e ntfy su un server privato con accesso. Fra i servizi AI il primo proposto ora è DeepSeek; chi ne ha già uno lo tiene. L’aggiornamento conserva tutto. Versione di prova: Discord ed email non sono ancora provati con account veri.",
