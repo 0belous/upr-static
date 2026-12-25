@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 217, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-25T12:04:04.328Z",
+    "overview": "Generated: 2026-12-25T13:03:58.947Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2026-12-25T12:04:04.328Z"
+        "timestamp": "2026-12-25T13:03:58.947Z"
       }
     ]
   },
@@ -2138,6 +2138,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.9.1.0",
+        "changelog": "Dove c’è da scegliere, la pagina ora dice qual è la scelta migliore, per chi e perché: canali, servizi AI, che cosa ricevere e quando. Per quasi tutti il canale è Telegram: è l’unico dove con un tocco sotto il messaggio segui una serie, e ti arrivano anche le novità. Telegram è stato provato con un bot vero e un telefono, e ntfy su un server privato con accesso. Fra i servizi AI il primo proposto ora è DeepSeek; chi ne ha già uno lo tiene. L’aggiornamento conserva tutto. Versione di prova: Discord ed email non sono ancora provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.9.1/neverfin_0.9.1.0.zip",
+        "checksum": "d8b72e8dfb2f3ccab51dabf58e5bcd9e",
+        "timestamp": "2026-12-25T12:20:59Z"
+      },
       {
         "version": "0.9.0.0",
         "changelog": "La beta: niente di nuovo da imparare, tutto provato più a fondo. Segnare come vista una stagione lunghissima non tiene più occupato il server. Un segno messo per sbaglio e tolto entro un minuto non manda più il messaggio, e un film in due versioni ora lo manda. Con Jellyfin su Windows si può scegliere il proprio fuso orario: prima c’era solo UTC. Chi usa la tastiera vede sempre che cosa ha selezionato. Corretti quattro problemi di sicurezza trovati in una revisione completa: consigliato aggiornare. C’è una pagina con i problemi più comuni e che cosa fare, in inglese, e dei moduli per segnalare una stagione sbagliata. L’aggiornamento conserva tutto, anche direttamente dalla 0.3.0. Versione di prova: Telegram, Discord ed email non sono ancora provati con account veri.",
