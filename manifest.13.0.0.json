@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 217, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-25T02:07:25.087Z",
+    "overview": "Generated: 2026-12-25T03:07:26.760Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2026-12-25T02:07:25.087Z"
+        "timestamp": "2026-12-25T03:07:26.760Z"
       }
     ]
   },
@@ -2138,6 +2138,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.8.0.0",
+        "changelog": "Quando finisci una stagione nel browser puoi vedere tutto il messaggio, con i link e i pulsanti Seguila, Già letto e Non mi interessa. Serve File Transformation, un plugin gratuito fatto da altri: la pagina di NeverFin spiega come averlo; senza, e nelle altre app, resta la riga di prima. Se la accendi, una riga nella descrizione di ogni stagione dice da dove continuare a leggere: compare solo mentre la pagina è mostrata, in Jellyfin non si scrive niente. In “Prova e correggi” trovi l’elenco delle tue correzioni e vedi dove si ferma ora NeverFin. Se nella libreria mancano da uno a tre episodi rispetto ai dati e la stagione è di oltre un anno fa, il messaggio arriva e dice che è da confermare. L’aggiornamento conserva tutto. Versione di prova: Telegram, Discord ed email non sono ancora provati con account veri, e nemmeno le app diverse dal web.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.8.0/neverfin_0.8.0.0.zip",
+        "checksum": "71d4df3209ac7dc987dc6e492c182295",
+        "timestamp": "2026-12-25T02:26:13Z"
+      },
       {
         "version": "0.7.0.0",
         "changelog": "Se vuoi, un’AI scrive le prime righe del messaggio e la riga sullo schermo. I dati li mette sempre NeverFin: ogni testo passa un controllo, e se contiene un numero, un titolo o un link inventato parte il messaggio normale. Una guida per ogni servizio: Claude, OpenAI, DeepSeek, OpenCode, Ollama in casa o nel cloud, o uno compatibile. Scegli tono, istruzioni e un limite di richieste al giorno; nella pagina vedi tutto quello che l’AI riceve. Se non la accendi non cambia niente. L’aggiornamento conserva tutto. Versione di prova: con un account vero è provato solo DeepSeek; i modelli molto piccoli di Ollama non passano il controllo; Telegram, Discord ed email non sono ancora provati con account veri.",
