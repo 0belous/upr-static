@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-25T22:03:55.707Z",
+    "overview": "Generated: 2026-12-25T23:04:00.032Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.6",
-        "timestamp": "2026-12-25T22:03:55.707Z"
+        "timestamp": "2026-12-25T23:04:00.032Z"
       }
     ]
   },
@@ -12620,6 +12620,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.6.0.3",
+        "changelog": "v2.6.0.3: Fixed fullscreen Fit OSD visibility & auto-hide on desktop and mobile; restored desktop Episodes button label; simplified episode list rows (divider lines + colored left border); added Space play/pause, F fullscreen, and click-to-reveal controls; added Live TV MPEG-TS auto-reconnect (1/5 to 5/5) with visible status; added About dialog icons, status-colored admin-only Catalog update checker, topbar update pill/mobile icon, direct Catalog install, and Restart Jellyfin button",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.3/jellylive_2.6.0.3.zip",
+        "checksum": "991b9fddd377cec848bdd9b46a7a07d7",
+        "timestamp": "2026-12-25T22:00:15Z"
+      },
       {
         "version": "2.6.0.2",
         "changelog": "v2.6.0.2: Automated Android version bumping, split Plugin/Android/CI release notes, and clients/android/CHANGELOG.md in release.yml; added Android screenshot gallery, unified top tab navigation across all documentation pages, and updated repo metadata",
