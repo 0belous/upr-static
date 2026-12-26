@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-26T21:04:22.757Z",
+    "overview": "Generated: 2026-12-26T22:04:06.838Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-12-26T21:04:22.757Z"
+        "timestamp": "2026-12-26T22:04:06.838Z"
       }
     ]
   },
@@ -2884,6 +2884,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.11.0.0",
+        "changelog": "Una app sola, che si capisce. «Non disponibile» non compare più: se il capitolo esatto non si sa, NeverFin dice da dove ripartire senza perdere niente, e se l’anime ha raccontato tutta la storia lo dice. Le serie senza ID si riconoscono dal titolo, anche quelle che aggiungerai, solo quando titolo e anno sono proprio quelli. Pannello di controllo e /NeverFin aprono la stessa cosa: Serie, Notifiche, Gestione e Aiuto. La prima volta una configurazione guidata chiede lingua, dove scriverti e che cosa dirti: si salta con un tocco e si ripete quando vuoi. Una «i» spiega le voci difficili. La lingua si sceglie: automatica, italiano o inglese. NeverFin può stare fra le app del telefono e del computer, con i passi per installarla. Le pagine sono orizzontali sugli schermi larghi e verticali sul telefono. L’aggiornamento conserva tutto. Versione di prova: Discord ed email non sono ancora provati con account veri.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.11.0/neverfin_0.11.0.0.zip",
+        "checksum": "82dde0388e1434a257b4bab28c50977b",
+        "timestamp": "2026-12-26T21:37:23Z"
+      },
       {
         "version": "0.10.0.0",
         "changelog": "Tutta la storia, non solo la stagione dopo: chi finisce la terza stagione viene a sapere anche dello spin-off della prima, subito e poi fra le novità. Ogni scelta si può cambiare: quali opere, quali novità, e se una stagione è finita all’ultimo episodio o quando li hai visti tutti; un esempio accanto cambia con te. Puoi seguire a mano qualsiasi anime, anche non ancora uscito, e aggiungere con un tocco le serie finite prima. Ogni serie dice subito che cosa c’è dopo. Quello che la tua libreria dà per visto, e i film che raccontano di nuovo una stagione, non vengono più proposti. Le pagine sono divise in schede, con le copertine della tua libreria. L’aggiornamento conserva tutto. Versione di prova: Discord ed email non sono ancora provati con account veri.",
