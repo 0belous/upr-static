@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 335, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-26T12:04:42.569Z",
+    "overview": "Generated: 2026-12-26T13:04:27.987Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-26T12:04:42.569Z"
+        "timestamp": "2026-12-26T13:04:27.987Z"
       }
     ]
   },
@@ -17680,6 +17680,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/Bazarr.webp",
     "versions": [
       {
+        "version": "2.0.7.0",
+        "changelog": "See release notes on GitHub",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/enoch85/bazarr-jellyfin/releases/download/v2.0.7/Jellyfin.Plugin.Bazarr.zip",
+        "checksum": "e15d1c207eb53f9f799a9ce0aeb89df6",
+        "timestamp": "2026-12-26T12:25:01Z"
+      },
+      {
         "version": "2.0.6.0",
         "changelog": "See release notes on GitHub",
         "targetAbi": "12.0.0.0",
@@ -19818,17 +19826,17 @@
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/transcoder_1.3.5_jf-10.10.zip",
-        "checksum": "09069c457177de8bbe29538ab8db1ce5",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/transcoder_1.3.5_jf-10.11.zip",
+        "checksum": "2c4042e2286532d6e5b463e4392c4ffc",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/transcoder_1.3.5_jf-10.11.zip",
-        "checksum": "2c4042e2286532d6e5b463e4392c4ffc",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/transcoder_1.3.5_jf-10.10.zip",
+        "checksum": "09069c457177de8bbe29538ab8db1ce5",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
@@ -19842,17 +19850,17 @@
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/transcoder_1.3.4_jf-10.10.zip",
-        "checksum": "06537eed78ec215c9871a5557d20eb1b",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/transcoder_1.3.4_jf-10.11.zip",
+        "checksum": "e59ac3cfd05e48eb75ae01443919ba5d",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/transcoder_1.3.4_jf-10.11.zip",
-        "checksum": "e59ac3cfd05e48eb75ae01443919ba5d",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/transcoder_1.3.4_jf-10.10.zip",
+        "checksum": "06537eed78ec215c9871a5557d20eb1b",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
@@ -19866,17 +19874,17 @@
       {
         "version": "1.3.3.0",
         "changelog": "Release 1.3.3.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/transcoder_1.3.3_jf-10.10.zip",
-        "checksum": "92326ad899c9798f7f002707b85aabb4",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/transcoder_1.3.3_jf-10.11.zip",
+        "checksum": "f24b643e311cbc73ebb084e46fd757c3",
         "timestamp": "2026-10-01T20:42:08Z"
       },
       {
         "version": "1.3.3.0",
         "changelog": "Release 1.3.3.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/transcoder_1.3.3_jf-10.11.zip",
-        "checksum": "f24b643e311cbc73ebb084e46fd757c3",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/transcoder_1.3.3_jf-10.10.zip",
+        "checksum": "92326ad899c9798f7f002707b85aabb4",
         "timestamp": "2026-10-01T20:42:08Z"
       },
       {
@@ -19890,17 +19898,17 @@
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/transcoder_1.3.2_jf-10.10.zip",
-        "checksum": "35826789b14b51735e662501ed09ebbb",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/transcoder_1.3.2_jf-10.11.zip",
+        "checksum": "178a8c12555a992afd0c0162771cfe16",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/transcoder_1.3.2_jf-10.11.zip",
-        "checksum": "178a8c12555a992afd0c0162771cfe16",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/transcoder_1.3.2_jf-10.10.zip",
+        "checksum": "35826789b14b51735e662501ed09ebbb",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
@@ -19914,17 +19922,17 @@
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/transcoder_1.3.1_jf-10.10.zip",
-        "checksum": "d651a29d0d5dd473b4dcb766621359c0",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/transcoder_1.3.1_jf-10.11.zip",
+        "checksum": "ce4baf7eb67f3b241414b11825b38c6d",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/transcoder_1.3.1_jf-10.11.zip",
-        "checksum": "ce4baf7eb67f3b241414b11825b38c6d",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/transcoder_1.3.1_jf-10.10.zip",
+        "checksum": "d651a29d0d5dd473b4dcb766621359c0",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
@@ -19938,26 +19946,18 @@
       {
         "version": "1.3.0.0",
         "changelog": "Release 1.3.0.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/transcoder_1.3.0_jf-10.10.zip",
-        "checksum": "3af4bf91eebc994a13ab1a532ec383ee",
-        "timestamp": "2026-08-04T09:14:31Z"
-      },
-      {
-        "version": "1.3.0.0",
-        "changelog": "Release 1.3.0.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/transcoder_1.3.0_jf-10.11.zip",
         "checksum": "0bfcab2f7193d40caddb01779245f7b6",
         "timestamp": "2026-08-04T09:14:31Z"
       },
       {
-        "version": "1.2.9.0",
-        "changelog": "Release 1.2.9.0.",
+        "version": "1.3.0.0",
+        "changelog": "Release 1.3.0.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.9/transcoder_1.2.9_jf-10.10.zip",
-        "checksum": "7c35e23b50b1cd6f43e41d9fcdcc4100",
-        "timestamp": "2026-08-02T01:36:20Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/transcoder_1.3.0_jf-10.10.zip",
+        "checksum": "3af4bf91eebc994a13ab1a532ec383ee",
+        "timestamp": "2026-08-04T09:14:31Z"
       },
       {
         "version": "1.2.9.0",
@@ -19968,12 +19968,12 @@
         "timestamp": "2026-08-02T01:36:20Z"
       },
       {
-        "version": "1.2.8.0",
-        "changelog": "Release 1.2.8.0.",
+        "version": "1.2.9.0",
+        "changelog": "Release 1.2.9.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/transcoder_1.2.8_jf-10.10.zip",
-        "checksum": "78df42f73e79f388ab57fe0d1b18252f",
-        "timestamp": "2026-08-02T00:16:21Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.9/transcoder_1.2.9_jf-10.10.zip",
+        "checksum": "7c35e23b50b1cd6f43e41d9fcdcc4100",
+        "timestamp": "2026-08-02T01:36:20Z"
       },
       {
         "version": "1.2.8.0",
@@ -19981,6 +19981,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/transcoder_1.2.8_jf-10.11.zip",
         "checksum": "9d583004a3a4a29df9729013d84006d2",
+        "timestamp": "2026-08-02T00:16:21Z"
+      },
+      {
+        "version": "1.2.8.0",
+        "changelog": "Release 1.2.8.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/transcoder_1.2.8_jf-10.10.zip",
+        "checksum": "78df42f73e79f388ab57fe0d1b18252f",
         "timestamp": "2026-08-02T00:16:21Z"
       },
       {
@@ -20002,17 +20010,17 @@
       {
         "version": "1.2.6.0",
         "changelog": "Release 1.2.6.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/transcoder_1.2.6_jf-10.10.zip",
-        "checksum": "700a810ce434e2db70f46b3a8abfaa6f",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/transcoder_1.2.6_jf-10.11.zip",
+        "checksum": "4cc2c32046eaa68772bd7e135f34e16f",
         "timestamp": "2026-07-29T22:52:29Z"
       },
       {
         "version": "1.2.6.0",
         "changelog": "Release 1.2.6.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/transcoder_1.2.6_jf-10.11.zip",
-        "checksum": "4cc2c32046eaa68772bd7e135f34e16f",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/transcoder_1.2.6_jf-10.10.zip",
+        "checksum": "700a810ce434e2db70f46b3a8abfaa6f",
         "timestamp": "2026-07-29T22:52:29Z"
       },
       {
@@ -22736,17 +22744,17 @@
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/indexers_1.3.5_jf-10.10.zip",
-        "checksum": "207dc4d227a348457db2db6cd80f3429",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/indexers_1.3.5_jf-10.11.zip",
+        "checksum": "a525d731b3b3be360b2beb84dde32763",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/indexers_1.3.5_jf-10.11.zip",
-        "checksum": "a525d731b3b3be360b2beb84dde32763",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/indexers_1.3.5_jf-10.10.zip",
+        "checksum": "207dc4d227a348457db2db6cd80f3429",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
@@ -22760,17 +22768,17 @@
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/indexers_1.3.4_jf-10.10.zip",
-        "checksum": "6579436e87994e6d7581c74535021c83",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/indexers_1.3.4_jf-10.11.zip",
+        "checksum": "4417ae3f36bc424af059a6723a2ae12e",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/indexers_1.3.4_jf-10.11.zip",
-        "checksum": "4417ae3f36bc424af059a6723a2ae12e",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/indexers_1.3.4_jf-10.10.zip",
+        "checksum": "6579436e87994e6d7581c74535021c83",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
@@ -22808,17 +22816,17 @@
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/indexers_1.3.2_jf-10.10.zip",
-        "checksum": "e9acca0e0c1185bb02e132c9b8d083fa",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/indexers_1.3.2_jf-10.11.zip",
+        "checksum": "e74600dc86d712b7976e6649d3b0f607",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/indexers_1.3.2_jf-10.11.zip",
-        "checksum": "e74600dc86d712b7976e6649d3b0f607",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/indexers_1.3.2_jf-10.10.zip",
+        "checksum": "e9acca0e0c1185bb02e132c9b8d083fa",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
@@ -22832,17 +22840,17 @@
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/indexers_1.3.1_jf-10.10.zip",
-        "checksum": "e83ea6bdf9663f05da69e0d22b34723c",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/indexers_1.3.1_jf-10.11.zip",
+        "checksum": "957e7e58ae961f8c1cb243a2e54801ab",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/indexers_1.3.1_jf-10.11.zip",
-        "checksum": "957e7e58ae961f8c1cb243a2e54801ab",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/indexers_1.3.1_jf-10.10.zip",
+        "checksum": "e83ea6bdf9663f05da69e0d22b34723c",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
@@ -22856,26 +22864,18 @@
       {
         "version": "1.3.0.0",
         "changelog": "Release 1.3.0.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/indexers_1.3.0_jf-10.10.zip",
-        "checksum": "e0f605673bdc720eaa34bc1bdc822196",
-        "timestamp": "2026-08-04T09:14:31Z"
-      },
-      {
-        "version": "1.3.0.0",
-        "changelog": "Release 1.3.0.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/indexers_1.3.0_jf-10.11.zip",
         "checksum": "8d88faab5c8084c420727ed535734c60",
         "timestamp": "2026-08-04T09:14:31Z"
       },
       {
-        "version": "1.2.9.0",
-        "changelog": "Release 1.2.9.0.",
+        "version": "1.3.0.0",
+        "changelog": "Release 1.3.0.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.9/indexers_1.2.9_jf-10.10.zip",
-        "checksum": "d61f676f38fb5af2bcb72c89424d6a6d",
-        "timestamp": "2026-08-02T01:36:20Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/indexers_1.3.0_jf-10.10.zip",
+        "checksum": "e0f605673bdc720eaa34bc1bdc822196",
+        "timestamp": "2026-08-04T09:14:31Z"
       },
       {
         "version": "1.2.9.0",
@@ -22886,12 +22886,12 @@
         "timestamp": "2026-08-02T01:36:20Z"
       },
       {
-        "version": "1.2.8.0",
-        "changelog": "Release 1.2.8.0.",
+        "version": "1.2.9.0",
+        "changelog": "Release 1.2.9.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/indexers_1.2.8_jf-10.10.zip",
-        "checksum": "0d8263328cf4d6b9fba155a8e327120c",
-        "timestamp": "2026-08-02T00:16:21Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.9/indexers_1.2.9_jf-10.10.zip",
+        "checksum": "d61f676f38fb5af2bcb72c89424d6a6d",
+        "timestamp": "2026-08-02T01:36:20Z"
       },
       {
         "version": "1.2.8.0",
@@ -22899,6 +22899,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/indexers_1.2.8_jf-10.11.zip",
         "checksum": "0a143fa5bce01f17d5f9791d3ded491f",
+        "timestamp": "2026-08-02T00:16:21Z"
+      },
+      {
+        "version": "1.2.8.0",
+        "changelog": "Release 1.2.8.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/indexers_1.2.8_jf-10.10.zip",
+        "checksum": "0d8263328cf4d6b9fba155a8e327120c",
         "timestamp": "2026-08-02T00:16:21Z"
       },
       {
@@ -22920,26 +22928,18 @@
       {
         "version": "1.2.6.0",
         "changelog": "Release 1.2.6.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/indexers_1.2.6_jf-10.10.zip",
-        "checksum": "e217f86ac1bb88feed63f915824467a3",
-        "timestamp": "2026-07-29T22:52:29Z"
-      },
-      {
-        "version": "1.2.6.0",
-        "changelog": "Release 1.2.6.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/indexers_1.2.6_jf-10.11.zip",
         "checksum": "95e9b2415ab9d5c4cb5a2698e82ff947",
         "timestamp": "2026-07-29T22:52:29Z"
       },
       {
-        "version": "1.2.5.0",
-        "changelog": "Release 1.2.5.0.",
+        "version": "1.2.6.0",
+        "changelog": "Release 1.2.6.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.5/indexers_1.2.5_jf-10.10.zip",
-        "checksum": "89de4b9ed0b1f4c6290714bf1deea8d1",
-        "timestamp": "2026-07-25T22:26:18Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/indexers_1.2.6_jf-10.10.zip",
+        "checksum": "e217f86ac1bb88feed63f915824467a3",
+        "timestamp": "2026-07-29T22:52:29Z"
       },
       {
         "version": "1.2.5.0",
@@ -22950,12 +22950,12 @@
         "timestamp": "2026-07-25T22:26:18Z"
       },
       {
-        "version": "1.2.4.0",
-        "changelog": "Release 1.2.4.0.",
+        "version": "1.2.5.0",
+        "changelog": "Release 1.2.5.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.4/indexers_1.2.4_jf-10.10.zip",
-        "checksum": "0d7a6f85dbdc8503dc143e753fdaf73f",
-        "timestamp": "2026-07-08T03:17:25Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.5/indexers_1.2.5_jf-10.10.zip",
+        "checksum": "89de4b9ed0b1f4c6290714bf1deea8d1",
+        "timestamp": "2026-07-25T22:26:18Z"
       },
       {
         "version": "1.2.4.0",
@@ -22966,12 +22966,12 @@
         "timestamp": "2026-07-08T03:17:25Z"
       },
       {
-        "version": "1.2.3.0",
-        "changelog": "Release 1.2.3.0.",
+        "version": "1.2.4.0",
+        "changelog": "Release 1.2.4.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.3/indexers_1.2.3_jf-10.10.zip",
-        "checksum": "3693c0a7d7aec50d6ed68fa4e96f433e",
-        "timestamp": "2026-07-08T02:10:03Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.4/indexers_1.2.4_jf-10.10.zip",
+        "checksum": "0d7a6f85dbdc8503dc143e753fdaf73f",
+        "timestamp": "2026-07-08T03:17:25Z"
       },
       {
         "version": "1.2.3.0",
@@ -22982,12 +22982,12 @@
         "timestamp": "2026-07-08T02:10:03Z"
       },
       {
-        "version": "1.2.2.0",
-        "changelog": "Release 1.2.2.0.",
+        "version": "1.2.3.0",
+        "changelog": "Release 1.2.3.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.2/indexers_1.2.2_jf-10.10.zip",
-        "checksum": "0ed179ebfa97c98612effb4cf7416a63",
-        "timestamp": "2026-07-08T01:17:58Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.3/indexers_1.2.3_jf-10.10.zip",
+        "checksum": "3693c0a7d7aec50d6ed68fa4e96f433e",
+        "timestamp": "2026-07-08T02:10:03Z"
       },
       {
         "version": "1.2.2.0",
@@ -22998,12 +22998,12 @@
         "timestamp": "2026-07-08T01:17:58Z"
       },
       {
-        "version": "1.2.1.0",
-        "changelog": "Release 1.2.1.0.",
+        "version": "1.2.2.0",
+        "changelog": "Release 1.2.2.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.1/indexers_1.2.1_jf-10.10.zip",
-        "checksum": "c664738870593fc17675ed7beb594cf9",
-        "timestamp": "2026-07-08T00:40:48Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.2/indexers_1.2.2_jf-10.10.zip",
+        "checksum": "0ed179ebfa97c98612effb4cf7416a63",
+        "timestamp": "2026-07-08T01:17:58Z"
       },
       {
         "version": "1.2.1.0",
@@ -23014,12 +23014,12 @@
         "timestamp": "2026-07-08T00:40:48Z"
       },
       {
-        "version": "1.2.0.0",
-        "changelog": "Release 1.2.0.0.",
+        "version": "1.2.1.0",
+        "changelog": "Release 1.2.1.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.0/indexers_1.2.0_jf-10.10.zip",
-        "checksum": "58edd8c2c788096f957e8f380b0089e6",
-        "timestamp": "2026-07-08T00:15:24Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.1/indexers_1.2.1_jf-10.10.zip",
+        "checksum": "c664738870593fc17675ed7beb594cf9",
+        "timestamp": "2026-07-08T00:40:48Z"
       },
       {
         "version": "1.2.0.0",
@@ -23030,12 +23030,12 @@
         "timestamp": "2026-07-08T00:15:24Z"
       },
       {
-        "version": "1.1.13.0",
-        "changelog": "Release 1.1.13.0.",
+        "version": "1.2.0.0",
+        "changelog": "Release 1.2.0.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.13/indexers_1.1.13_jf-10.10.zip",
-        "checksum": "4dc5dc44ef5cd71ed4980088d7682c57",
-        "timestamp": "2026-07-07T04:23:49Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.0/indexers_1.2.0_jf-10.10.zip",
+        "checksum": "58edd8c2c788096f957e8f380b0089e6",
+        "timestamp": "2026-07-08T00:15:24Z"
       },
       {
         "version": "1.1.13.0",
@@ -23046,12 +23046,12 @@
         "timestamp": "2026-07-07T04:23:49Z"
       },
       {
-        "version": "1.1.12.0",
-        "changelog": "Release 1.1.12.0.",
+        "version": "1.1.13.0",
+        "changelog": "Release 1.1.13.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.12/indexers_1.1.12_jf-10.10.zip",
-        "checksum": "19314d473296b4e78d72a495058ab7e1",
-        "timestamp": "2026-07-07T04:10:03Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.13/indexers_1.1.13_jf-10.10.zip",
+        "checksum": "4dc5dc44ef5cd71ed4980088d7682c57",
+        "timestamp": "2026-07-07T04:23:49Z"
       },
       {
         "version": "1.1.12.0",
@@ -23062,12 +23062,12 @@
         "timestamp": "2026-07-07T04:10:03Z"
       },
       {
-        "version": "1.1.11.0",
-        "changelog": "Release 1.1.11.0.",
+        "version": "1.1.12.0",
+        "changelog": "Release 1.1.12.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.11/indexers_1.1.11_jf-10.10.zip",
-        "checksum": "586c22510d214f0abcf6ef6045ad697f",
-        "timestamp": "2026-07-07T03:24:22Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.12/indexers_1.1.12_jf-10.10.zip",
+        "checksum": "19314d473296b4e78d72a495058ab7e1",
+        "timestamp": "2026-07-07T04:10:03Z"
       },
       {
         "version": "1.1.11.0",
@@ -23078,12 +23078,12 @@
         "timestamp": "2026-07-07T03:24:22Z"
       },
       {
-        "version": "1.1.10.0",
-        "changelog": "Release 1.1.10.0.",
+        "version": "1.1.11.0",
+        "changelog": "Release 1.1.11.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.10/indexers_1.1.10_jf-10.10.zip",
-        "checksum": "d9ce3aa6a1763f859e2c7b0e1bac291c",
-        "timestamp": "2026-07-07T02:30:12Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.11/indexers_1.1.11_jf-10.10.zip",
+        "checksum": "586c22510d214f0abcf6ef6045ad697f",
+        "timestamp": "2026-07-07T03:24:22Z"
       },
       {
         "version": "1.1.10.0",
@@ -23094,12 +23094,12 @@
         "timestamp": "2026-07-07T02:30:12Z"
       },
       {
-        "version": "1.1.9.0",
-        "changelog": "Release 1.1.9.0.",
+        "version": "1.1.10.0",
+        "changelog": "Release 1.1.10.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.9/indexers_1.1.9_jf-10.10.zip",
-        "checksum": "d2c11ae035299fd99b2442c48d9f8be2",
-        "timestamp": "2026-07-04T20:07:04Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.10/indexers_1.1.10_jf-10.10.zip",
+        "checksum": "d9ce3aa6a1763f859e2c7b0e1bac291c",
+        "timestamp": "2026-07-07T02:30:12Z"
       },
       {
         "version": "1.1.9.0",
@@ -23110,12 +23110,12 @@
         "timestamp": "2026-07-04T20:07:04Z"
       },
       {
-        "version": "1.1.8.0",
-        "changelog": "Release 1.1.8.0.",
+        "version": "1.1.9.0",
+        "changelog": "Release 1.1.9.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.8/indexers_1.1.8_jf-10.10.zip",
-        "checksum": "e392ce54031a6f61ca1c3757c9d933a4",
-        "timestamp": "2026-06-24T20:57:40Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.9/indexers_1.1.9_jf-10.10.zip",
+        "checksum": "d2c11ae035299fd99b2442c48d9f8be2",
+        "timestamp": "2026-07-04T20:07:04Z"
       },
       {
         "version": "1.1.8.0",
@@ -23126,12 +23126,12 @@
         "timestamp": "2026-06-24T20:57:40Z"
       },
       {
-        "version": "1.1.7.0",
-        "changelog": "Release 1.1.7.0.",
+        "version": "1.1.8.0",
+        "changelog": "Release 1.1.8.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.7/indexers_1.1.7_jf-10.10.zip",
-        "checksum": "773586daeeec6ed20dd9717d8e2a72a3",
-        "timestamp": "2026-06-12T08:12:50Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.8/indexers_1.1.8_jf-10.10.zip",
+        "checksum": "e392ce54031a6f61ca1c3757c9d933a4",
+        "timestamp": "2026-06-24T20:57:40Z"
       },
       {
         "version": "1.1.7.0",
@@ -23142,12 +23142,12 @@
         "timestamp": "2026-06-12T08:12:50Z"
       },
       {
-        "version": "1.1.6.0",
-        "changelog": "Release 1.1.6.0.",
+        "version": "1.1.7.0",
+        "changelog": "Release 1.1.7.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.6/indexers_1.1.6_jf-10.10.zip",
-        "checksum": "004835a5935b3f810995c30d88c455e8",
-        "timestamp": "2026-06-06T20:04:52Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.7/indexers_1.1.7_jf-10.10.zip",
+        "checksum": "773586daeeec6ed20dd9717d8e2a72a3",
+        "timestamp": "2026-06-12T08:12:50Z"
       },
       {
         "version": "1.1.6.0",
@@ -23158,12 +23158,12 @@
         "timestamp": "2026-06-06T20:04:52Z"
       },
       {
-        "version": "1.1.5.0",
-        "changelog": "Release 1.1.5.0.",
+        "version": "1.1.6.0",
+        "changelog": "Release 1.1.6.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.5/indexers_1.1.5_jf-10.10.zip",
-        "checksum": "91695eef838fad18b425fe1f47b0988d",
-        "timestamp": "2026-06-05T21:30:02Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.6/indexers_1.1.6_jf-10.10.zip",
+        "checksum": "004835a5935b3f810995c30d88c455e8",
+        "timestamp": "2026-06-06T20:04:52Z"
       },
       {
         "version": "1.1.5.0",
@@ -23174,12 +23174,12 @@
         "timestamp": "2026-06-05T21:30:02Z"
       },
       {
-        "version": "1.1.4.3",
-        "changelog": "Release 1.1.4.3.",
+        "version": "1.1.5.0",
+        "changelog": "Release 1.1.5.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.4.3/indexers_1.1.4.3_jf-10.10.zip",
-        "checksum": "eb39d1bceb9bbb9035148c3f633abf98",
-        "timestamp": "2026-06-05T20:47:54Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.5/indexers_1.1.5_jf-10.10.zip",
+        "checksum": "91695eef838fad18b425fe1f47b0988d",
+        "timestamp": "2026-06-05T21:30:02Z"
       },
       {
         "version": "1.1.4.3",
@@ -23190,12 +23190,12 @@
         "timestamp": "2026-06-05T20:47:54Z"
       },
       {
-        "version": "1.1.3.0",
-        "changelog": "Release 1.1.3.0.",
+        "version": "1.1.4.3",
+        "changelog": "Release 1.1.4.3.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.3/indexers_1.1.3_jf-10.10.zip",
-        "checksum": "04d885af9ed9bbb1f73b4d7e1b697c30",
-        "timestamp": "2026-05-16T22:40:16Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.4.3/indexers_1.1.4.3_jf-10.10.zip",
+        "checksum": "eb39d1bceb9bbb9035148c3f633abf98",
+        "timestamp": "2026-06-05T20:47:54Z"
       },
       {
         "version": "1.1.3.0",
@@ -23206,12 +23206,12 @@
         "timestamp": "2026-05-16T22:40:16Z"
       },
       {
-        "version": "1.1.2.0",
-        "changelog": "Release 1.1.2.0.",
+        "version": "1.1.3.0",
+        "changelog": "Release 1.1.3.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.2/indexers_1.1.2_jf-10.10.zip",
-        "checksum": "3de6351f7a2bd5918434b4a36f017616",
-        "timestamp": "2026-05-07T15:46:48Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.3/indexers_1.1.3_jf-10.10.zip",
+        "checksum": "04d885af9ed9bbb1f73b4d7e1b697c30",
+        "timestamp": "2026-05-16T22:40:16Z"
       },
       {
         "version": "1.1.2.0",
@@ -23222,12 +23222,12 @@
         "timestamp": "2026-05-07T15:46:48Z"
       },
       {
-        "version": "1.1.1.0",
-        "changelog": "Release 1.1.1.0.",
+        "version": "1.1.2.0",
+        "changelog": "Release 1.1.2.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.1/indexers_1.1.1_jf-10.10.zip",
-        "checksum": "49302b518016ed3a4a22ccde9a78a663",
-        "timestamp": "2026-05-06T23:26:55Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.2/indexers_1.1.2_jf-10.10.zip",
+        "checksum": "3de6351f7a2bd5918434b4a36f017616",
+        "timestamp": "2026-05-07T15:46:48Z"
       },
       {
         "version": "1.1.1.0",
@@ -23235,6 +23235,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.1/indexers_1.1.1_jf-10.11.zip",
         "checksum": "a6c8ec970f88cb3960d4a2d356ae41f4",
+        "timestamp": "2026-05-06T23:26:55Z"
+      },
+      {
+        "version": "1.1.1.0",
+        "changelog": "Release 1.1.1.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.1/indexers_1.1.1_jf-10.10.zip",
+        "checksum": "49302b518016ed3a4a22ccde9a78a663",
         "timestamp": "2026-05-06T23:26:55Z"
       },
       {
@@ -23256,26 +23264,18 @@
       {
         "version": "1.0.13.0",
         "changelog": "Release 1.0.13.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.13/indexers_1.0.13_jf-10.10.zip",
-        "checksum": "e8673c81f1a095a9af56b7de51ba098f",
-        "timestamp": "2026-05-06T03:33:16Z"
-      },
-      {
-        "version": "1.0.13.0",
-        "changelog": "Release 1.0.13.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.13/indexers_1.0.13_jf-10.11.zip",
         "checksum": "2ffd898dead299910f76bb421a476053",
         "timestamp": "2026-05-06T03:33:16Z"
       },
       {
-        "version": "1.0.12.0",
-        "changelog": "Release 1.0.12.0.",
+        "version": "1.0.13.0",
+        "changelog": "Release 1.0.13.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.12/indexers_1.0.12_jf-10.10.zip",
-        "checksum": "60a7ad5b78acfd3d2e9ef1049455866c",
-        "timestamp": "2026-05-01T19:16:42Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.13/indexers_1.0.13_jf-10.10.zip",
+        "checksum": "e8673c81f1a095a9af56b7de51ba098f",
+        "timestamp": "2026-05-06T03:33:16Z"
       },
       {
         "version": "1.0.12.0",
@@ -23286,12 +23286,12 @@
         "timestamp": "2026-05-01T19:16:42Z"
       },
       {
-        "version": "1.0.11.0",
-        "changelog": "Release 1.0.11.0.",
+        "version": "1.0.12.0",
+        "changelog": "Release 1.0.12.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.11/indexers_1.0.11_jf-10.10.zip",
-        "checksum": "79fca666156abe0db592fe1da6f6e768",
-        "timestamp": "2026-05-01T06:24:35Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.12/indexers_1.0.12_jf-10.10.zip",
+        "checksum": "60a7ad5b78acfd3d2e9ef1049455866c",
+        "timestamp": "2026-05-01T19:16:42Z"
       },
       {
         "version": "1.0.11.0",
@@ -23299,6 +23299,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.11/indexers_1.0.11_jf-10.11.zip",
         "checksum": "9413cb67eb0a560d83b1b4cfc27818e5",
+        "timestamp": "2026-05-01T06:24:35Z"
+      },
+      {
+        "version": "1.0.11.0",
+        "changelog": "Release 1.0.11.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.11/indexers_1.0.11_jf-10.10.zip",
+        "checksum": "79fca666156abe0db592fe1da6f6e768",
         "timestamp": "2026-05-01T06:24:35Z"
       }
     ]
@@ -33489,17 +33497,17 @@
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/studio_1.3.5_jf-10.10.zip",
-        "checksum": "6068121a02746a2372f0ab2d882a967f",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/studio_1.3.5_jf-10.11.zip",
+        "checksum": "b0b39eb00053c7a492f490d8fee66095",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/studio_1.3.5_jf-10.11.zip",
-        "checksum": "b0b39eb00053c7a492f490d8fee66095",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/studio_1.3.5_jf-10.10.zip",
+        "checksum": "6068121a02746a2372f0ab2d882a967f",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
@@ -33513,17 +33521,17 @@
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/studio_1.3.4_jf-10.10.zip",
-        "checksum": "f491098677a227baff5e00b2bad8ec7e",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/studio_1.3.4_jf-10.11.zip",
+        "checksum": "07bc540d54f0aadaedcb6e26ce36f83d",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/studio_1.3.4_jf-10.11.zip",
-        "checksum": "07bc540d54f0aadaedcb6e26ce36f83d",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/studio_1.3.4_jf-10.10.zip",
+        "checksum": "f491098677a227baff5e00b2bad8ec7e",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
@@ -33537,17 +33545,17 @@
       {
         "version": "1.3.3.0",
         "changelog": "Release 1.3.3.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/studio_1.3.3_jf-10.10.zip",
-        "checksum": "7d40eb0420110d1a48a26ed7c12f5142",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/studio_1.3.3_jf-10.11.zip",
+        "checksum": "87fb8690ee3d237bdf2d0611cd0b5ea0",
         "timestamp": "2026-10-01T20:42:08Z"
       },
       {
         "version": "1.3.3.0",
         "changelog": "Release 1.3.3.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/studio_1.3.3_jf-10.11.zip",
-        "checksum": "87fb8690ee3d237bdf2d0611cd0b5ea0",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.3/studio_1.3.3_jf-10.10.zip",
+        "checksum": "7d40eb0420110d1a48a26ed7c12f5142",
         "timestamp": "2026-10-01T20:42:08Z"
       },
       {
@@ -33561,17 +33569,17 @@
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/studio_1.3.2_jf-10.10.zip",
-        "checksum": "4af44547139ef04557032b1f15e1cf40",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/studio_1.3.2_jf-10.11.zip",
+        "checksum": "0cc7b2eac29906807af4fc0324a8395d",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/studio_1.3.2_jf-10.11.zip",
-        "checksum": "0cc7b2eac29906807af4fc0324a8395d",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/studio_1.3.2_jf-10.10.zip",
+        "checksum": "4af44547139ef04557032b1f15e1cf40",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
@@ -33585,17 +33593,17 @@
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/studio_1.3.1_jf-10.10.zip",
-        "checksum": "a0ddc852b1c504843755d181ab856f2f",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/studio_1.3.1_jf-10.11.zip",
+        "checksum": "b0036cde138bb8aa770379364044d2a8",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/studio_1.3.1_jf-10.11.zip",
-        "checksum": "b0036cde138bb8aa770379364044d2a8",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/studio_1.3.1_jf-10.10.zip",
+        "checksum": "a0ddc852b1c504843755d181ab856f2f",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
@@ -33609,17 +33617,17 @@
       {
         "version": "1.3.0.0",
         "changelog": "Release 1.3.0.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/studio_1.3.0_jf-10.10.zip",
-        "checksum": "b5566bb2e63b0514894c3eb76cc8e312",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/studio_1.3.0_jf-10.11.zip",
+        "checksum": "605064c40422eec557f5a8fff8c1a156",
         "timestamp": "2026-08-04T09:14:31Z"
       },
       {
         "version": "1.3.0.0",
         "changelog": "Release 1.3.0.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/studio_1.3.0_jf-10.11.zip",
-        "checksum": "605064c40422eec557f5a8fff8c1a156",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/studio_1.3.0_jf-10.10.zip",
+        "checksum": "b5566bb2e63b0514894c3eb76cc8e312",
         "timestamp": "2026-08-04T09:14:31Z"
       },
       {
@@ -33641,26 +33649,18 @@
       {
         "version": "1.2.8.0",
         "changelog": "Release 1.2.8.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/studio_1.2.8_jf-10.10.zip",
-        "checksum": "e20d87482aa2ebff0938465b0c49bc64",
-        "timestamp": "2026-08-02T00:16:21Z"
-      },
-      {
-        "version": "1.2.8.0",
-        "changelog": "Release 1.2.8.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/studio_1.2.8_jf-10.11.zip",
         "checksum": "3d4bcb0e9699bb62a2ce9316d460aa2e",
         "timestamp": "2026-08-02T00:16:21Z"
       },
       {
-        "version": "1.2.7.0",
-        "changelog": "Release 1.2.7.0.",
+        "version": "1.2.8.0",
+        "changelog": "Release 1.2.8.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.7/studio_1.2.7_jf-10.10.zip",
-        "checksum": "f425175b9846e739b6707e8911b6fa4e",
-        "timestamp": "2026-07-30T06:34:23Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/studio_1.2.8_jf-10.10.zip",
+        "checksum": "e20d87482aa2ebff0938465b0c49bc64",
+        "timestamp": "2026-08-02T00:16:21Z"
       },
       {
         "version": "1.2.7.0",
@@ -33671,12 +33671,12 @@
         "timestamp": "2026-07-30T06:34:23Z"
       },
       {
-        "version": "1.2.6.0",
-        "changelog": "Release 1.2.6.0.",
+        "version": "1.2.7.0",
+        "changelog": "Release 1.2.7.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/studio_1.2.6_jf-10.10.zip",
-        "checksum": "eb99a41a9cd1e13ec3845a96d8600145",
-        "timestamp": "2026-07-29T22:52:29Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.7/studio_1.2.7_jf-10.10.zip",
+        "checksum": "f425175b9846e739b6707e8911b6fa4e",
+        "timestamp": "2026-07-30T06:34:23Z"
       },
       {
         "version": "1.2.6.0",
@@ -33684,6 +33684,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/studio_1.2.6_jf-10.11.zip",
         "checksum": "d3073c934165dd2e6203784d4b016c0b",
+        "timestamp": "2026-07-29T22:52:29Z"
+      },
+      {
+        "version": "1.2.6.0",
+        "changelog": "Release 1.2.6.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/studio_1.2.6_jf-10.10.zip",
+        "checksum": "eb99a41a9cd1e13ec3845a96d8600145",
         "timestamp": "2026-07-29T22:52:29Z"
       },
       {
@@ -34795,6 +34803,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/SegmentEditor.webp",
     "versions": [
       {
+        "version": "1.0.79.0",
+        "changelog": "- See the full changelog at [GitHub](https://github.com/intro-skipper/segment-editor-plugin/blob/master/CHANGELOG.md)",
+        "targetAbi": "10.11.5.0",
+        "sourceUrl": "https://github.com/intro-skipper/segment-editor-plugin/releases/download/v1.0.79.0/segment-editor-plugin-v1.0.79.0.zip",
+        "checksum": "3154e7f76083fcb3d9746ed8494d2601",
+        "timestamp": "2026-12-26T10:59:59Z"
+      },
+      {
         "version": "1.0.78.0",
         "changelog": "- See the full changelog at [GitHub](https://github.com/intro-skipper/segment-editor-plugin/blob/master/CHANGELOG.md)",
         "targetAbi": "10.11.5.0",
@@ -34865,14 +34881,6 @@
         "sourceUrl": "https://github.com/intro-skipper/segment-editor-plugin/releases/download/v12.0.19.0/segment-editor-plugin-v12.0.19.0.zip",
         "checksum": "e22e879cd1833088b96c818aceb1930b",
         "timestamp": "2026-10-27T09:49:26Z"
-      },
-      {
-        "version": "1.0.74.0",
-        "changelog": "- See the full changelog at [GitHub](https://github.com/intro-skipper/segment-editor-plugin/blob/master/CHANGELOG.md)",
-        "targetAbi": "10.11.5.0",
-        "sourceUrl": "https://github.com/intro-skipper/segment-editor-plugin/releases/download/v1.0.74.0/segment-editor-plugin-v1.0.74.0.zip",
-        "checksum": "8347cc83fd492f5ab6ac5a5f41610079",
-        "timestamp": "2026-10-27T09:49:20Z"
       }
     ]
   },
@@ -54262,17 +54270,17 @@
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/mdm_1.3.5_jf-10.10.zip",
-        "checksum": "fda94c61f14f944a3d3c2b0e30e2a435",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/mdm_1.3.5_jf-10.11.zip",
+        "checksum": "b0838235a62420c4a0f47f6d5d11e661",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
         "version": "1.3.5.0",
         "changelog": "Release 1.3.5.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/mdm_1.3.5_jf-10.11.zip",
-        "checksum": "b0838235a62420c4a0f47f6d5d11e661",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/mdm_1.3.5_jf-10.10.zip",
+        "checksum": "fda94c61f14f944a3d3c2b0e30e2a435",
         "timestamp": "2026-11-29T01:03:12Z"
       },
       {
@@ -54286,17 +54294,17 @@
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/mdm_1.3.4_jf-10.10.zip",
-        "checksum": "63e3d2e57965ca6ddd51364b7238a4f1",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/mdm_1.3.4_jf-10.11.zip",
+        "checksum": "a79d779725e67475d4844dbc7cfb2e4b",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/mdm_1.3.4_jf-10.11.zip",
-        "checksum": "a79d779725e67475d4844dbc7cfb2e4b",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.4/mdm_1.3.4_jf-10.10.zip",
+        "checksum": "63e3d2e57965ca6ddd51364b7238a4f1",
         "timestamp": "2026-10-24T23:49:32Z"
       },
       {
@@ -54334,17 +54342,17 @@
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/mdm_1.3.2_jf-10.10.zip",
-        "checksum": "1589c13c25742503d3883699fd2a59dc",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/mdm_1.3.2_jf-10.11.zip",
+        "checksum": "9cccdac687ceff2e230ae6fdc42581af",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
         "version": "1.3.2.0",
         "changelog": "Release 1.3.2.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/mdm_1.3.2_jf-10.11.zip",
-        "checksum": "9cccdac687ceff2e230ae6fdc42581af",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.2/mdm_1.3.2_jf-10.10.zip",
+        "checksum": "1589c13c25742503d3883699fd2a59dc",
         "timestamp": "2026-08-24T16:33:17Z"
       },
       {
@@ -54358,17 +54366,17 @@
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/mdm_1.3.1_jf-10.10.zip",
-        "checksum": "98ecc6001928fd7b38a70376a3447ffe",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/mdm_1.3.1_jf-10.11.zip",
+        "checksum": "e4358ac22545d76becaa00ac0c0c0c1f",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
         "version": "1.3.1.0",
         "changelog": "Release 1.3.1.0.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/mdm_1.3.1_jf-10.11.zip",
-        "checksum": "e4358ac22545d76becaa00ac0c0c0c1f",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.1/mdm_1.3.1_jf-10.10.zip",
+        "checksum": "98ecc6001928fd7b38a70376a3447ffe",
         "timestamp": "2026-08-05T17:32:07Z"
       },
       {
@@ -54382,26 +54390,18 @@
       {
         "version": "1.3.0.0",
         "changelog": "Release 1.3.0.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/mdm_1.3.0_jf-10.10.zip",
-        "checksum": "29b8815e71641cd433e3d1fa56adfdf2",
-        "timestamp": "2026-08-04T09:14:31Z"
-      },
-      {
-        "version": "1.3.0.0",
-        "changelog": "Release 1.3.0.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/mdm_1.3.0_jf-10.11.zip",
         "checksum": "3f1b6829629b757d15112623c4d1181f",
         "timestamp": "2026-08-04T09:14:31Z"
       },
       {
-        "version": "1.2.9.0",
-        "changelog": "Release 1.2.9.0.",
+        "version": "1.3.0.0",
+        "changelog": "Release 1.3.0.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.9/mdm_1.2.9_jf-10.10.zip",
-        "checksum": "9ca75a8165f53578d241679d1f43064f",
-        "timestamp": "2026-08-02T01:36:20Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.0/mdm_1.3.0_jf-10.10.zip",
+        "checksum": "29b8815e71641cd433e3d1fa56adfdf2",
+        "timestamp": "2026-08-04T09:14:31Z"
       },
       {
         "version": "1.2.9.0",
@@ -54412,12 +54412,12 @@
         "timestamp": "2026-08-02T01:36:20Z"
       },
       {
-        "version": "1.2.8.0",
-        "changelog": "Release 1.2.8.0.",
+        "version": "1.2.9.0",
+        "changelog": "Release 1.2.9.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/mdm_1.2.8_jf-10.10.zip",
-        "checksum": "5b6a69c173c4bef44d497826000bc14c",
-        "timestamp": "2026-08-02T00:16:21Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.9/mdm_1.2.9_jf-10.10.zip",
+        "checksum": "9ca75a8165f53578d241679d1f43064f",
+        "timestamp": "2026-08-02T01:36:20Z"
       },
       {
         "version": "1.2.8.0",
@@ -54425,6 +54425,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/mdm_1.2.8_jf-10.11.zip",
         "checksum": "decea70de0766eb481b3f75e9418f2d1",
+        "timestamp": "2026-08-02T00:16:21Z"
+      },
+      {
+        "version": "1.2.8.0",
+        "changelog": "Release 1.2.8.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.8/mdm_1.2.8_jf-10.10.zip",
+        "checksum": "5b6a69c173c4bef44d497826000bc14c",
         "timestamp": "2026-08-02T00:16:21Z"
       },
       {
@@ -54446,26 +54454,18 @@
       {
         "version": "1.2.6.0",
         "changelog": "Release 1.2.6.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/mdm_1.2.6_jf-10.10.zip",
-        "checksum": "6fb2c5843b37215e13cf1241a31700ef",
-        "timestamp": "2026-07-29T22:52:29Z"
-      },
-      {
-        "version": "1.2.6.0",
-        "changelog": "Release 1.2.6.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/mdm_1.2.6_jf-10.11.zip",
         "checksum": "a51183c70d46b60589d629cd3159ab54",
         "timestamp": "2026-07-29T22:52:29Z"
       },
       {
-        "version": "1.2.5.0",
-        "changelog": "Release 1.2.5.0.",
+        "version": "1.2.6.0",
+        "changelog": "Release 1.2.6.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.5/mdm_1.2.5_jf-10.10.zip",
-        "checksum": "06c80d848a1383fe14733427b1973de4",
-        "timestamp": "2026-07-25T22:26:18Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.6/mdm_1.2.6_jf-10.10.zip",
+        "checksum": "6fb2c5843b37215e13cf1241a31700ef",
+        "timestamp": "2026-07-29T22:52:29Z"
       },
       {
         "version": "1.2.5.0",
@@ -54473,6 +54473,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.5/mdm_1.2.5_jf-10.11.zip",
         "checksum": "5091e615e4fa2dc96c2164c50755a692",
+        "timestamp": "2026-07-25T22:26:18Z"
+      },
+      {
+        "version": "1.2.5.0",
+        "changelog": "Release 1.2.5.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.5/mdm_1.2.5_jf-10.10.zip",
+        "checksum": "06c80d848a1383fe14733427b1973de4",
         "timestamp": "2026-07-25T22:26:18Z"
       },
       {
@@ -54494,26 +54502,18 @@
       {
         "version": "1.2.3.0",
         "changelog": "Release 1.2.3.0.",
-        "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.3/mdm_1.2.3_jf-10.10.zip",
-        "checksum": "830f02275e68747d7b6184ad34d4e592",
-        "timestamp": "2026-07-08T02:10:03Z"
-      },
-      {
-        "version": "1.2.3.0",
-        "changelog": "Release 1.2.3.0.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.3/mdm_1.2.3_jf-10.11.zip",
         "checksum": "abcb752e721c594a9777c389930950db",
         "timestamp": "2026-07-08T02:10:03Z"
       },
       {
-        "version": "1.2.2.0",
-        "changelog": "Release 1.2.2.0.",
+        "version": "1.2.3.0",
+        "changelog": "Release 1.2.3.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.2/mdm_1.2.2_jf-10.10.zip",
-        "checksum": "f92850c881eb1b689cf33f5400f3dd1d",
-        "timestamp": "2026-07-08T01:17:58Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.3/mdm_1.2.3_jf-10.10.zip",
+        "checksum": "830f02275e68747d7b6184ad34d4e592",
+        "timestamp": "2026-07-08T02:10:03Z"
       },
       {
         "version": "1.2.2.0",
@@ -54524,12 +54524,12 @@
         "timestamp": "2026-07-08T01:17:58Z"
       },
       {
-        "version": "1.2.1.0",
-        "changelog": "Release 1.2.1.0.",
+        "version": "1.2.2.0",
+        "changelog": "Release 1.2.2.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.1/mdm_1.2.1_jf-10.10.zip",
-        "checksum": "e9aea3fb3abf690323fb964d837a37d7",
-        "timestamp": "2026-07-08T00:40:48Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.2/mdm_1.2.2_jf-10.10.zip",
+        "checksum": "f92850c881eb1b689cf33f5400f3dd1d",
+        "timestamp": "2026-07-08T01:17:58Z"
       },
       {
         "version": "1.2.1.0",
@@ -54540,12 +54540,12 @@
         "timestamp": "2026-07-08T00:40:48Z"
       },
       {
-        "version": "1.2.0.0",
-        "changelog": "Release 1.2.0.0.",
+        "version": "1.2.1.0",
+        "changelog": "Release 1.2.1.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.0/mdm_1.2.0_jf-10.10.zip",
-        "checksum": "af0555bbcff0108ed512850d63d28329",
-        "timestamp": "2026-07-08T00:15:24Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.1/mdm_1.2.1_jf-10.10.zip",
+        "checksum": "e9aea3fb3abf690323fb964d837a37d7",
+        "timestamp": "2026-07-08T00:40:48Z"
       },
       {
         "version": "1.2.0.0",
@@ -54556,12 +54556,12 @@
         "timestamp": "2026-07-08T00:15:24Z"
       },
       {
-        "version": "1.1.13.0",
-        "changelog": "Release 1.1.13.0.",
+        "version": "1.2.0.0",
+        "changelog": "Release 1.2.0.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.13/mdm_1.1.13_jf-10.10.zip",
-        "checksum": "74eef126f3bb2f2ae112bba585a64d0b",
-        "timestamp": "2026-07-07T04:23:49Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.2.0/mdm_1.2.0_jf-10.10.zip",
+        "checksum": "af0555bbcff0108ed512850d63d28329",
+        "timestamp": "2026-07-08T00:15:24Z"
       },
       {
         "version": "1.1.13.0",
@@ -54572,12 +54572,12 @@
         "timestamp": "2026-07-07T04:23:49Z"
       },
       {
-        "version": "1.1.12.0",
-        "changelog": "Release 1.1.12.0.",
+        "version": "1.1.13.0",
+        "changelog": "Release 1.1.13.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.12/mdm_1.1.12_jf-10.10.zip",
-        "checksum": "7c966bb7f31be02699add8c76875da60",
-        "timestamp": "2026-07-07T04:10:03Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.13/mdm_1.1.13_jf-10.10.zip",
+        "checksum": "74eef126f3bb2f2ae112bba585a64d0b",
+        "timestamp": "2026-07-07T04:23:49Z"
       },
       {
         "version": "1.1.12.0",
@@ -54588,12 +54588,12 @@
         "timestamp": "2026-07-07T04:10:03Z"
       },
       {
-        "version": "1.1.11.0",
-        "changelog": "Release 1.1.11.0.",
+        "version": "1.1.12.0",
+        "changelog": "Release 1.1.12.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.11/mdm_1.1.11_jf-10.10.zip",
-        "checksum": "ac10826d279553a3e504b68fafc6d90f",
-        "timestamp": "2026-07-07T03:24:22Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.12/mdm_1.1.12_jf-10.10.zip",
+        "checksum": "7c966bb7f31be02699add8c76875da60",
+        "timestamp": "2026-07-07T04:10:03Z"
       },
       {
         "version": "1.1.11.0",
@@ -54604,12 +54604,12 @@
         "timestamp": "2026-07-07T03:24:22Z"
       },
       {
-        "version": "1.1.10.0",
-        "changelog": "Release 1.1.10.0.",
+        "version": "1.1.11.0",
+        "changelog": "Release 1.1.11.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.10/mdm_1.1.10_jf-10.10.zip",
-        "checksum": "bff25222711125f24fd4f4a4a7eabe2d",
-        "timestamp": "2026-07-07T02:30:12Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.11/mdm_1.1.11_jf-10.10.zip",
+        "checksum": "ac10826d279553a3e504b68fafc6d90f",
+        "timestamp": "2026-07-07T03:24:22Z"
       },
       {
         "version": "1.1.10.0",
@@ -54620,12 +54620,12 @@
         "timestamp": "2026-07-07T02:30:12Z"
       },
       {
-        "version": "1.1.9.0",
-        "changelog": "Release 1.1.9.0.",
+        "version": "1.1.10.0",
+        "changelog": "Release 1.1.10.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.9/mdm_1.1.9_jf-10.10.zip",
-        "checksum": "979fdff808ae0bd420a96229d8ee00ab",
-        "timestamp": "2026-07-04T20:07:04Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.10/mdm_1.1.10_jf-10.10.zip",
+        "checksum": "bff25222711125f24fd4f4a4a7eabe2d",
+        "timestamp": "2026-07-07T02:30:12Z"
       },
       {
         "version": "1.1.9.0",
@@ -54636,12 +54636,12 @@
         "timestamp": "2026-07-04T20:07:04Z"
       },
       {
-        "version": "1.1.8.0",
-        "changelog": "Release 1.1.8.0.",
+        "version": "1.1.9.0",
+        "changelog": "Release 1.1.9.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.8/mdm_1.1.8_jf-10.10.zip",
-        "checksum": "161480033411ee8a4dd860be7586bfb0",
-        "timestamp": "2026-06-24T20:57:40Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.9/mdm_1.1.9_jf-10.10.zip",
+        "checksum": "979fdff808ae0bd420a96229d8ee00ab",
+        "timestamp": "2026-07-04T20:07:04Z"
       },
       {
         "version": "1.1.8.0",
@@ -54652,12 +54652,12 @@
         "timestamp": "2026-06-24T20:57:40Z"
       },
       {
-        "version": "1.1.7.0",
-        "changelog": "Release 1.1.7.0.",
+        "version": "1.1.8.0",
+        "changelog": "Release 1.1.8.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.7/mdm_1.1.7_jf-10.10.zip",
-        "checksum": "c6d23931e6fff77ce2b9ba32b98c98ae",
-        "timestamp": "2026-06-12T08:12:50Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.8/mdm_1.1.8_jf-10.10.zip",
+        "checksum": "161480033411ee8a4dd860be7586bfb0",
+        "timestamp": "2026-06-24T20:57:40Z"
       },
       {
         "version": "1.1.7.0",
@@ -54668,12 +54668,12 @@
         "timestamp": "2026-06-12T08:12:50Z"
       },
       {
-        "version": "1.1.6.0",
-        "changelog": "Release 1.1.6.0.",
+        "version": "1.1.7.0",
+        "changelog": "Release 1.1.7.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.6/mdm_1.1.6_jf-10.10.zip",
-        "checksum": "045dde8a677370947c70fcc47e6d8e6f",
-        "timestamp": "2026-06-06T20:04:52Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.7/mdm_1.1.7_jf-10.10.zip",
+        "checksum": "c6d23931e6fff77ce2b9ba32b98c98ae",
+        "timestamp": "2026-06-12T08:12:50Z"
       },
       {
         "version": "1.1.6.0",
@@ -54684,12 +54684,12 @@
         "timestamp": "2026-06-06T20:04:52Z"
       },
       {
-        "version": "1.1.5.0",
-        "changelog": "Release 1.1.5.0.",
+        "version": "1.1.6.0",
+        "changelog": "Release 1.1.6.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.5/mdm_1.1.5_jf-10.10.zip",
-        "checksum": "a917693dcb2b39c91c4a66670394ee76",
-        "timestamp": "2026-06-05T21:30:02Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.6/mdm_1.1.6_jf-10.10.zip",
+        "checksum": "045dde8a677370947c70fcc47e6d8e6f",
+        "timestamp": "2026-06-06T20:04:52Z"
       },
       {
         "version": "1.1.5.0",
@@ -54700,12 +54700,12 @@
         "timestamp": "2026-06-05T21:30:02Z"
       },
       {
-        "version": "1.1.4.3",
-        "changelog": "Release 1.1.4.3.",
+        "version": "1.1.5.0",
+        "changelog": "Release 1.1.5.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.4.3/mdm_1.1.4.3_jf-10.10.zip",
-        "checksum": "565f1c018e667f740ce8076cacb2243c",
-        "timestamp": "2026-06-05T20:47:54Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.5/mdm_1.1.5_jf-10.10.zip",
+        "checksum": "a917693dcb2b39c91c4a66670394ee76",
+        "timestamp": "2026-06-05T21:30:02Z"
       },
       {
         "version": "1.1.4.3",
@@ -54716,12 +54716,12 @@
         "timestamp": "2026-06-05T20:47:54Z"
       },
       {
-        "version": "1.1.3.0",
-        "changelog": "Release 1.1.3.0.",
+        "version": "1.1.4.3",
+        "changelog": "Release 1.1.4.3.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.3/mdm_1.1.3_jf-10.10.zip",
-        "checksum": "35994e190036fc50e35110f6be9a8936",
-        "timestamp": "2026-05-16T22:40:16Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.4.3/mdm_1.1.4.3_jf-10.10.zip",
+        "checksum": "565f1c018e667f740ce8076cacb2243c",
+        "timestamp": "2026-06-05T20:47:54Z"
       },
       {
         "version": "1.1.3.0",
@@ -54732,12 +54732,12 @@
         "timestamp": "2026-05-16T22:40:16Z"
       },
       {
-        "version": "1.1.2.0",
-        "changelog": "Release 1.1.2.0.",
+        "version": "1.1.3.0",
+        "changelog": "Release 1.1.3.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.2/mdm_1.1.2_jf-10.10.zip",
-        "checksum": "a8e82de96a7a696ad5f51d805a30d613",
-        "timestamp": "2026-05-07T15:46:48Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.3/mdm_1.1.3_jf-10.10.zip",
+        "checksum": "35994e190036fc50e35110f6be9a8936",
+        "timestamp": "2026-05-16T22:40:16Z"
       },
       {
         "version": "1.1.2.0",
@@ -54748,12 +54748,12 @@
         "timestamp": "2026-05-07T15:46:48Z"
       },
       {
-        "version": "1.1.1.0",
-        "changelog": "Release 1.1.1.0.",
+        "version": "1.1.2.0",
+        "changelog": "Release 1.1.2.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.1/mdm_1.1.1_jf-10.10.zip",
-        "checksum": "3b92e07007cd8f0f59ba2bd25e09a2b8",
-        "timestamp": "2026-05-06T23:26:55Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.2/mdm_1.1.2_jf-10.10.zip",
+        "checksum": "a8e82de96a7a696ad5f51d805a30d613",
+        "timestamp": "2026-05-07T15:46:48Z"
       },
       {
         "version": "1.1.1.0",
@@ -54764,12 +54764,12 @@
         "timestamp": "2026-05-06T23:26:55Z"
       },
       {
-        "version": "1.1.0.0",
-        "changelog": "Release 1.1.0.0.",
+        "version": "1.1.1.0",
+        "changelog": "Release 1.1.1.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.0/mdm_1.1.0_jf-10.10.zip",
-        "checksum": "268b82747b97003ce3aa3ce796eafdd7",
-        "timestamp": "2026-05-06T22:26:17Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.1/mdm_1.1.1_jf-10.10.zip",
+        "checksum": "3b92e07007cd8f0f59ba2bd25e09a2b8",
+        "timestamp": "2026-05-06T23:26:55Z"
       },
       {
         "version": "1.1.0.0",
@@ -54780,12 +54780,12 @@
         "timestamp": "2026-05-06T22:26:17Z"
       },
       {
-        "version": "1.0.13.0",
-        "changelog": "Release 1.0.13.0.",
+        "version": "1.1.0.0",
+        "changelog": "Release 1.1.0.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.13/mdm_1.0.13_jf-10.10.zip",
-        "checksum": "203ef39599227d38bcdd0a7411b99fdb",
-        "timestamp": "2026-05-06T03:33:16Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.1.0/mdm_1.1.0_jf-10.10.zip",
+        "checksum": "268b82747b97003ce3aa3ce796eafdd7",
+        "timestamp": "2026-05-06T22:26:17Z"
       },
       {
         "version": "1.0.13.0",
@@ -54796,12 +54796,12 @@
         "timestamp": "2026-05-06T03:33:16Z"
       },
       {
-        "version": "1.0.12.0",
-        "changelog": "Release 1.0.12.0.",
+        "version": "1.0.13.0",
+        "changelog": "Release 1.0.13.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.12/mdm_1.0.12_jf-10.10.zip",
-        "checksum": "47f83d503098c09d38e93afe090839a2",
-        "timestamp": "2026-05-01T19:16:42Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.13/mdm_1.0.13_jf-10.10.zip",
+        "checksum": "203ef39599227d38bcdd0a7411b99fdb",
+        "timestamp": "2026-05-06T03:33:16Z"
       },
       {
         "version": "1.0.12.0",
@@ -54812,12 +54812,12 @@
         "timestamp": "2026-05-01T19:16:42Z"
       },
       {
-        "version": "1.0.11.0",
-        "changelog": "Release 1.0.11.0.",
+        "version": "1.0.12.0",
+        "changelog": "Release 1.0.12.0.",
         "targetAbi": "10.10.0.0",
-        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.11/mdm_1.0.11_jf-10.10.zip",
-        "checksum": "1fed1c4b33e8ab5546b987441767b6d3",
-        "timestamp": "2026-05-01T06:24:35Z"
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.12/mdm_1.0.12_jf-10.10.zip",
+        "checksum": "47f83d503098c09d38e93afe090839a2",
+        "timestamp": "2026-05-01T19:16:42Z"
       },
       {
         "version": "1.0.11.0",
@@ -54825,6 +54825,14 @@
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.11/mdm_1.0.11_jf-10.11.zip",
         "checksum": "317522ba4274b00110c3d6ffcd9a70c4",
+        "timestamp": "2026-05-01T06:24:35Z"
+      },
+      {
+        "version": "1.0.11.0",
+        "changelog": "Release 1.0.11.0.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.0.11/mdm_1.0.11_jf-10.10.zip",
+        "checksum": "1fed1c4b33e8ab5546b987441767b6d3",
         "timestamp": "2026-05-01T06:24:35Z"
       }
     ]
@@ -56324,6 +56332,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/JellyfinEnhanced.webp",
     "versions": [
+      {
+        "changelog": "**Build for Jellyfin 12.**\n\n- fix(player): do not open the audio or subtitle menu from a hidden button ([#1129](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1129))\n - fix(requests): count the orphan grace period from approval ([#1144](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1144))\n - feat(requests): keep a movie in cinemas on Coming Soon until its digital release ([#1145](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1145))\n - fix(shortcuts): leave the Waiting state after a key is set and do not allow ? as a shortcut\n - feat(reclaimerr): mark, keep, postpone and request removal for a single season, and choose which Sonarr copy to remove\n - chore(tests): regenerate production inventory\n - fix(seerr): keep the TV remote on the season list and let OK tick a season\n - docs(api): document the Reclaimerr copies route and the copy choice on mark\n - test: update the poster logo, variant flag and audio channel replay checks to match current code\n - ci: run every test in one workflow with each browser, Jellyfin version and check as its own job\n - chore(ci)(deps): bump the github-actions group across 1 directory with 2 updates ([#1148](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1148))\n - fix(arr): count a .strm import as read and keep the download ring off an undrawn poster box\n - fix(config): load the admin page's assets under the running build's cache key\n - fix(recommendations): reach tiles and filters with a TV remote ([#1140](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1140))\n - fix(config): keep only one live copy of the settings page\n - refactor(config): move the settings page script out of the page into page/*.js\n - fix(config): stop saving the settings page from erasing or reversing choices\n - feat(config): save settings as they are changed, with undo and a history panel\n - feat(config): shorten the settings page's text and make it easier to scan\n - docs: refresh the admin settings screenshots\n - fix(config): drop a condition that is always true in the Custom Tabs sync\n - test(tags): count the snap passes in the same turn that draws the cards\n - test(config): split the settings page tests so each file finishes in time on CI\n - fix(requests): show 4K requests as available and shrink the download badge\n - feat(arr): show why a waiting download waits on the artwork ring\n - test(tags): fix the clock in the first drawing slice test\n - fix(discovery): move along side-by-side Filters controls with a TV remote\n - fix(discovery): open the TV keyboard only when OK is pressed on a Filters field\n - fix(discovery): ignore a held OK in a Filters field, and let OK reopen the TV keyboard after it closes\n - fix(tabs): keep a TV remote's Back inside the app on Home ([#1141](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1141))\n - fix: write reviews.json atomically, translate the Bookmarks title, bound AniList lookups\n - fix(security): keep the Seerr error text from non-admins on the requests page\n - fix(ui): clamp config page numbers, show load errors on Requests and Calendar, translate page labels\n - fix(ui): make the Try again button readable on Requests and Calendar\n - Translations update from Hosted Weblate ([#1149](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1149))\n - fix(tasks): stop scheduled tasks firing while their feature is off\n - fix(tasks): keep a failed schedule restart from failing the config save\n - fix(spoiler-guard): keep stored metadata when a protected title is saved in the editor\n - fix(maintainerr): treat rules with Use rules off as manual collections\n - feat(shortcuts): add a direct subtitle-off action ([#1155](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1155))\n - fix(seerr): show title and backdrop in the 4K movie request modal\n - fix(seerr): harden the request flow\n - fix(activity): hidden and disabled user settings only filter review entries\n - Translations update from Hosted Weblate ([#1159](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1159))\n - feat(pages): polish Activity, Catch Up, Requests and Leaving Soon\n - feat(themer): recognise ten more theme families and notice skins applied after startup\n - chore(ci)(deps): bump the github-actions group with 3 updates ([#1165](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1165))\n - Translations update from Hosted Weblate ([#1162](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1162))\n - fix(active-streams): label direct stream sessions instead of calling them direct play\n - feat(reclaimerr): file removal requests through the token on 0.6.25, show holds and recent removals\n - fix(tests): follow the Seerr server filter and the skipped identical render\n - feat(seerr): exclude allowed tags that match configured patterns ([#1164](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1164))\n - fix(more-info): stack facts rows on TV layout and format dates in the UI language\n - fix(compat): remove RegExp lookbehind so the client loads on Safari before 16.4\n - docs(compatibility): document Chromium 80+ requirement for webOS and older WebViews ([#1168](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1168))\n - Feature/tv trailers qr links ([#1171](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1171))\n - fix(ddd): state DoesTheDogDie's free tier as 1,000 requests a month\n - fix(theme-selector): keep the user's custom CSS when choosing a Jellyfish theme\n - feat(ddd): start content warnings closed and remember the choice\n - chore(tests): regenerate production inventory\n - feat(tags): edit card shape looks in the admin Media Tags defaults\n - Drop Jellyfin 10.11 support ([#1170](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1170))\n - feat(seerr): three-way search toggle with a library-only mode\n - fix(seerr): keep late library rows hidden in Seerr-only search\n - feat(tags): custom images for quality tags on web and native posters ([#958](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/958))\n - fix(tags): Media Tags admin colours follow the theme accent\n - feat(seerr): library-only search icon uses the custom branding icon\n - Translated using Weblate (Swedish)\n - Translations update from Hosted Weblate ([#1178](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1178))\n - chore(ci)(deps): bump the github-actions group with 4 updates ([#1179](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1179))\n - feat(users): trusted users list for Active Streams, Activity Feed and Download History\n - feat(requests): pending approval count on the Requests tab\n - Translations update from Hosted Weblate ([#1184](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1184))\n - fix(config): settings page theming, pinned header and waiting changes, trusted users grid\n - feat(pages): one title row on every page\n - fix(tags): quality images in the admin Media Tags preview, themed undo toast\n - feat(tags): quality image slots show the tag's current chip\n - feat(tags): add missing African language flag mappings ([#1186](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1186))\n - fix(tags): correct the rating source icons' record in the poster asset manifest\n - feat(requests): own request updates on the Requests tab\n - fix(security): clear the open code scanning alerts\n - fix(requests): card chips, title link, 4K requests and flat buttons\n - feat(seerr): option to skip auto movie requests already in 4K\n - fix(seerr): all studios, release dates and language names in More Info\n - chore(seerr): drop unused More Info styles\n - fix(analytics): renew a counting period too old to be accepted\n - feat(player): slot and events for other plugins on the pause screen\n - Translations update from Hosted Weblate ([#1187](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1187))",
+        "targetAbi": "12.0.0.0",
+        "version": "12.20.0.0",
+        "sourceUrl": "https://github.com/n00bcodr/Jellyfin-Enhanced/releases/download/12.20.0.0/Jellyfin.Plugin.JellyfinEnhanced_12.0.0.zip",
+        "checksum": "7A1048A66B6D2CB6EF9B7F1A95EB34F0",
+        "timestamp": "2026-12-26T11:40:13"
+      },
       {
         "changelog": "**Build for Jellyfin 12.**\n\n- chore(ci)(deps): bump the github-actions group with 4 updates ([#1118](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1118))\n - Translations update from Hosted Weblate ([#1114](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1114))\n - fix(seerr): send a valid edit body when approving with options ([#1122](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1122))\n - fix(seerr): sort whole recommendation category feeds, not each page ([#1119](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1119))\n - feat(leavingsoon): show how much storage leaving titles will free\n - feat(autoskip): accept TheIntroDB as a segment provider ([#1121](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1121))\n - Translations update from Hosted Weblate ([#1124](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1124))\n - fix(dates): keep release dates on their day and follow the user's region\n - ci(translations): guard Weblate-owned locales and skip browser tests for them\n - fix(seerr): apply Sonarr anime defaults in TV request and approve modals ([#1113](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1113))\n - fix(leavingsoon): skip Maintainerr collections that delete nothing\n - ci(tests): skip backend and frontend tests on translation-only PRs\n - Translations update from Hosted Weblate ([#1125](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1125))\n - Update the Maintainerr link ([#1126](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1126))\n - fix(admin): stop the config page flagging unsaved changes on open\n - fix(admin): space every Overview block in search mode, not only fieldsets\n - fix(leavingsoon): read the leaving facts once at start\n - chore(tests): regenerate production inventory\n - fix(leavingsoon): leave the track lists out of the Wholphin item list\n - fix(panel): keep typed keys inside the enhanced panel so they don't reach the player\n - fix(player): find the playing subtitle track without a server session\n - feat(player): add Picture-in-Picture and Jump to Last Position buttons ([#1127](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1127))\n - fix(header): ignore wrapped rows when fitting header actions ([#1132](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1132))\n - feat(shortcuts): add an unassigned Audio Menu player shortcut ([#1129](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1129))\n - feat(seerr): comment on, close and reopen issues from the report modal\n - test(backend): retry the temp folder delete in CoreFixture\n - test(branding): backdate the first icon before reading its version\n - chore(deps): update ws to 8.23.1\n - fix(spoiler-guard): hide only descriptions, and allow clear episode thumbnails\n - fix(shortcuts): make disabling Jump to % stop the number keys\n - feat(mdblist): add rating scale options per source ([#1120](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1120))\n - feat(mdblist): apply rating scales to poster tags ([#1120](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1120))\n - fix(admin): show analytics icons on Services tab card copies\n - feat(tags): add a bitrate quality tag ([#1108](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1108))\n - feat(details): show bitrate on movie and episode pages ([#1108](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1108))\n - fix(seerr): enlarge issue type icons and space them from labels\n - fix(tests): add the bitrate toggle to the browser settings helper\n - perf: 30 feature-preserving performance improvements ([#1116](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1116))\n - Translations update from Hosted Weblate ([#1130](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1130))\n - fix(posters): size native tags on wide images like posters; preview Thumb\n - fix(posters): keep series looks on episode and season Thumbs\n - feat(leaving-soon): let an admin or API key read another user's items\n - fix(posters): keep a wide flush top-centre tag on the edge beside badges\n - fix(calendar): support Shoko Server 6 calendar API ([#1135](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1135))\n - feat(tags): add Dutch genre icons and TMDB combined TV genres ([#1138](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1138))\n - fix(tests): stop tag cache idle tests racing the idle grace\n - fix(docs): repair the docs links broken by versioning\n - fix(tests): expect latest/ in the Media Tags docs links\n - feat(arr): Search, Interactive Search and Manage in the item menu; fix Downloads card escaping ([#1137](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1137))\n - Translations update from Hosted Weblate ([#1143](https://github.com/n00bcodr/Jellyfin-Enhanced/issues/1143))\n - fix(tests): fix the clock in the tag pipeline free-scan test",
         "targetAbi": "12.0.0.0",
