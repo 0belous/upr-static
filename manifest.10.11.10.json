@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-25T23:04:00.032Z",
+    "overview": "Generated: 2026-12-26T00:04:02.539Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-25T23:04:00.032Z"
+        "timestamp": "2026-12-26T00:04:02.539Z"
       }
     ]
   },
@@ -12620,6 +12620,14 @@
     "category": "Live TV",
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
+      {
+        "version": "2.6.0.4",
+        "changelog": "v2.6.0.4: Fixed iOS Live TV & VOD playback (Issue #29) — added direct native HLS fallback with error diagnostics and webkit-playsinline, plus on-demand server-side FFmpeg copy-remux to HLS for raw MPEG-TS Live TV and MKV VOD/Series (auto-cleaned after 45s idle); verified on iPhone 13 mini (iOS 26.5) across HLS Live, MPEG-TS Live, and MKV VOD. Improved update checker with hyphen/case-insensitive GUID matching, name fallback, and direct GitHub manifest.json fallback when missing from Jellyfin's Packages catalog",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.4/jellylive_2.6.0.4.zip",
+        "checksum": "170dc753c867e2f70adb58852bed4253",
+        "timestamp": "2026-12-25T23:55:41Z"
+      },
       {
         "version": "2.6.0.3",
         "changelog": "v2.6.0.3: Fixed fullscreen Fit OSD visibility & auto-hide on desktop and mobile; restored desktop Episodes button label; simplified episode list rows (divider lines + colored left border); added Space play/pause, F fullscreen, and click-to-reveal controls; added Live TV MPEG-TS auto-reconnect (1/5 to 5/5) with visible status; added About dialog icons, status-colored admin-only Catalog update checker, topbar update pill/mobile icon, direct Catalog install, and Restart Jellyfin button",
