@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-26T03:04:45.047Z",
+    "overview": "Generated: 2026-12-26T04:03:57.546Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0",
-        "timestamp": "2026-12-26T03:04:45.047Z"
+        "timestamp": "2026-12-26T04:03:57.546Z"
       }
     ]
   },
@@ -20749,12 +20749,20 @@
   {
     "guid": "f87f700e-679d-43e6-9c7c-b3a410dc3f22",
     "name": "AI Upscaler Plugin",
-    "description": "AI-powered video upscaling plugin with Docker microservice architecture. Features automated hardware benchmarking, intelligent fallback system, pre-processing cache, and sidebar integration.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/Kuschel-code/JellyfinUpscalerPlugin/refs/heads/main/manifest.json  \nGithub: https://github.com/Kuschel-code/JellyfinUpscalerPlugin",
+    "description": "Upscales films of your libraries with an AI service on your own hardware and writes the result next to the original, which is never changed. In the browser it also sharpens during playback, without a server. Automatic mode picks a model that fits the film and the hardware. Works with NVIDIA, Intel and AMD graphics or the processor, in Docker or as a program on Windows, Mac and Linux.  \n  \nUniversal Repo [✓✓] \nSource: https://raw.githubusercontent.com/Kuschel-code/JellyfinUpscalerPlugin/refs/heads/main/manifest.json  \nGithub: https://github.com/Kuschel-code/JellyfinUpscalerPlugin",
     "imageUrl": "https://obelous.dev/plugins/images/AIUpscalerPlugin.webp",
-    "overview": "Revolutionary AI upscaling plugin with Docker-based AI processing. Eliminates native DLL conflicts. Features comparison view, TV remote optimization, and sidebar integration.",
+    "overview": "Makes films and series sharper with AI, in advance or while you watch.",
     "owner": "Kuschel-code",
     "category": "Video Enhancement",
     "versions": [
+      {
+        "version": "1.8.3.44",
+        "changelog": "v1.8.3.44: Films run straight from ffmpeg through the AI into the new file and need no temporary space any more. Automatic mode also decides for the nightly scan, looks at the hardware and says why it chose a model. New from the alpha: setup check, comparison of ten seconds in motion, own model and quality for each library, Smart Night Mode, and the AI service without Docker on Windows, Mac and Linux. Fixed: Restore faces and Quality have an effect on films. A film is done only once, new files appear in Jellyfin at once, failed and waiting jobs stay in the list with their reason, and a job stops instead of writing a film that was only enlarged. Docker: the container finds the group of the graphics card and the owner of its folders itself. Remove user: and group_add: from your compose file, then run docker compose pull and docker compose up -d. Removed, because it had no effect or no working download: multi-frame models, frame interpolation, quality metrics, grain management, the pre-processing cache and 22 models. Saved settings are kept. Requires Jellyfin 12.0 or newer. Tested on Linux with the processor and Intel HD Graphics. NVIDIA, AMD, Intel Arc, HDR on a screen and TV apps were not available for testing.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/Kuschel-code/JellyfinUpscalerPlugin/releases/download/v1.8.3.44/JellyfinUpscalerPlugin-1.8.3.44.zip",
+        "checksum": "bf6f3470dd575fd4ce13a2defeab8215",
+        "timestamp": "2026-12-26T03:52:24Z"
+      },
       {
         "version": "1.8.3.43",
         "changelog": "v1.8.3.43: Fixes for upscaled videos, the queue and access rights. Upscaled videos keep their colours (they were converted with the wrong matrix and not tagged, so HD looked shifted), their audio sync, aspect ratio, rotation, all audio tracks and subtitles. A failed or cancelled job no longer deletes an earlier result. With Persist queue across restarts turned on (it is off by default), the queue now really continues after a server restart. Security: starting and cancelling jobs, listing jobs and reading frames from library items now require an administrator; any signed-in user could do that before. API scripts that use a viewer account need an administrator's key. Saving while the AI service is offline keeps the selected model, settings export and import are complete, and the copy output codec, which stored PNG frames, is replaced by libx264. The plugin works with the current AI service container; fixes in the service itself come with the 1.8.3.43 Docker images, which are published separately. Alpha testers: this update replaces the alpha and does not contain its setup wizard, video comparison, library profiles or night mode. Requires Jellyfin 12.0 or newer. GPU, HDR and TV app playback remain unverified.",
