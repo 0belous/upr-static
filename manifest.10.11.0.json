@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-26T04:03:57.546Z",
+    "overview": "Generated: 2026-12-26T05:04:06.741Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.0",
-        "timestamp": "2026-12-26T04:03:57.546Z"
+        "timestamp": "2026-12-26T05:04:06.741Z"
       }
     ]
   },
@@ -12621,84 +12621,20 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.6.0.5",
+        "changelog": "v2.6.0.5: Repository streamlined to plugin-only (standalone server and Android client moved to ChannelGrid); cleaned documentation, CI/release workflow, and manifest history",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.5/jellylive_2.6.0.5.zip",
+        "checksum": "b2df2417fd5e9511348f42041bec9100",
+        "timestamp": "2026-12-26T04:48:35Z"
+      },
+      {
         "version": "2.6.0.4",
         "changelog": "v2.6.0.4: Fixed iOS Live TV & VOD playback (Issue #29) — added direct native HLS fallback with error diagnostics and webkit-playsinline, plus on-demand server-side FFmpeg copy-remux to HLS for raw MPEG-TS Live TV and MKV VOD/Series (auto-cleaned after 45s idle); verified on iPhone 13 mini (iOS 26.5) across HLS Live, MPEG-TS Live, and MKV VOD. Improved update checker with hyphen/case-insensitive GUID matching, name fallback, and direct GitHub manifest.json fallback when missing from Jellyfin's Packages catalog",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.4/jellylive_2.6.0.4.zip",
-        "checksum": "170dc753c867e2f70adb58852bed4253",
-        "timestamp": "2026-12-25T23:55:41Z"
-      },
-      {
-        "version": "2.6.0.3",
-        "changelog": "v2.6.0.3: Fixed fullscreen Fit OSD visibility & auto-hide on desktop and mobile; restored desktop Episodes button label; simplified episode list rows (divider lines + colored left border); added Space play/pause, F fullscreen, and click-to-reveal controls; added Live TV MPEG-TS auto-reconnect (1/5 to 5/5) with visible status; added About dialog icons, status-colored admin-only Catalog update checker, topbar update pill/mobile icon, direct Catalog install, and Restart Jellyfin button",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.3/jellylive_2.6.0.3.zip",
-        "checksum": "991b9fddd377cec848bdd9b46a7a07d7",
-        "timestamp": "2026-12-25T22:00:15Z"
-      },
-      {
-        "version": "2.6.0.2",
-        "changelog": "v2.6.0.2: Automated Android version bumping, split Plugin/Android/CI release notes, and clients/android/CHANGELOG.md in release.yml; added Android screenshot gallery, unified top tab navigation across all documentation pages, and updated repo metadata",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.2/jellylive_2.6.0.2.zip",
-        "checksum": "a3ff97813b0a46ef7fa93a41c21fad90",
-        "timestamp": "2026-12-25T08:31:29Z"
-      },
-      {
-        "version": "2.6.0.1",
-        "changelog": "v2.6.0.1: Renamed repository to FitimZulfiju/JellyLive, updated all repo/source/doc links (with GitHub redirects preserving existing plugin installs), and automated Android APK builds and release attachments in release.yml",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.1/jellylive_2.6.0.1.zip",
-        "checksum": "70089c79751b40f79887817621ad8365",
-        "timestamp": "2026-12-25T08:01:57Z"
-      },
-      {
-        "version": "2.6.0.0",
-        "changelog": "v2.6.0.0: Added grouped Favorites/Recent across Live TV, Movies & Series with 60-item pagination, inline expanding header search (collapses on Enter) with dirty-state dot indicators across Search/Filter/Sort, single-row icon-only player controls, top Season selector chips with expandable per-episode descriptions, auto-sizing mobile Episodes sheet, request-coalesced caching & parallel Stalker paging, 50/50 split EPG Data & History in Settings, themed About/Filter/PIN modals, updated tabbed documentation, and JellyLive Android v1.0 companion release",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.0/jellylive_2.6.0.0.zip",
-        "checksum": "208b7db0754360a7af39ec30c9dc7155",
-        "timestamp": "2026-12-25T07:34:18Z"
-      },
-      {
-        "version": "2.5.2.0",
-        "changelog": "v2.5.2.0: Added Stalker portal Series seasons/episodes support (both series[] episode arrays and nested season_id portals) and episode playback resolution, wired the stream diagnostics card into direct VOD Movies and Series episodes, added server-side MKV/AVI -> fragmented MP4/AAC auto-remux in StreamProxyService (single connection, zero extra probes), removed parallel VOD /probe requests to prevent max-1-connection HTTP 429 bursts, parsed real Duration from ffmpeg stderr (exposed via /duration) plus SourceVodItemDto.Duration and unknown-duration UI handling so Movies and Series show rock-steady timing even when Stalker returns TIME=N/a, added HTTP 456 fast-fail auth mapping, and caught ResolveTargetAsync errors in ProbeAudio",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.5.2.0/jellylive_2.5.2.0.zip",
-        "checksum": "d6935209a35b6229d895e53fd2f920d1",
-        "timestamp": "2026-12-24T09:18:01Z"
-      },
-      {
-        "version": "2.5.1.0",
-        "changelog": "v2.5.1.0: Fixed Stalker portal live playback (bind session with get_profile after handshake, use canonical ffrt http://localhost/ch/{id} for stale /play/live.php cmds, pass mac on create_link, fill empty stream= from channel id, 15s create_link cache to prevent HTTP 429 bursts, split MAG200 portal UA from plain VLC/3.0.20 stream UA), added fast HTTP 415 handoff for live video/mp2t streams so hls.js jumps straight to mpegts.js instead of hanging on Tuning, forwarded custom User-Agent for non-Stalker sources, caught HttpRequestException in /diagnose and stream proxy so HTTP 429/460/511 render clear diagnostic cards, stopped retrying/falling back on hard auth/block codes (401/403/409/429/451/460/461/511), lowered hls.js manifest/level retries to 1, and removed URL paths from non-2xx proxy logs so Xtream credentials are never logged",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.5.1.0/jellylive_2.5.1.0.zip",
-        "checksum": "0a61fc64cbc0e6151d9fdc34135001aa",
-        "timestamp": "2026-12-24T07:30:40Z"
-      },
-      {
-        "version": "2.5.0.0",
-        "changelog": "v2.5.0.0: Bundled hls.min.js & mpegts.min.js locally (zero external CDN dependency), added backend stream diagnostics endpoint (/diagnose) with IPTVnator-style error card (Retry, Copy redacted JSON diagnostics, collapsible Technical details), fixed Live TV 10s buffer freeze & channel-zap race (Issue #22), removed unused external players and defaulted to JellyLive OSD, added server-synced VOD Favorites & Recents across devices, mobile Live TV Categories & VOD bottom sheets with soft-keyboard viewport lift, sort/filter popover menus with combined direction toggles & Reset filters, mobile-only Channels header search & dynamic VOD search placeholder, 2-column Settings theme picker with solid footer & bounded scrollbar, mobile fullscreen bar lock, scrollable Live TV OSD settings (hidden speed row), animated Episodes border cue, transparent theme-adaptive scrollbars, and modular template/JS refactor",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.5.0.0/jellylive_2.5.0.0.zip",
-        "checksum": "e5700724d078b7a0fc2e86e946b381b3",
-        "timestamp": "2026-12-24T05:28:10Z"
-      },
-      {
-        "version": "2.4.0.0",
-        "changelog": "v2.4.0.0: Player selector (HTML5/Jellyfin default, JellyLive OSD, VLC/mpv/IINA/.m3u/custom URL template with server-synced prefs), Jellyfin-style OSD controls (Favorites heart, Bookmark, Quality selector, Playback Info, live time-shifting & clickable LIVE pill, elapsed/remaining & Ends at, rating chip, theme-synced accent, YouTube-style double-tap seek with flash pill), full-height Live TV/Movies/Series players with slide-over Guide/Episodes drawers (right drawer desktop, bottom sheet mobile), mobile vertical volume slider popup & icon-only toolbar buttons, automatic M3U x-tvg-url/url-tvg EPG support, server-synced theme/UI prefs, and modular Web/js + Web/styles split",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.4.0.0/jellylive_2.4.0.0.zip",
-        "checksum": "4c23c7dbf1d85cb7d02b83eee3996c63",
-        "timestamp": "2026-12-23T05:48:38Z"
-      },
-      {
-        "version": "2.3.2.0",
-        "changelog": "v2.3.2.0: Fix real-phone landscape fullscreen cutoff & aspect ratio controls (pin .lf-video with position:absolute inset:0, lock fullscreen to fixed 100%x100% with safe-area padding, remove native video/webkitEnterFullscreen fallback so Player Settings stays accessible, enforce inline object-fit !important, add best-effort landscape orientation lock/unlock)",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.3.2.0/jellylive_2.3.2.0.zip",
-        "checksum": "6a4500b365fa5932003390b8594ecbd7",
-        "timestamp": "2026-12-23T00:02:38Z"
+        "checksum": "118456a28662c0384dc887a1a956a9e6",
+        "timestamp": "2026-12-26T04:42:58Z"
       }
     ]
   },
