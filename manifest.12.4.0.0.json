@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-27T04:04:06.633Z",
+    "overview": "Generated: 2026-12-27T05:03:58.545Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4.0.0",
-        "timestamp": "2026-12-27T04:04:06.633Z"
+        "timestamp": "2026-12-27T05:03:58.545Z"
       }
     ]
   },
@@ -6450,6 +6450,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "12.4.9.1",
+        "changelog": "\n## Changed\n- A live stream is not downloaded until it has ended. It shows why, and the queue goes on\n- A video cannot be changed or deleted while it is being imported\n- Watch and Dashboard show a playlist as off while its kind is off in Settings\n\n## Fixed\n- A line from yt-dlp that was not JSON could stop Jellyfin while a link was read. It is passed over\n- Turning audio or video off left its queued downloads running. They wait until it is on again\n- Deleting a download that was running left it running and its file in the cache. It stops, and its files are deleted\n- Import could hide the songs or videos that were waiting. It shows the kind that has something waiting\n- A playlist with private videos could go over the limit for approved users and be cut short. It is refused\n- What an interrupted import left behind could block a video for good. It is cleaned up\n- Songs were imported to a new folder when the music library's drive was missing. They wait in Import\n- A replaced video could keep its old details and poster. They are deleted with it\n- A subtitle YouTube refused left no note in Import. It leaves one\n- Uninstalling could bring back YouTube Audio 12.4.8.0. Old versions are removed when the server starts",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/JPKribs/jellyfin-plugin-youtubeaudio/releases/download/v12.4.9.1/jellyfin-plugin-youtubeaudio-12.4.9.1.zip",
+        "checksum": "0dcdd21d73366c41ec1e66f76181e8d7",
+        "timestamp": "2026-12-27T04:54:42Z"
+      },
+      {
         "version": "12.4.9.0",
         "changelog": "\n## Added\n- Video downloads, which save YouTube videos and playlists to a home video library as MP4, MKV, or WebM. Turn on Enable video in Settings to use them\n- Video folders, one per video, holding the video, an NFO file with its details, a 16:9 poster, and any subtitles\n- Watch, which checks YouTube playlists on a schedule and downloads what was added to them as audio or video\n- Import automatically, for songs and for videos, with a separate setting for what approved users download\n- A user page at /youtube that installs on a phone or computer as an app\n- Approved users for video, apart from the ones for audio\n- Update yt-dlp, a scheduled task that runs only when it is given a schedule\n\n## Changed\n- The plugin is named YouTube and has a new logo\n- Download and Queue are separate tools\n- Settings has three groups, Audio, Video, and System, that open and close. Audio and Video each have a switch, and their settings show only while it is on\n- A video whose name is already taken is left out of the queue, unless Replace duplicate videos is on\n- The old user page address leads to /youtube\n\n## Developer\n- The queue database is schema 7. Older releases can still open it\n- Adds the routes under YouTubeAudio/Videos and YouTubeAudio/Watches, and YouTube/Download/Access\n- Submitting a download takes a Kind of Audio or Video, and answers with how many duplicates were left out",
         "targetAbi": "12.4.0.0",
@@ -11245,6 +11253,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/ScreenshotCapture.webp",
     "versions": [
+      {
+        "changelog": "Merge pull request #8 from NekoShinobi/agent/dotnet-claude-agent/619e3a7e7680\n\nConfigurable screenshot and clip limits",
+        "targetAbi": "12.0.0.0",
+        "version": "3.2.11.37",
+        "sourceUrl": "https://github.com/NekoShinobi/jellyfin-plugin-screenshot/releases/download/2.2.11.37/Jellyfin.Plugin.Screenshot_3.2.11.37.zip",
+        "checksum": "DDCE7B63E02954D71FC11CAAB09ECD64",
+        "timestamp": "2026-12-27T04:09:11Z"
+      },
       {
         "changelog": "Merge pull request #7 from NekoShinobi/fix/start-at-zero-timestamps\n\nFix clips and subtitles for files whose timestamps start late",
         "targetAbi": "12.0.0.0",
