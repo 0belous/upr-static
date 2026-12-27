@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-26T22:04:06.838Z",
+    "overview": "Generated: 2026-12-26T23:03:59.837Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.0.0",
-        "timestamp": "2026-12-26T22:04:06.838Z"
+        "timestamp": "2026-12-26T23:03:59.837Z"
       }
     ]
   },
@@ -11230,6 +11230,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/ScreenshotCapture.webp",
     "versions": [
       {
+        "changelog": "Merge pull request #3 from NekoShinobi/deps/bundle-updates\n\nchore(deps): update dependencies",
+        "targetAbi": "12.0.0.0",
+        "version": "3.2.11.25",
+        "sourceUrl": "https://github.com/NekoShinobi/jellyfin-plugin-screenshot/releases/download/2.2.11.25/Jellyfin.Plugin.Screenshot_3.2.11.25.zip",
+        "checksum": "DEDA70B7892D5D55403DB40AD26FCC9B",
+        "timestamp": "2026-12-26T22:33:07Z"
+      },
+      {
         "changelog": "Adding translations.",
         "targetAbi": "12.0.0.0",
         "version": "3.2.11.22",
@@ -13624,6 +13632,14 @@
     "owner": "chiappone",
     "category": "General",
     "versions": [
+      {
+        "version": "0.5.4.0",
+        "changelog": "fix(tagline): persist originals before first write; do not block metadata refresh on reconcile",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.4.0/AngelFin_0.5.4.0.zip",
+        "checksum": "70C0695A491EE14FD64FE2DE6BAB3113",
+        "timestamp": "2026-12-26T22:02:03Z"
+      },
       {
         "version": "0.5.3.2",
         "changelog": "Release v0.5.3.2: require administrator sign-in for all plugin routes\n\nSecurity: every /AngelFin/* plugin route now requires Jellyfin administrator\nsign-in (the RequiresElevation policy). Anonymous requests return 401, including\n/ AngelFin, /AngelFin/dashboard, /AngelFin/generate, /AngelFin/styles.css and\n/AngelFin/claims. Update to this release. The settings page and dashboard cards\ncontinue to work for signed-in administrators via scripted requests carrying the\nweb client's Authorization header.\n\nExternal scripts and the legacy mute watcher must send a Jellyfin API key in the\nAuthorization header when calling plugin routes; Jellyfin API keys carry the\nadministrator role in Jellyfin 12.4.\n\nAlso includes truthful scan evidence (subtitle quality gate, track choice,\ncoverage/method/analysis evidence), selective subtitle dedupe, revision publish\ntargeting, and release/rollback hardening.",
