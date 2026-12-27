@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-27T02:03:57.649Z",
+    "overview": "Generated: 2026-12-27T03:04:04.427Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-27T02:03:57.649Z"
+        "timestamp": "2026-12-27T03:04:04.427Z"
       }
     ]
   },
@@ -5422,6 +5422,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.11.1.0",
+        "changelog": "Pagine molto più veloci: con un telefono medio le tue serie compaiono in 1,2 secondi invece di 2,1 la prima volta, e in 0,8 invece di 1,9 le volte dopo. Cercare un titolo in una libreria grande è circa quattro volte più rapido. Il tasto indietro torna alla scheda di prima invece di uscire, e se cambi una scelta senza salvarla la pagina te lo ricorda. Corretti: conferme nascoste dietro la barra in basso sul telefono, un logo tagliato in alto su alcune finestre, e le stagioni finite più vecchie che con tante serie poco chiare non venivano raggiunte. L’aggiornamento conserva tutto.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.11.1/neverfin_0.11.1.0.zip",
+        "checksum": "dd3fdace30398b9100397d5bdfe4ae21",
+        "timestamp": "2026-12-27T02:25:59Z"
+      },
       {
         "version": "0.11.0.0",
         "changelog": "Una app sola, che si capisce. «Non disponibile» non compare più: se il capitolo esatto non si sa, NeverFin dice da dove ripartire senza perdere niente, e se l’anime ha raccontato tutta la storia lo dice. Le serie senza ID si riconoscono dal titolo, anche quelle che aggiungerai, solo quando titolo e anno sono proprio quelli. Pannello di controllo e /NeverFin aprono la stessa cosa: Serie, Notifiche, Gestione e Aiuto. La prima volta una configurazione guidata chiede lingua, dove scriverti e che cosa dirti: si salta con un tocco e si ripete quando vuoi. Una «i» spiega le voci difficili. La lingua si sceglie: automatica, italiano o inglese. NeverFin può stare fra le app del telefono e del computer, con i passi per installarla. Le pagine sono orizzontali sugli schermi larghi e verticali sul telefono. L’aggiornamento conserva tutto. Versione di prova: Discord ed email non sono ancora provati con account veri.",
