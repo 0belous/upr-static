@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-27T03:04:04.427Z",
+    "overview": "Generated: 2026-12-27T04:04:06.633Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2026-12-27T03:04:04.427Z"
+        "timestamp": "2026-12-27T04:04:06.633Z"
       }
     ]
   },
@@ -20107,6 +20107,38 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/ScreenshotCapture.webp",
     "versions": [
+      {
+        "changelog": "Merge pull request #7 from NekoShinobi/fix/start-at-zero-timestamps\n\nFix clips and subtitles for files whose timestamps start late",
+        "targetAbi": "10.11.0.0",
+        "version": "2.2.11.34",
+        "sourceUrl": "https://github.com/NekoShinobi/jellyfin-plugin-screenshot/releases/download/2.2.11.34/Jellyfin.Plugin.Screenshot_2.2.11.34.zip",
+        "checksum": "6676CD14CB465624A7222E898BA0FD28",
+        "timestamp": "2026-12-27T04:00:48Z"
+      },
+      {
+        "changelog": "Merge pull request #6 from NekoShinobi/agent/dotnet-claude-agent/8b9c336bdb36\n\nKeep access tokens out of screenshot and clip URLs",
+        "targetAbi": "10.11.0.0",
+        "version": "2.2.11.32",
+        "sourceUrl": "https://github.com/NekoShinobi/jellyfin-plugin-screenshot/releases/download/2.2.11.32/Jellyfin.Plugin.Screenshot_2.2.11.32.zip",
+        "checksum": "C84A95CD4F0273E8901F62B325421B62",
+        "timestamp": "2026-12-27T03:49:27Z"
+      },
+      {
+        "changelog": "Merge pull request #5 from NekoShinobi/agent/dotnet-claude-agent/6a8f67555bbe\n\nStart the screenshot FFmpeg timeout when FFmpeg starts",
+        "targetAbi": "10.11.0.0",
+        "version": "2.2.11.30",
+        "sourceUrl": "https://github.com/NekoShinobi/jellyfin-plugin-screenshot/releases/download/2.2.11.30/Jellyfin.Plugin.Screenshot_2.2.11.30.zip",
+        "checksum": "86F99AB47565CC045D48C629DD8D2F89",
+        "timestamp": "2026-12-27T03:47:56Z"
+      },
+      {
+        "changelog": "Merge pull request #4 from NekoShinobi/agent/dotnet-claude-agent/0a9b36c1edf3\n\nTone-map HDR screenshots and use embedded subtitle fonts",
+        "targetAbi": "10.11.0.0",
+        "version": "2.2.11.27",
+        "sourceUrl": "https://github.com/NekoShinobi/jellyfin-plugin-screenshot/releases/download/2.2.11.27/Jellyfin.Plugin.Screenshot_2.2.11.27.zip",
+        "checksum": "62AA7CFDACD424AE2ABDAF17A0E5022D",
+        "timestamp": "2026-12-27T03:26:39Z"
+      },
       {
         "changelog": "Merge pull request #3 from NekoShinobi/deps/bundle-updates\n\nchore(deps): update dependencies",
         "targetAbi": "10.11.0.0",
