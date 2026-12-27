@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-27T17:04:03.842Z",
+    "overview": "Generated: 2026-12-27T18:04:01.508Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-27T17:04:03.842Z"
+        "timestamp": "2026-12-27T18:04:01.508Z"
       }
     ]
   },
@@ -5422,6 +5422,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.11.2.0",
+        "changelog": "Corretto: la pagina poteva restare ferma sul logo per sempre, quando uno dei suoi file si perdeva per strada o era quello vecchio tenuto dal browser o da un servizio come Cloudflare. Ora ogni versione ha indirizzi tutti suoi, quindi vecchio e nuovo non si mescolano, e se qualcosa non arriva NeverFin riprova da solo. Se proprio non riesce ad aprirsi lo dice e mostra “Riprova”. Provato anche con il motore di Safari. L’aggiornamento conserva tutto.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.11.2/neverfin_0.11.2.0.zip",
+        "checksum": "ac12b7635c27f3ae7ff264f6d7d54a8e",
+        "timestamp": "2026-12-27T17:35:39Z"
+      },
       {
         "version": "0.11.1.0",
         "changelog": "Pagine molto più veloci: con un telefono medio le tue serie compaiono in 1,2 secondi invece di 2,1 la prima volta, e in 0,8 invece di 1,9 le volte dopo. Cercare un titolo in una libreria grande è circa quattro volte più rapido. Il tasto indietro torna alla scheda di prima invece di uscire, e se cambi una scelta senza salvarla la pagina te lo ricorda. Corretti: conferme nascoste dietro la barra in basso sul telefono, un logo tagliato in alto su alcune finestre, e le stagioni finite più vecchie che con tante serie poco chiare non venivano raggiunte. L’aggiornamento conserva tutto.",
@@ -18083,6 +18091,14 @@
     "category": "Subtitles",
     "versions": [
       {
+        "version": "4.19.0.0",
+        "changelog": "See https://github.com/GeiserX/whisper-subs/releases",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/GeiserX/whisper-subs/releases/download/v4.19.0.0/WhisperSubs_4.19.0.0.zip",
+        "checksum": "242635556ef0be1d0905e41604a3f34c",
+        "timestamp": "2026-12-27T17:37:01Z"
+      },
+      {
         "version": "4.18.1.0",
         "changelog": "See https://github.com/GeiserX/whisper-subs/releases",
         "targetAbi": "10.11.0.0",
@@ -18113,14 +18129,6 @@
         "sourceUrl": "https://github.com/GeiserX/whisper-subs/releases/download/v4.16.1.0/WhisperSubs_4.16.1.0.zip",
         "checksum": "a5c7ea4ef7ac0035cc9fba96b261399d",
         "timestamp": "2026-10-23T16:02:55Z"
-      },
-      {
-        "version": "4.16.0.0",
-        "changelog": "See https://github.com/GeiserX/whisper-subs/releases",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/GeiserX/whisper-subs/releases/download/v4.16.0.0/WhisperSubs_4.16.0.0.zip",
-        "checksum": "c2975459c93fd6a84783eb9b2d72e891",
-        "timestamp": "2026-10-10T01:08:37Z"
       }
     ],
     "imageUrl": "https://obelous.dev/plugins/images/WhisperSubs.webp"
