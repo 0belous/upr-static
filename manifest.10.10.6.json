@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-28T19:04:01.014Z",
+    "overview": "Generated: 2026-12-28T20:03:58.728Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2026-12-28T19:04:01.014Z"
+        "timestamp": "2026-12-28T20:03:58.728Z"
       }
     ]
   },
@@ -15901,14 +15901,6 @@
         "targetAbi": "10.11.6.0",
         "timestamp": "2026-08-29T06:21:40Z",
         "version": "0.26.16.0"
-      },
-      {
-        "changelog": "## [0.26.15.1] - 2026-05-18\n\n### 🐛 Bug Fixes\n\n- Prevent duplicate series from OnProviderManagerRefreshStarted\n",
-        "checksum": "94579ce8ad1bee89baff70a7f0fe8a47",
-        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.26.15.1/gelato_0.26.15.1.zip",
-        "targetAbi": "10.11.6.0",
-        "timestamp": "2026-05-18T07:34:53Z",
-        "version": "0.26.15.1"
       }
     ]
   },
