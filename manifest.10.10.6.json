@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-28T00:04:17.076Z",
+    "overview": "Generated: 2026-12-28T01:04:44.411Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2026-12-28T00:04:17.076Z"
+        "timestamp": "2026-12-28T01:04:44.411Z"
       }
     ]
   },
@@ -15909,14 +15909,6 @@
         "targetAbi": "10.11.6.0",
         "timestamp": "2026-05-18T07:34:53Z",
         "version": "0.26.15.1"
-      },
-      {
-        "changelog": "## [0.26.15.0] - 2026-05-13\n\n### 🚀 Features\n\n- Hide path on pkaybackinfo to prevent leaking\n",
-        "checksum": "cbdded8b326530c0b2b846c1a7eee17a",
-        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.26.15.0/gelato_0.26.15.0.zip",
-        "targetAbi": "10.11.6.0",
-        "timestamp": "2026-05-13T21:04:55Z",
-        "version": "0.26.15.0"
       }
     ]
   },
