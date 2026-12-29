@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-29T17:03:57.734Z",
+    "overview": "Generated: 2026-12-29T18:03:58.227Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2026-12-29T17:03:57.734Z"
+        "timestamp": "2026-12-29T18:03:58.227Z"
       }
     ]
   },
@@ -4622,6 +4622,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/IMDbHeatmap&Chart.webp",
     "versions": [
+      {
+        "version": "1.0.4.0",
+        "changelog": "- Fix the plugin not loading on Jellyfin 10.11 servers\n- Show the ratings again after a temporary CDN failure\n- Show the rating in chart popovers for episodes missing from the library\n- Stop requesting missing IMDb datasets on every page load\n",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tholeb/jellyfin-imbd-heatmap-and-chart/releases/download/1.0.4.0/imdb-heatmap-chart_1.0.4.0.zip",
+        "checksum": "abc2f5595673af90d307f300bcc29194",
+        "timestamp": "2026-12-29T17:16:19Z"
+      },
       {
         "version": "1.0.3.0",
         "changelog": "Initial release of IMDb Heatmap & Chart plugin.\n",
