@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-29T19:03:58.072Z",
+    "overview": "Generated: 2026-12-29T20:04:00.205Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2026-12-29T19:03:58.072Z"
+        "timestamp": "2026-12-29T20:04:00.205Z"
       }
     ]
   },
@@ -2078,6 +2078,15 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/JellyPoll.webp",
     "versions": [
+      {
+        "version": "1.0.6.0",
+        "changelog": "See release notes at https://github.com/zlx64/JellyPoll/releases/tag/v1.0.6",
+        "targetAbi": "12.1.0.0",
+        "framework": "net10.0",
+        "sourceUrl": "https://github.com/zlx64/JellyPoll/releases/download/v1.0.6/jellypoll_1.0.6.0.zip",
+        "checksum": "3B9F801C49435C5F0DE3608EA4E526F1",
+        "timestamp": "2026-12-29T19:21:02Z"
+      },
       {
         "version": "1.0.5.0",
         "changelog": "See release notes at https://github.com/zlx64/JellyPoll/releases/tag/v1.0.5",
