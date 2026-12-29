@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-29T06:03:57.419Z",
+    "overview": "Generated: 2026-12-29T07:03:57.208Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-29T06:03:57.419Z"
+        "timestamp": "2026-12-29T07:03:57.208Z"
       }
     ]
   },
@@ -12693,8 +12693,24 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.6.0.11",
+        "changelog": "v2.6.0.11: fix: make server user-state authoritative and re-sync on tab focus (v2.6.0.11)",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.11/jellylive_2.6.0.11.zip",
+        "checksum": "33bcc6ff3f948033a1aaa0da4c40a261",
+        "timestamp": "2026-12-29T06:34:54Z"
+      },
+      {
+        "version": "2.6.0.10",
+        "changelog": "v2.6.0.10: chore(release): bump JellyLive to v2.6.0.10; chore(release): fix 2.6.0.9 changelog in manifest.json; ci(release): keep only latest 5 versions in manifest.json and GitHub releases; ci(release): auto-generate changelog from git commits when build.yaml is stale",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.10/jellylive_2.6.0.10.zip",
+        "checksum": "eac604e6daa36df38fc57b639970cce4",
+        "timestamp": "2026-12-29T06:21:50Z"
+      },
+      {
         "version": "2.6.0.9",
-        "changelog": "v2.6.0.5: Repository streamlined to plugin-only (standalone server and Android client moved to ChannelGrid); cleaned documentation, CI/release workflow, and manifest history",
+        "changelog": "v2.6.0.9: Auto-open series episodes drawer on desktop and mobile, circular icon-only episode Play button, and bottom-right expand/collapse arrow for overflowing episode descriptions",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.9/jellylive_2.6.0.9.zip",
         "checksum": "67488076ff35676500aac3761f72e79e",
@@ -12715,30 +12731,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.7/jellylive_2.6.0.7.zip",
         "checksum": "c00cdb2d67fe27218c8b713b20dde2a8",
         "timestamp": "2026-12-29T04:07:25Z"
-      },
-      {
-        "version": "2.6.0.6",
-        "changelog": "v2.6.0.6: Sync live TV favorites, clean divider EPG grid, sticky header, NOW dot & lowercase labels",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.6/jellylive_2.6.0.6.zip",
-        "checksum": "d9e8771dcc645a48d2d56eb6ca9d017c",
-        "timestamp": "2026-12-28T22:15:12Z"
-      },
-      {
-        "version": "2.6.0.5",
-        "changelog": "v2.6.0.5: Repository streamlined to plugin-only (standalone server and Android client moved to ChannelGrid); cleaned documentation, CI/release workflow, and manifest history",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.5/jellylive_2.6.0.5.zip",
-        "checksum": "b2df2417fd5e9511348f42041bec9100",
-        "timestamp": "2026-12-26T04:48:35Z"
-      },
-      {
-        "version": "2.6.0.4",
-        "changelog": "v2.6.0.4: Fixed iOS Live TV & VOD playback (Issue #29) — added direct native HLS fallback with error diagnostics and webkit-playsinline, plus on-demand server-side FFmpeg copy-remux to HLS for raw MPEG-TS Live TV and MKV VOD/Series (auto-cleaned after 45s idle); verified on iPhone 13 mini (iOS 26.5) across HLS Live, MPEG-TS Live, and MKV VOD. Improved update checker with hyphen/case-insensitive GUID matching, name fallback, and direct GitHub manifest.json fallback when missing from Jellyfin's Packages catalog",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.6.0.4/jellylive_2.6.0.4.zip",
-        "checksum": "118456a28662c0384dc887a1a956a9e6",
-        "timestamp": "2026-12-26T04:42:58Z"
       }
     ]
   },
