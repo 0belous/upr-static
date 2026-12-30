@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-30T15:04:47.620Z",
+    "overview": "Generated: 2026-12-30T16:05:04.176Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.8",
-        "timestamp": "2026-12-30T15:04:47.620Z"
+        "timestamp": "2026-12-30T16:05:04.176Z"
       }
     ]
   },
@@ -10989,6 +10989,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.9.0.0",
+        "changelog": "1.9.0 (Jellyfin 12.2 to 12.4): a complete review of the plugin.\n\n- An account no longer sees suggestions from a library it cannot open\n- A new season goes in front for who finished the last one; sagas show the part to watch first\n- New accounts get varied titles, not only those of their country\n- An unreadable settings file no longer resets everything\n- Failures of Seerr or of a file no longer stop a computation\n- Experimental: a settings test compares the values of a setting\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.9.0.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.9.0.0/RecoPlus_1.9.0.0.zip",
+        "checksum": "49805ffda63a9c87666b19f97dcccda7",
+        "timestamp": "2026-12-30T15:52:10Z"
+      },
       {
         "version": "1.8.1.0",
         "changelog": "1.8.1 (Jellyfin 12.2 to 12.4): a fix for the settings page after the update to 1.8.0.\n\nSorry for the trouble: after updating to 1.8.0, the settings page could show its texts without any setting when the browser or a proxy in front of Jellyfin still kept a file of 1.7.\n\n- The settings page now always loads the components of its own version\n- If it is still given another version, it says so and tells what to do\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.8.1.0",
