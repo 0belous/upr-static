@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-30T21:04:46.859Z",
+    "overview": "Generated: 2026-12-30T22:04:01.097Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.3.0",
-        "timestamp": "2026-12-30T21:04:46.859Z"
+        "timestamp": "2026-12-30T22:04:01.097Z"
       }
     ]
   },
@@ -10371,6 +10371,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/Ratings.webp",
     "versions": [
       {
+        "version": "1.0.407.0",
+        "changelog": "Latest Media lists a movie added to an existing collection, even with \"Group movies into collections\" switched on (thanks @huiitre, #110). Library permissions are enforced in every list of titles (recent activity, top rated, search, Latest Media, profiles, rating lists, sorted library), so a user without access to a library no longer sees its titles or posters. Several files under one title arriving together send one new-media notification instead of one each. Sorting by IMDb rating, release date or date added loads one page at a time. Background checks for messages and requests pause while the tab is hidden.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/K3ntas/jellyfin-plugin-ratings/releases/download/v1.0.407.0/Jellyfin.Plugin.Ratings_1.0.407.0.zip",
+        "checksum": "c48a02d444a4c510dd53991b04f8c80d",
+        "timestamp": "2026-12-30T21:00:00Z"
+      },
+      {
         "version": "1.0.406.0",
         "changelog": "On phones and small tablets your profile picture in the top-right corner is round and full size again instead of a small square inside a grey circle (web and the iOS app). The activity dot on the phone menu arrow is no longer cut off.",
         "targetAbi": "10.11.0.0",
@@ -17537,6 +17545,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/MediaBarEnhanced.webp",
     "versions": [
+      {
+        "version": "3.15.0.0",
+        "changelog": "- feat: Add optional 'Pause When Inactive' setting to pause trailers and slides when unfocused or idle\n- fix: Dynamically position pause and mute buttons below the navbar to support top banners (e.g., Jellyfin Enhanced maintenance banner)\n- fix: Prevent slideshow timer from advancing while the Media Bar is hidden off the home page\n- fix: Prevent trailers from starting in the background while the Media Bar is hidden",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/CodeDevMLH/jellyfin-plugin-media-bar-enhanced/releases/download/v3.15.0.0/Jellyfin.Plugin.MediaBarEnhanced_v3.15.0.0.zip",
+        "checksum": "bc6978467eba18f859847d51814c831d",
+        "timestamp": "2026-12-30T21:05:55Z"
+      },
       {
         "version": "3.14.0.0",
         "changelog": "- feat: Add experimental option to hide YouTube Player UI (play button, title flash, logo) with per-device toggles and configurable scale factors\n- fix: Replace native select dropdowns in client settings modal with custom DOM dropdowns to prevent freezes in Qt6/QtWebEngine clients (Jellyfin Desktop)",
