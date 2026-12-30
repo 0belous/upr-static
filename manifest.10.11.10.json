@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-30T02:03:58.036Z",
+    "overview": "Generated: 2026-12-30T03:03:58.632Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2026-12-30T02:03:58.036Z"
+        "timestamp": "2026-12-30T03:03:58.632Z"
       }
     ]
   },
@@ -5448,6 +5448,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.11.4.0",
+        "changelog": "Corretto: dentro Jellyfin NeverFin non si apriva in Safari con l’estensione Wipr Extra, che da metà dicembre rompe le pagine che aggiungono testo semplice. Era questo a lasciarlo fermo sul logo. Ora le due cose convivono. Dopo una correzione si segue l’anime giusto, e lo stesso messaggio non arriva due volte. Le pagine reggono meglio una rete lenta, un accesso scaduto e due tocchi di fila. Sul telefono la configurazione guidata non si allunga più per riempire lo schermo. L’aggiornamento conserva tutto.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.11.4/neverfin_0.11.4.0.zip",
+        "checksum": "613875d95cf0171a019296f221b42b35",
+        "timestamp": "2026-12-30T01:41:36Z"
+      },
       {
         "version": "0.11.3.0",
         "changelog": "Corretto: dentro Jellyfin la pagina poteva restare ancora ferma sul logo, per due motivi esterni a NeverFin. Entrando e uscendo dalle pagine, a volte Jellyfin inciampa e non dice alla pagina che è stata aperta; e carica lo script dei plugin in un modo che il browser, o una sua estensione, può rifiutare senza dirlo. Ora NeverFin parte da solo e non dipende più da nessuno dei due. Se proprio non riesce ad aprirsi lo dice subito, con il motivo e un collegamento a NeverFin da solo. L’aggiornamento conserva tutto.",
