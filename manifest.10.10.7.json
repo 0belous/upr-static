@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-30T00:03:57.971Z",
+    "overview": "Generated: 2026-12-30T01:03:59.150Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.7",
-        "timestamp": "2026-12-30T00:03:57.971Z"
+        "timestamp": "2026-12-30T01:03:59.150Z"
       }
     ]
   },
@@ -31172,6 +31172,14 @@
     "category": "Utilities",
     "imageUrl": "https://obelous.dev/plugins/images/StreamLimiter.webp",
     "versions": [
+      {
+        "version": "1.1.0.5",
+        "changelog": "- NEW: \"Only one IP address at a time, per user\" (Limits, off by default), by @cer0Labs (PR #21): all the simultaneous streams of a user must come from the same public IP address (IPv6: same /64), and the limit counts within it. Users with their own limit are left out by default, and these blocks have their own message\n- A phone that leaves home while paused does not get the devices that stayed home blocked: each device keeps the network it started from\n- Fixed a Chromecast counting as two streams (the TV and the phone) in direct play: a second device was refused at a limit of 2, and seeking could fail at a limit of 1. A cast now counts as one stream, the TV's\n- The web popup shown again after an automatic retry keeps the reason of the block",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/JellyboxAD/Jellyfin.Plugin.StreamLimit/releases/download/v1.1.0.5/StreamLimit-v1.1.0.5.zip",
+        "timestamp": "2026-12-30T00:22:06Z",
+        "checksum": "E8578916FD4E8F6953860D915EF97A89"
+      },
       {
         "version": "1.1.0.4",
         "changelog": "- NEW: \"Count each playback, not each device\" (Blocking, beta, off by default): browser tabs share one device id and one Jellyfin session, so they counted as one stream; on, each playback counts (PlaySessionId), also against a copied device id. A playback is refused only once it really overlaps another one, so a quality switch or the next episode is never refused\n- NEW: \"Video transcodes at once, per user\" (Blocking, 0 = unlimited): the newest video transcode over the limit is stopped (ffmpeg job killed, requests refused); direct play, remux and audio are not counted; works without the hard block\n- NEW: the live view lists several playbacks of one device (browser tabs) one by one, with title, start time, transcode and how many streams they count for\n- Fixed a blocked browser tab playing on what it had already downloaded: the web popup now pauses the video and closes the player, and answers the player's automatic retries locally (no server transcode started for nothing)\n- A refused playback is checked again after 30 s, so a client that keeps retrying recovers once the user frees a stream\n- README rewritten tab by tab, with new screenshots",
