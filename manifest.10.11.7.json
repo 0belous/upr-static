@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-31T17:03:59.198Z",
+    "overview": "Generated: 2026-12-31T18:03:59.573Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.7",
-        "timestamp": "2026-12-31T17:03:59.198Z"
+        "timestamp": "2026-12-31T18:03:59.573Z"
       }
     ]
   },
@@ -18818,6 +18818,14 @@
     "description": "Quality Gate lets Jellyfin administrators cap the resolution a user may be served. The cap is measured against the media's actual height, read from its video stream, so it holds whatever the file is called. Media above the cap is served as a capped transcode, or as a lower-resolution version of the same item where one exists, and requests for the original file are refused. Useful for bandwidth management and tiered access.  \n  \nUniversal Repo [✓✓] \nSource: https://geiserx.github.io/quality-gate/manifest.json  \nGithub: https://github.com/GeiserX/quality-gate",
     "versions": [
       {
+        "version": "3.10.2.0",
+        "changelog": "See https://github.com/GeiserX/quality-gate/releases",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/GeiserX/quality-gate/releases/download/v3.10.2.0/quality-gate_3.10.2.0.zip",
+        "checksum": "c2b61694dc2587f2cff543c6b459263d",
+        "timestamp": "2026-12-31T17:24:40Z"
+      },
+      {
         "version": "3.10.1.0",
         "changelog": "See https://github.com/GeiserX/quality-gate/releases",
         "targetAbi": "12.0.0.0",
@@ -26883,6 +26891,14 @@
     "owner": "chiappone",
     "category": "General",
     "versions": [
+      {
+        "version": "0.5.5.0",
+        "changelog": "fix(bindings): persist detected TMDB id on user-accepted binding",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.5.0/AngelFin_0.5.5.0.zip",
+        "checksum": "2044538D2C2ECA88BBB0C23765F61469",
+        "timestamp": "2026-12-31T16:50:01Z"
+      },
       {
         "version": "0.5.4.0",
         "changelog": "fix(tagline): persist originals before first write; do not block metadata refresh on reconcile",
