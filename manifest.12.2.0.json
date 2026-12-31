@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-31T21:03:59.228Z",
+    "overview": "Generated: 2026-12-31T22:03:59.376Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.2.0",
-        "timestamp": "2026-12-31T21:03:59.228Z"
+        "timestamp": "2026-12-31T22:03:59.376Z"
       }
     ]
   },
@@ -13875,6 +13875,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.5.7.0",
+        "changelog": "chore(release): bump version to 0.5.7.0",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.7.0/AngelFin_0.5.7.0.zip",
+        "checksum": "6A30D95AD93DDC6DA010275DD07DA793",
+        "timestamp": "2026-12-31T21:49:00Z"
+      },
+      {
         "version": "0.5.6.0",
         "changelog": "chore(release): bump version to 0.5.6.0",
         "targetAbi": "12.4.0.0",
@@ -19686,6 +19694,14 @@
     "category": "Anime",
     "imageUrl": "https://obelous.dev/plugins/images/MyAnimeList.webp",
     "versions": [
+      {
+        "version": "12.4.4.3",
+        "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.4.3",
+        "targetAbi": "12.4.0",
+        "sourceUrl": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/download/v12.4.4.3/myanimelist_12.4.4.3.zip",
+        "checksum": "dbf94590be7142a507a644d4bd8158c7",
+        "timestamp": "2026-12-31T21:21:20Z"
+      },
       {
         "version": "12.4.4.2",
         "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.4.2",
