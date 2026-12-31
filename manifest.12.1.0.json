@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-31T18:03:59.573Z",
+    "overview": "Generated: 2026-12-31T19:03:59.233Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2026-12-31T18:03:59.573Z"
+        "timestamp": "2026-12-31T19:03:59.233Z"
       }
     ]
   },
@@ -6093,6 +6093,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.9.3.0",
+        "changelog": "1.9.3 (Jellyfin 12.2 to 12.4): fixes for what follows an update.\n\n- Status tab: after a restart, it no longer says that Seerr is not responding before it was read, and no longer fails when opened during the start-up checks\n- Titles without a translation get their English name at the first computation after the update, instead of within 14 days\n- With 1.9.2: English names on Jellyfin Enhanced's cards, and its Request button stays inside the card\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.9.3.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.9.3.0/RecoPlus_1.9.3.0.zip",
+        "checksum": "96078d5de939c7d45999737f79fdf081",
+        "timestamp": "2026-12-31T19:01:37Z"
+      },
       {
         "version": "1.9.2.0",
         "changelog": "1.9.2 (Jellyfin 12.2 to 12.4): display fixes.\n\n- A title outside the library without a translation is named in English instead of its original script (Japanese, Korean, Russian…), within 14 days\n- Jellyfin Enhanced's cards: the Request button of a partly requested series stays inside its card\n- Settings page: a long genre, keyword or studio name stays inside its field\n- French: quotation marks no longer end up alone at the end of a line\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.9.2.0",
