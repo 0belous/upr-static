@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-31T20:03:59.576Z",
+    "overview": "Generated: 2026-12-31T21:03:59.228Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.2.0",
-        "timestamp": "2026-12-31T20:03:59.576Z"
+        "timestamp": "2026-12-31T21:03:59.228Z"
       }
     ]
   },
@@ -13875,6 +13875,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "0.5.6.0",
+        "changelog": "chore(release): bump version to 0.5.6.0",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.6.0/AngelFin_0.5.6.0.zip",
+        "checksum": "2B38193F452315D84ABB93EC8E1B5004",
+        "timestamp": "2026-12-31T20:31:00Z"
+      },
+      {
         "version": "0.5.5.0",
         "changelog": "fix(bindings): persist detected TMDB id on user-accepted binding",
         "targetAbi": "12.4.0.0",
@@ -19678,6 +19686,14 @@
     "category": "Anime",
     "imageUrl": "https://obelous.dev/plugins/images/MyAnimeList.webp",
     "versions": [
+      {
+        "version": "12.4.4.2",
+        "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.4.2",
+        "targetAbi": "12.4.0",
+        "sourceUrl": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/download/v12.4.4.2/myanimelist_12.4.4.2.zip",
+        "checksum": "6ff548434287a441c6efc38395244a79",
+        "timestamp": "2026-12-31T20:46:09Z"
+      },
       {
         "version": "12.4.4.0",
         "changelog": "https://github.com/ryandash/jellyfin-plugin-myanimelist/releases/tag/v12.4.4.0",
