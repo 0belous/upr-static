@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-31T10:03:59.011Z",
+    "overview": "Generated: 2026-12-31T11:03:58.864Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.3",
-        "timestamp": "2026-12-31T10:03:59.011Z"
+        "timestamp": "2026-12-31T11:03:58.864Z"
       }
     ]
   },
@@ -9691,8 +9691,8 @@
   {
     "guid": "68540b76-ee74-436d-85ff-2abc884bbea6",
     "name": "ShareLinks",
-    "description": "Adds secure, expiring guest-share links for Jellyfin items using temporary hidden users, one-use token redemption, restrictive policies, and scheduled cleanup.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/Franciskid/jellyfin-plugin-sharelinks/main/manifest.json  \nGithub: https://github.com/Franciskid/jellyfin-plugin-sharelinks",
-    "overview": "Temporary guest links and watch parties for anything in your Jellyfin library.",
+    "description": "Share a movie, TV show, season, episode, music, photos, book, collection, playlist, folder, or Live TV channel with an expiring link and no guest account. Supports single-use links, multi-use links, SyncPlay watch parties with host-only control, non-admin sharing, server-enforced confinement via Jellyfin tag policies and plugin route filtering, and scheduled cleanup.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/Franciskid/jellyfin-plugin-sharelinks/main/manifest.json  \nGithub: https://github.com/Franciskid/jellyfin-plugin-sharelinks",
+    "overview": "Temporary expiring guest share links and SyncPlay watch parties for any item in your Jellyfin library.",
     "owner": "Franciskid",
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/ShareLinks.webp",
@@ -29722,8 +29722,8 @@
   {
     "guid": "d0a3f1e6-9c2b-4a7d-8e5f-1b2c3d4e5f6a",
     "name": "AI Search",
-    "description": "Adds an AI search bar to the Jellyfin web client. Ask in natural language and get titles from your own library, personalized to your watch history. Also adds meaning-based matches inside Jellyfin's own native search, alongside title matches. Works with any OpenAI-compatible model, with a local or remote retrieval source.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/Franciskid/jellyfin-plugin-ai-search/HEAD/manifest.json  \nGithub: https://github.com/Franciskid/jellyfin-plugin-ai-search",
-    "overview": "AI natural-language search & recommendations from your own library.",
+    "description": "Adds natural-language semantic search and personalized recommendations to Jellyfin for movies, TV shows, and individual episodes. Builds a local vector index over library metadata with no external database, adds an AI Search row to native Jellyfin search plus an interactive popup, and works offline with Ollama or with OpenAI and any OpenAI-compatible endpoint.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/Franciskid/jellyfin-plugin-ai-search/HEAD/manifest.json  \nGithub: https://github.com/Franciskid/jellyfin-plugin-ai-search",
+    "overview": "AI natural-language and semantic search for Jellyfin movies, TV shows, and episodes with Ollama or any OpenAI-compatible API.",
     "owner": "Franciskid",
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/AISearch.webp",
