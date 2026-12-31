@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2026-12-31T15:03:59.067Z",
+    "overview": "Generated: 2026-12-31T16:03:59.126Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.7",
-        "timestamp": "2026-12-31T15:03:59.067Z"
+        "timestamp": "2026-12-31T16:03:59.126Z"
       }
     ]
   },
@@ -11005,6 +11005,14 @@
     "category": "General",
     "imageUrl": "https://obelous.dev/plugins/images/Reco+.webp",
     "versions": [
+      {
+        "version": "1.9.2.0",
+        "changelog": "1.9.2 (Jellyfin 12.2 to 12.4): display fixes.\n\n- A title outside the library without a translation is named in English instead of its original script (Japanese, Korean, Russian…), within 14 days\n- Jellyfin Enhanced's cards: the Request button of a partly requested series stays inside its card\n- Settings page: a long genre, keyword or studio name stays inside its field\n- French: quotation marks no longer end up alone at the end of a line\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.9.2.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/download/v1.9.2.0/RecoPlus_1.9.2.0.zip",
+        "checksum": "da00db880c5242dfed0a3ed5bf1efb7d",
+        "timestamp": "2026-12-31T15:36:22Z"
+      },
       {
         "version": "1.9.1.0",
         "changelog": "1.9.1 (Jellyfin 12.2 to 12.4): fixes for the settings page.\n\n- A page left open during an update says so and asks to be reloaded before saving\n- After a restart, the Status tab no longer says that Seerr is disabled or not responding\n- The Status tab no longer lists deleted sections without figures\n- The reason why a section has no effect no longer covers its labels\n- The log filter follows the Jellyfin theme\n\nSettings are kept. Release notes: https://github.com/crocodile13/jellyfin-plugin-recoplus/releases/tag/v1.9.1.0",
