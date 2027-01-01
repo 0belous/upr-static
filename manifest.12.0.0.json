@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-01T01:03:59.477Z",
+    "overview": "Generated: 2027-01-01T02:04:00.947Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.0.0",
-        "timestamp": "2027-01-01T01:03:59.477Z"
+        "timestamp": "2027-01-01T02:04:00.947Z"
       }
     ]
   },
@@ -13874,6 +13874,14 @@
     "owner": "chiappone",
     "category": "General",
     "versions": [
+      {
+        "version": "0.5.9.0",
+        "changelog": "feat(telemetry): enable plugin telemetry by default (opt-out) — v0.5.9.0",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/chiappone/angelfin-plugin/releases/download/v0.5.9.0/AngelFin_0.5.9.0.zip",
+        "checksum": "FEDD972C026545D35B7E075B889D9423",
+        "timestamp": "2027-01-01T01:10:32Z"
+      },
       {
         "version": "0.5.8.0",
         "changelog": "chore(release): bump version to 0.5.8.0",
