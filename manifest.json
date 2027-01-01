@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 335, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-01T03:03:59.362Z",
+    "overview": "Generated: 2027-01-01T04:03:59.449Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.4",
-        "timestamp": "2027-01-01T03:03:59.362Z"
+        "timestamp": "2027-01-01T04:03:59.449Z"
       }
     ]
   },
@@ -8221,6 +8221,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.12.0.0",
+        "changelog": "La configurazione guidata è nuova: una cosa per volta, con un solo pulsante da premere. Dentro c’è anche l’AI: incolli la chiave, e NeverFin sceglie il modello, lo prova e ti mostra che cosa scrive. Ogni servizio e ogni canale ha la sua guida a tappe; con Gmail e iCloud bastano indirizzo e password. Aggiungere l’app al telefono ha una pagina sua, con i soli passi per quel telefono. Corretto: la configurazione tornava nell’app appena aggiunta. Ora si riprende da dove si era su qualsiasi dispositivo, e una volta finita non torna. Riconosciute anche le stagioni uscite prima al cinema, come la quarta di Kaguya-sama. L’aggiornamento conserva tutto.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.12.0/neverfin_0.12.0.0.zip",
+        "checksum": "64b0a6b2bd0c19af3ba1505670c8eb9f",
+        "timestamp": "2027-01-01T02:41:48Z"
+      },
       {
         "version": "0.11.4.0",
         "changelog": "Corretto: dentro Jellyfin NeverFin non si apriva in Safari con l’estensione Wipr Extra, che da metà dicembre rompe le pagine che aggiungono testo semplice. Era questo a lasciarlo fermo sul logo. Ora le due cose convivono. Dopo una correzione si segue l’anime giusto, e lo stesso messaggio non arriva due volte. Le pagine reggono meglio una rete lenta, un accesso scaduto e due tocchi di fila. Sul telefono la configurazione guidata non si allunga più per riempire lo schermo. L’aggiornamento conserva tutto.",
