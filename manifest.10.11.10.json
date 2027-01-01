@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-01T09:03:59.706Z",
+    "overview": "Generated: 2027-01-01T10:03:59.665Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.10",
-        "timestamp": "2027-01-01T09:03:59.706Z"
+        "timestamp": "2027-01-01T10:03:59.665Z"
       }
     ]
   },
@@ -12791,6 +12791,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.11.0.0",
+        "changelog": "New: episode titles in the channel list, under the player and in the guides; an info button for the program that is on now, with channel logo, episode, time left, full description and the next three programs, plus picture, cast and rating from TMDB if a key is set and the match is clear; two themes that switch between light and dark on their own, by time of day or by the setting of the device. Fixed: the Live TV list no longer jumps to the top after a channel is chosen, descriptions of programs from the Jellyfin guide are shown, channels named after their series keep their guide, line breaks in descriptions, and radio titles with an apostrophe are shown in full",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.11.0.0/jellylive_2.11.0.0.zip",
+        "checksum": "51ecf36fe61bad96c130b7962a8052e6",
+        "timestamp": "2027-01-01T09:14:50Z"
+      },
+      {
         "version": "2.10.0.0",
         "changelog": "New: channels with Dolby sound (AC-3, E-AC-3) or a picture the browser can't decode are converted by the server on their own; a details popup for movies, series and episodes with plot, cast, trailer, rating and quality, filled in from TMDB if a key is set; title facts and the current and next program under the player; each list (Movies, Series, Favorites, Recent) keeps its own layout, and Movies and Series start with posters. Fixed: the message for channels the browser can't play now names the real reason, the season watched button showed the opposite, and watched marks are now easy to see. Changed: the Guide button only shows when a channel has a guide, and the category search on phones is at the bottom. Maintenance: large files split by topic and more tests",
         "targetAbi": "12.0.0.0",
@@ -12821,14 +12829,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.1/jellylive_2.8.0.1.zip",
         "checksum": "070bf0cb5be52fb8d2781f1d79aca244",
         "timestamp": "2026-12-30T08:19:18Z"
-      },
-      {
-        "version": "2.8.0.0",
-        "changelog": "Custom sources (IptvSourceType.Custom = 3) with Radio Browser and Audius Music auto-detect and dedicated top-bar tab (hides Live TV/VOD/EPG while active); internal Audio/Music/Radio player with theme-aware horizontal gradient, responsive mobile/fullscreen layout, visualizer picker, artwork fallback chain, and track selection sync; live ICY metadata endpoint (/icy) and polling for StreamTitle, station name, genre, bitrate, and codec; full Android-parity metadata for Radio Browser and Audius; progressive loading with shimmer skeletons and fast first-category Xtream load for Live TV and VOD",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.0/jellylive_2.8.0.0.zip",
-        "checksum": "8b3d5575ae2bc6efd59f106c418ac7b8",
-        "timestamp": "2026-12-30T03:07:59Z"
       }
     ]
   },
