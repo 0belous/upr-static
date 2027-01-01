@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-01T04:03:59.449Z",
+    "overview": "Generated: 2027-01-01T05:03:59.298Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.4",
-        "timestamp": "2027-01-01T04:03:59.449Z"
+        "timestamp": "2027-01-01T05:03:59.298Z"
       }
     ]
   },
@@ -12791,6 +12791,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.10.0.0",
+        "changelog": "New: channels with Dolby sound (AC-3, E-AC-3) or a picture the browser can't decode are converted by the server on their own; a details popup for movies, series and episodes with plot, cast, trailer, rating and quality, filled in from TMDB if a key is set; title facts and the current and next program under the player; each list (Movies, Series, Favorites, Recent) keeps its own layout, and Movies and Series start with posters. Fixed: the message for channels the browser can't play now names the real reason, the season watched button showed the opposite, and watched marks are now easy to see. Changed: the Guide button only shows when a channel has a guide, and the category search on phones is at the bottom. Maintenance: large files split by topic and more tests",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.10.0.0/jellylive_2.10.0.0.zip",
+        "checksum": "99fd06074f1ac9124fdbf9612e4b9f12",
+        "timestamp": "2027-01-01T04:45:14Z"
+      },
+      {
         "version": "2.9.0.0",
         "changelog": "New: watched marks for movies, episodes, seasons and series (at 90% or by hand, per user), show/hide button on password, PIN and TMDB key fields, and a clear reason with Retry when something cannot be played. Security: one set of access rules for listing and opening sources, streams, guides and episodes, so users only reach what is shared with them; provider logins no longer appear in series details; filter PIN data stays on the server and the PIN locks after repeated wrong tries; provider web pages are never shown as pages of your Jellyfin site. Fixed: endless Tuning and black screens, playback freezing after some minutes, guide and categories staying empty after a failed download, login auto-detect from one line of text, and favorites and recents being overwritten by another device or by saving settings. Updated: packages, hls.js, mpegts.js and build actions",
         "targetAbi": "12.0.0.0",
@@ -12821,14 +12829,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.0/jellylive_2.8.0.0.zip",
         "checksum": "8b3d5575ae2bc6efd59f106c418ac7b8",
         "timestamp": "2026-12-30T03:07:59Z"
-      },
-      {
-        "version": "2.7.0.0",
-        "changelog": "Automatic native Live TV enablement via ILiveTvService (with auto RefreshGuide when no native tuner exists and backup-only drawer/home entries); unified top-bar Favorites & Recent screen with individual red trash remove, Clear group, and Clear all controls; all-library VOD support (Movies, Series, Music, etc.); matched List/Grid/Compact layouts across Live TV, VOD, and Unified views; EPG-to-Live-TV scroll fix; source-delete state purge; focus/visibility re-sync; mobile-responsive admin source cards; top-bar & Settings polish (JellyLive logo -> Home, Jellyfin button, EPG label, 50/50 EPG row); updated docs",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.7.0.0/jellylive_2.7.0.0.zip",
-        "checksum": "59817cd8edf842669034e873ffed3e56",
-        "timestamp": "2026-12-29T23:04:35Z"
       }
     ]
   },
