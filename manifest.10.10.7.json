@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 303, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-01T23:03:59.944Z",
+    "overview": "Generated: 2027-01-02T00:04:00.352Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.7",
-        "timestamp": "2027-01-01T23:03:59.944Z"
+        "timestamp": "2027-01-02T00:04:00.352Z"
       }
     ]
   },
@@ -33279,7 +33279,7 @@
   },
   {
     "category": "General",
-    "description": "This plugin automatically scans configured media directories and manages .ignore files based on video content presence. For directories containing video files (including in subdirectories like TV show seasons), it removes .ignore files to make them visible. For directories without video content, it creates .ignore files to hide them from library views. Supports multiple scan directories, configurable video extensions, and customizable scan intervals.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/BlackDark/jellyfin-plugin-empty-folder-cleaner/refs/heads/manifests/manifest.json  \nGithub: https://github.com/BlackDark/jellyfin-plugin-empty-folder-cleaner",
+    "description": "This plugin automatically scans configured media directories and manages .ignore files based on video content presence. For directories containing video files (including in subdirectories like TV show seasons), it removes .ignore files to make them visible. For directories without video content, it creates .ignore files to hide them from library views. Supports multiple scan directories, configurable video extensions, and an hourly scan schedule by default.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/BlackDark/jellyfin-plugin-empty-folder-cleaner/refs/heads/manifests/manifest.json  \nGithub: https://github.com/BlackDark/jellyfin-plugin-empty-folder-cleaner",
     "guid": "e3a1b2c4-1234-5678-9abc-def012345678",
     "name": "HideEmptyFolders",
     "overview": "Automatically manages .ignore files to hide empty folders from Jellyfin library views",
@@ -33316,14 +33316,6 @@
         "targetAbi": "10.9.0.0",
         "timestamp": "2025-09-03T21:18:40Z",
         "version": "1.0.0.0"
-      },
-      {
-        "changelog": "Nightly build\n",
-        "checksum": "587e4b82d121e76ada84faf6ae8c1e87",
-        "sourceUrl": "https://github.com/BlackDark/jellyfin-plugin-empty-folder-cleaner/releases/download/nightly/hideemptyfolders_1.0.0.2.zip",
-        "targetAbi": "10.9.0.0",
-        "timestamp": "2025-09-03T20:11:06Z",
-        "version": "1.0.0.2"
       }
     ],
     "imageUrl": "https://obelous.dev/plugins/images/HideEmptyFolders.webp"
