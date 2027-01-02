@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 218, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T14:04:00.707Z",
+    "overview": "Generated: 2027-01-02T15:04:01.183Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2027-01-02T14:04:00.707Z"
+        "timestamp": "2027-01-02T15:04:01.183Z"
       }
     ]
   },
@@ -2199,6 +2199,14 @@
     "category": "Notifications",
     "imageUrl": "https://obelous.dev/plugins/images/NeverFin.webp",
     "versions": [
+      {
+        "version": "0.12.1.0",
+        "changelog": "Quando una fonte cambia indirizzo e risponde «non trovato» a tutto, NeverFin non dimentica più subito ciò che sapeva di un libro: per 60 giorni vale l’ultima risposta buona, con il capitolo da cui ripartire. I pochi minuti in cui Telegram sparisce quasi ogni notte non sono più un avviso nei log: lo dice se dura più di sei minuti, e subito se serve qualcuno. Le fonti ora si controllano ogni giorno. Aggiornando resta tutto com’era. Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/neverfin/releases/download/v0.12.1/neverfin_0.12.1.0.zip",
+        "checksum": "a1263ac06f6918ac6eac8e1066d919de",
+        "timestamp": "2027-01-02T13:59:58Z"
+      },
       {
         "version": "0.12.0.0",
         "changelog": "La configurazione guidata è nuova: una cosa per volta, con un solo pulsante da premere. Dentro c’è anche l’AI: incolli la chiave, e NeverFin sceglie il modello, lo prova e ti mostra che cosa scrive. Ogni servizio e ogni canale ha la sua guida a tappe; con Gmail e iCloud bastano indirizzo e password. Aggiungere l’app al telefono ha una pagina sua, con i soli passi per quel telefono. Corretto: la configurazione tornava nell’app appena aggiunta. Ora si riprende da dove si era su qualsiasi dispositivo, e una volta finita non torna. Riconosciute anche le stagioni uscite prima al cinema, come la quarta di Kaguya-sama. L’aggiornamento conserva tutto.",
