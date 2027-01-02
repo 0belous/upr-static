@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 218, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T00:04:00.352Z",
+    "overview": "Generated: 2027-01-02T01:04:00.231Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "13.0.0",
-        "timestamp": "2027-01-02T00:04:00.352Z"
+        "timestamp": "2027-01-02T01:04:00.231Z"
       }
     ]
   },
@@ -4579,6 +4579,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.12.0.0",
+        "changelog": "### Added\n\n- Radio & Music of TV sources: the radio stations and music channels of a provider have their own list next to Movies and Series, with favorites, recents, and a filter, and play in the audio player.\n- Station info: the audio player shows song, station name, genre, format, bitrate, and sample rate also for radio stations of TV sources, as far as the station sends them.\n- The audio player shows the current and the next program if the provider has a guide for the station.\n- The list shows format, bitrate, and genre of stations you have already played.\n- **Reset all** in the filter popup of the admin page.\n- **Try again** button when a list could not be loaded.\n\n### Changed\n\n- The volume starts at 10 % each time JellyLive is opened.\n- Station info is read from the stream that is playing, so a station needs only one connection to the provider.\n- Switching to another source clears the search and the filters of the sort menu, so they don't hide the new lists. The sort order stays.\n\n### Fixed\n\n- After switching the source, lists no longer stay empty or keep the channels, movies, and series of the old source until something is played.\n- Movies and series no longer wait for a slow channel list.\n- **With EPG only** no longer hides all channels of sources added in JellyLive.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.12.0.0/jellylive_2.12.0.0.zip",
+        "checksum": "3925fc3631dc0a5bb082e4ccb3f7f386",
+        "timestamp": "2027-01-02T00:37:47Z"
+      },
+      {
         "version": "2.11.0.0",
         "changelog": "New: episode titles in the channel list, under the player and in the guides; an info button for the program that is on now, with channel logo, episode, time left, full description and the next three programs, plus picture, cast and rating from TMDB if a key is set and the match is clear; two themes that switch between light and dark on their own, by time of day or by the setting of the device. Fixed: the Live TV list no longer jumps to the top after a channel is chosen, descriptions of programs from the Jellyfin guide are shown, channels named after their series keep their guide, line breaks in descriptions, and radio titles with an apostrophe are shown in full",
         "targetAbi": "12.0.0.0",
@@ -4609,14 +4617,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.2/jellylive_2.8.0.2.zip",
         "checksum": "fadd5bffda2469c0c986089d2529eae1",
         "timestamp": "2026-12-31T00:47:39Z"
-      },
-      {
-        "version": "2.8.0.1",
-        "changelog": "mobile top/bottom bar cleanup and 15s foreground user-state sync",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.1/jellylive_2.8.0.1.zip",
-        "checksum": "070bf0cb5be52fb8d2781f1d79aca244",
-        "timestamp": "2026-12-30T08:19:18Z"
       }
     ]
   },
@@ -5846,6 +5846,14 @@
     "overview": "Stremio addons as Jellyfin library items: search, catalogs and on-demand streams through AIOStreams.",
     "owner": "lstb1t",
     "versions": [
+      {
+        "changelog": "## [0.26.34.0] - 2027-01-02\n\n### 🚀 Features\n\n- Show scrubbing previews for AV1 in an MP4 (#441)\n- Add opened movies once they have streams (#447)\n- Show real names for numbered chapters (#451)\n- Skip the end credits of more movies (#452)\n\n### 🐛 Bug Fixes\n\n- Start faster after reloading a title's page (#439)\n- Do not start a stream again whose server is gone (#440)\n- Add missing episodes in never-saved libraries (#442)\n- Load scrubbing previews from a smaller version more often (#443)\n- Keep playback reports apart from the next episode (#446)\n- Prepare titles opened on two devices at once (#445)\n- Show the exact scrubbing preview on Roku (#444)\n- Answer playback when none of the streams start (#449)\n- Show chapters for a title's first version (#450)\n\n### ⚡ Performance\n\n- Open a series from search faster (#448)\n",
+        "checksum": "52d26247e7e4cb2d2ba46c066f0519d1",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.26.34.0/gelato_0.26.34.0.zip",
+        "targetAbi": "12.1.0.0",
+        "timestamp": "2027-01-02T01:00:35Z",
+        "version": "0.26.34.0"
+      },
       {
         "changelog": "## [0.26.33.0] - 2026-12-29\n\n### 🚀 Features\n\n- Show previews of streams while scrubbing (#428)\n- Start and jump faster in streams (#435)\n\n### 🐛 Bug Fixes\n\n- Play the next stream when a server is down (#426)\n- Stop the previous stream when you start another (#427)\n- Show the right posters, ticks and details (#437)\n- Let several people open and play one title (#436)\n- Start films with a subtitle from inside the file (#438)\n",
         "checksum": "1f180d4bf32264bc00b2f21badd3ebfb",

@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T00:04:00.352Z",
+    "overview": "Generated: 2027-01-02T01:04:00.231Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.3.0",
-        "timestamp": "2027-01-02T00:04:00.352Z"
+        "timestamp": "2027-01-02T01:04:00.231Z"
       }
     ]
   },
@@ -5546,6 +5546,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/NativeTrickplay.webp",
     "versions": [
       {
+        "version": "1.1.57.0",
+        "changelog": "Faster thumbnail generation. Two new options, both off by default. Updating changes nothing for existing libraries: every thumbnail set you already have stays valid and is not re-encoded.\n\n- New option \"Decode keyframes only (faster)\": builds the scrubbing thumbnails from the video's keyframes instead of decoding every frame. In our tests a 56-minute episode took 9 seconds instead of 5 minutes with hardware decoding, and builds were about 3 times faster with software decoding. The trade: a thumbnail can show a moment slightly earlier than its position, usually by 1 to 6 seconds. Videos this does not suit are detected and built the normal way.\n- New option \"Build from Jellyfin's trickplay tiles\": when Jellyfin has already made trickplay images for a video, the plugin builds its thumbnails from them in about a second. The thumbnails are then as far apart and as small as Jellyfin's images, and look like them. A second setting limits how far apart those images may be (10 seconds by default). Videos without usable images are built the normal way.\n- Both options apply to thumbnails built from now on. Use Regenerate on the dashboard to rebuild an existing one.\n- An encode that is cut off no longer replaces good thumbnails. The previous ones are kept and the file is retried later.\n- Verified on Jellyfin 10.11.8 and 12.4.\n",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/HarshLabs/jellyfin-plugin-native-trickplay/releases/download/v1.1.57.0/native-trickplay_1.1.57.0.zip",
+        "checksum": "e7e1a0f2f016af56151f72b9431a9a0e",
+        "timestamp": "2027-01-02T00:23:32Z"
+      },
+      {
         "version": "1.1.56.0",
         "changelog": "Reliability update. No new features and nothing to set up: every thumbnail set you already have stays valid and is not re-encoded.\n\n- An offline drive or network share no longer empties the cache. Before, if your media was unreachable when the nightly cleanup ran, every entry for it was deleted and had to be encoded again.\n- Jellyfin's own cache cleanup removes cache files after 30 days, which silently deleted thumbnails in the default cache location a month after they were made. The plugin now keeps its files out of that cleanup.\n- The nightly cleanup no longer deletes a cache entry because it could not be read (permissions, disk error).\n- When an item disappears from the library, its thumbnails are now kept for 7 days before they are removed. Jellyfin drops items and brings them back when part of a library is unavailable for a while, and this way their thumbnails are still there. The size limit comes first: if the cache is over it, these thumbnails are removed before any others, even inside the 7 days.\n- \"Remove after N days unused\" and the size limit now go by when a client last used the thumbnails. They used to go by file access times, which either never expired anything or expired everything, depending on how the cache disk is mounted. Existing entries count as used from the update.\n- Playback: the playlist now names the video and audio format Jellyfin really sends, including when a quality limit makes Jellyfin convert the video and when you pick a second audio track. Before, it could name H.264 for a stream sent as HEVC, or AAC for an AC-3 track. When the format cannot be worked out, the playlist is passed on exactly as Jellyfin made it, without thumbnails for that playback.\n- Movies with several versions get thumbnails for the version being played (created the first time that version is played).\n- Servers with a Base URL: scrubbing thumbnails now work.\n- A file that cannot be encoded is retried after 1, 3, 7 and then every 30 days instead of every night and on every playback. The wait is dropped when the file changes, and Generate retries it at once.\n- Restarting or updating Jellyfin no longer loses the encode in progress or the queue behind it; both are started again after the restart.\n- Regenerate on the dashboard now really encodes again. The current thumbnails stay in use until the new ones are ready, and stay if the new ones cannot be saved.\n- Damaged or half-copied cache entries are detected and rebuilt instead of being served.\n- An encode that makes no progress for 10 minutes is stopped (and retried with software decoding if hardware decoding was in use), so it can no longer block the queue.\n- HDR detection now uses the information Jellyfin already has about the file. Before, a slow disk could make the check time out, which gave washed-out thumbnails.\n- Lowering \"Concurrent encodes\" now takes effect as running encodes finish, without a restart, and the nightly pre-generate task now uses the configured number of encodes.\n- An invalid setting (for example an odd thumbnail height) no longer makes every encode fail.\n- Less disk reading and logging during scrubbing, and fewer database lookups on the dashboard.\n- Verified on Jellyfin 10.11.8 and 12.4.\n",
         "targetAbi": "10.11.0.0",
@@ -7260,6 +7268,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.12.0.0",
+        "changelog": "### Added\n\n- Radio & Music of TV sources: the radio stations and music channels of a provider have their own list next to Movies and Series, with favorites, recents, and a filter, and play in the audio player.\n- Station info: the audio player shows song, station name, genre, format, bitrate, and sample rate also for radio stations of TV sources, as far as the station sends them.\n- The audio player shows the current and the next program if the provider has a guide for the station.\n- The list shows format, bitrate, and genre of stations you have already played.\n- **Reset all** in the filter popup of the admin page.\n- **Try again** button when a list could not be loaded.\n\n### Changed\n\n- The volume starts at 10 % each time JellyLive is opened.\n- Station info is read from the stream that is playing, so a station needs only one connection to the provider.\n- Switching to another source clears the search and the filters of the sort menu, so they don't hide the new lists. The sort order stays.\n\n### Fixed\n\n- After switching the source, lists no longer stay empty or keep the channels, movies, and series of the old source until something is played.\n- Movies and series no longer wait for a slow channel list.\n- **With EPG only** no longer hides all channels of sources added in JellyLive.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.12.0.0/jellylive_2.12.0.0.zip",
+        "checksum": "3925fc3631dc0a5bb082e4ccb3f7f386",
+        "timestamp": "2027-01-02T00:37:47Z"
+      },
+      {
         "version": "2.11.0.0",
         "changelog": "New: episode titles in the channel list, under the player and in the guides; an info button for the program that is on now, with channel logo, episode, time left, full description and the next three programs, plus picture, cast and rating from TMDB if a key is set and the match is clear; two themes that switch between light and dark on their own, by time of day or by the setting of the device. Fixed: the Live TV list no longer jumps to the top after a channel is chosen, descriptions of programs from the Jellyfin guide are shown, channels named after their series keep their guide, line breaks in descriptions, and radio titles with an apostrophe are shown in full",
         "targetAbi": "12.0.0.0",
@@ -7290,14 +7306,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.2/jellylive_2.8.0.2.zip",
         "checksum": "fadd5bffda2469c0c986089d2529eae1",
         "timestamp": "2026-12-31T00:47:39Z"
-      },
-      {
-        "version": "2.8.0.1",
-        "changelog": "mobile top/bottom bar cleanup and 15s foreground user-state sync",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.1/jellylive_2.8.0.1.zip",
-        "checksum": "070bf0cb5be52fb8d2781f1d79aca244",
-        "timestamp": "2026-12-30T08:19:18Z"
       }
     ]
   },
@@ -9088,6 +9096,14 @@
     "owner": "lstb1t",
     "versions": [
       {
+        "changelog": "## [0.26.34.0] - 2027-01-02\n\n### 🚀 Features\n\n- Show scrubbing previews for AV1 in an MP4 (#441)\n- Add opened movies once they have streams (#447)\n- Show real names for numbered chapters (#451)\n- Skip the end credits of more movies (#452)\n\n### 🐛 Bug Fixes\n\n- Start faster after reloading a title's page (#439)\n- Do not start a stream again whose server is gone (#440)\n- Add missing episodes in never-saved libraries (#442)\n- Load scrubbing previews from a smaller version more often (#443)\n- Keep playback reports apart from the next episode (#446)\n- Prepare titles opened on two devices at once (#445)\n- Show the exact scrubbing preview on Roku (#444)\n- Answer playback when none of the streams start (#449)\n- Show chapters for a title's first version (#450)\n\n### ⚡ Performance\n\n- Open a series from search faster (#448)\n",
+        "checksum": "52d26247e7e4cb2d2ba46c066f0519d1",
+        "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.26.34.0/gelato_0.26.34.0.zip",
+        "targetAbi": "12.1.0.0",
+        "timestamp": "2027-01-02T01:00:35Z",
+        "version": "0.26.34.0"
+      },
+      {
         "changelog": "## [0.26.33.0] - 2026-12-29\n\n### 🚀 Features\n\n- Show previews of streams while scrubbing (#428)\n- Start and jump faster in streams (#435)\n\n### 🐛 Bug Fixes\n\n- Play the next stream when a server is down (#426)\n- Stop the previous stream when you start another (#427)\n- Show the right posters, ticks and details (#437)\n- Let several people open and play one title (#436)\n- Start films with a subtitle from inside the file (#438)\n",
         "checksum": "1f180d4bf32264bc00b2f21badd3ebfb",
         "sourceUrl": "https://github.com/lostb1t/Gelato/releases/download/v0.26.33.0/gelato_0.26.33.0.zip",
@@ -9756,17 +9772,6 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
-        "version": "0.9.8.3",
-        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/339.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.3/JellyEmu_0.9.8.3.zip",
-        "checksum": "ab11f7fc4205d1e08d8a8c52f9eb524e",
-        "timestamp": "2026-12-21T18:00:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
         "version": "0.9.7.14",
         "changelog": "Fixes for session time tracking, statistics, and sram format variable and download name, also vertically and horizontally centered render canvas.",
         "targetAbi": "10.11.0.0",
@@ -9894,6 +9899,17 @@
         "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.8/JellyEmu_0.8.8.0.zip",
         "checksum": "d721b9938e94c34548e3063301926409",
         "timestamp": "2026-08-26T18:30:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
+      {
+        "version": "0.9.8.6",
+        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/345.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.6/JellyEmu_0.9.8.6.zip",
+        "checksum": "b7119e4b2bfdc1393982eb048e554454",
+        "timestamp": "2026-01-01T19:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
