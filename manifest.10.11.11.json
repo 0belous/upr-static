@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T08:04:00.686Z",
+    "overview": "Generated: 2027-01-02T09:04:00.454Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.11",
-        "timestamp": "2027-01-02T08:04:00.686Z"
+        "timestamp": "2027-01-02T09:04:00.454Z"
       }
     ]
   },
@@ -12815,6 +12815,22 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.12.1.1",
+        "changelog": "### Fixed\n\n- The libraries at the top of the VOD tab no longer show scrollbars or cut-off names when there is little room, as on a TV: first the numbers are hidden, then one button opens a list with all libraries.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.12.1.1/jellylive_2.12.1.1.zip",
+        "checksum": "2103ad17883c393196d662cd417a265c",
+        "timestamp": "2027-01-02T08:45:48Z"
+      },
+      {
+        "version": "2.12.1.0",
+        "changelog": "### Changed\n\n- In the details of programs, movies, and series, the line about TMDB is at the right, below a short line.\n- The details of a live program show channel logo, title, and facts in one row, and use a second row only when the space is too small.\n- The whole line under the live player opens the details of the program, so the button for it is gone.\n\n### Fixed\n\n- Jumping back and forth in movies and episodes works again, also in MKV and AVI files and with the player of an iPhone.\n- The menu of the EPG button has the colors of the chosen theme.\n- Symbols in the names of channels, categories, and titles are no longer shown as a box on TVs whose font lacks them.\n- The details of a live program are also found on TMDB when its title contains the episode, like \"Series S3E25 - Episode\".",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.12.1.0/jellylive_2.12.1.0.zip",
+        "checksum": "f3a9c0983297be9005517e631f1c02a5",
+        "timestamp": "2027-01-02T08:15:13Z"
+      },
+      {
         "version": "2.12.0.1",
         "changelog": "### Added\n\n- **Website** button in the About window. It opens the new JellyLive website with pictures, install steps, and answers to common questions.",
         "targetAbi": "12.0.0.0",
@@ -12837,22 +12853,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.11.0.0/jellylive_2.11.0.0.zip",
         "checksum": "51ecf36fe61bad96c130b7962a8052e6",
         "timestamp": "2027-01-01T09:14:50Z"
-      },
-      {
-        "version": "2.10.0.0",
-        "changelog": "New: channels with Dolby sound (AC-3, E-AC-3) or a picture the browser can't decode are converted by the server on their own; a details popup for movies, series and episodes with plot, cast, trailer, rating and quality, filled in from TMDB if a key is set; title facts and the current and next program under the player; each list (Movies, Series, Favorites, Recent) keeps its own layout, and Movies and Series start with posters. Fixed: the message for channels the browser can't play now names the real reason, the season watched button showed the opposite, and watched marks are now easy to see. Changed: the Guide button only shows when a channel has a guide, and the category search on phones is at the bottom. Maintenance: large files split by topic and more tests",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.10.0.0/jellylive_2.10.0.0.zip",
-        "checksum": "99fd06074f1ac9124fdbf9612e4b9f12",
-        "timestamp": "2027-01-01T04:45:14Z"
-      },
-      {
-        "version": "2.9.0.0",
-        "changelog": "New: watched marks for movies, episodes, seasons and series (at 90% or by hand, per user), show/hide button on password, PIN and TMDB key fields, and a clear reason with Retry when something cannot be played. Security: one set of access rules for listing and opening sources, streams, guides and episodes, so users only reach what is shared with them; provider logins no longer appear in series details; filter PIN data stays on the server and the PIN locks after repeated wrong tries; provider web pages are never shown as pages of your Jellyfin site. Fixed: endless Tuning and black screens, playback freezing after some minutes, guide and categories staying empty after a failed download, login auto-detect from one line of text, and favorites and recents being overwritten by another device or by saving settings. Updated: packages, hls.js, mpegts.js and build actions",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.9.0.0/jellylive_2.9.0.0.zip",
-        "checksum": "e1446d7ae54750fb561e2af7f07fffc8",
-        "timestamp": "2026-12-31T08:10:14Z"
       }
     ]
   },
@@ -18685,6 +18685,17 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
+        "version": "0.9.8.7",
+        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/346.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.7/JellyEmu_0.9.8.7.zip",
+        "checksum": "9819915f25dab9ca9344ab1f4776e2ea",
+        "timestamp": "2027-01-02T02:00:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
+      {
         "version": "0.9.7.14",
         "changelog": "Fixes for session time tracking, statistics, and sram format variable and download name, also vertically and horizontally centered render canvas.",
         "targetAbi": "10.11.0.0",
@@ -18812,17 +18823,6 @@
         "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.8/JellyEmu_0.8.8.0.zip",
         "checksum": "d721b9938e94c34548e3063301926409",
         "timestamp": "2026-08-26T18:30:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.9.8.6",
-        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/345.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.6/JellyEmu_0.9.8.6.zip",
-        "checksum": "b7119e4b2bfdc1393982eb048e554454",
-        "timestamp": "2026-01-01T19:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]

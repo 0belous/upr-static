@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 302, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T08:04:00.686Z",
+    "overview": "Generated: 2027-01-02T09:04:00.454Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.10.6",
-        "timestamp": "2027-01-02T08:04:00.686Z"
+        "timestamp": "2027-01-02T09:04:00.454Z"
       }
     ]
   },
@@ -17237,6 +17237,17 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyEmu.webp",
     "versions": [
       {
+        "version": "0.9.8.7",
+        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/346.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.7/JellyEmu_0.9.8.7.zip",
+        "checksum": "9819915f25dab9ca9344ab1f4776e2ea",
+        "timestamp": "2027-01-02T02:00:00Z",
+        "dependencies": [
+          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
+        ]
+      },
+      {
         "version": "0.9.7.14",
         "changelog": "Fixes for session time tracking, statistics, and sram format variable and download name, also vertically and horizontally centered render canvas.",
         "targetAbi": "10.11.0.0",
@@ -17364,17 +17375,6 @@
         "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.8.8/JellyEmu_0.8.8.0.zip",
         "checksum": "d721b9938e94c34548e3063301926409",
         "timestamp": "2026-08-26T18:30:00Z",
-        "dependencies": [
-          "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
-        ]
-      },
-      {
-        "version": "0.9.8.6",
-        "changelog": "For the changelog review it here. https://github.com/Jellyfin-PG/JellyEmu/pull/345.",
-        "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/Jellyfin-PG/JellyEmu/releases/download/v0.9.8.6/JellyEmu_0.9.8.6.zip",
-        "checksum": "b7119e4b2bfdc1393982eb048e554454",
-        "timestamp": "2026-01-01T19:00:00Z",
         "dependencies": [
           "5e87cc92-571a-4d8d-8d98-d2d4147f9f90"
         ]
