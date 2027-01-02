@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 322, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T13:04:01.102Z",
+    "overview": "Generated: 2027-01-02T14:04:00.707Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "10.11.0",
-        "timestamp": "2027-01-02T13:04:01.102Z"
+        "timestamp": "2027-01-02T14:04:00.707Z"
       }
     ]
   },
@@ -6303,6 +6303,14 @@
     "description": "KometaThemes scarica le sigle di apertura e chiusura degli anime da animethemes.moe e le mette sulle pagine di serie, stagioni e film di Jellyfin. Ogni stagione riceve le sue sigle, abbinata alle voci dello stesso franchise su animethemes.moe, i file portano il titolo del brano, e una pagina nel pannello mostra e controlla ogni abbinamento. Richiede Jellyfin 12.  \n  \nUniversal Repo [✓] \nSource: https://raw.githubusercontent.com/iCosiSenpai/iCosiSenpai-Plugins/main/manifest.json  \nGithub: https://github.com/iCosiSenpai/iCosiSenpai-Plugins",
     "overview": "Le sigle degli anime sulle pagine di Jellyfin.",
     "versions": [
+      {
+        "version": "2.3.0.0",
+        "changelog": "KometaThemes funziona di nuovo. Il 30 dicembre animethemes.moe ha cambiato i nomi di quasi tutto il suo servizio e ogni controllo della 2.2 si fermava subito. Anime e file sono gli stessi: le sigle che hai restano e non si riscarica niente. Ora i cambiamenti piccoli del sito non lo fermano più: quando una domanda viene rifiutata, il plugin legge la descrizione che il sito dà di sé e la rifà con i nomi che trova; dopo un cambiamento grande si ferma, non tocca niente e dice che serve un aggiornamento. Corregge anche: «Try again» diceva che il sito rispondeva anche quando rifiutava tutto; una stagione poteva perdere le sigle quando AniList divide in due ciò che animethemes.moe tiene unito (JoJo: Stone Ocean) o quando alcuni episodi sono nella libreria in due versioni; un anime con la stessa stagione in due cartelle non si controllava; un file rinominato dal sito dava errore fino a una settimana; sul telefono la finestra per cercare l'abbinamento usciva dallo schermo. Grazie a CarrasCode per tre di queste correzioni. Estrattore YouTube aggiornato. Richiede Jellyfin 12.0 o successivo.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/iCosiSenpai/KometaThemes/releases/download/v2.3.0.0/KometaThemes.zip",
+        "checksum": "c8b9707e20bdd2e3f53e880d977113dd",
+        "timestamp": "2027-01-02T13:54:08Z"
+      },
       {
         "version": "2.2.1.1",
         "changelog": "Corregge una stagione che poteva perdere le sigle appena scaricate: quando Jellyfin rilegge la cartella dà a una stagione senza data quella dell'episodio più vecchio che ci trova, anche se è un file con la numerazione di un'altra stagione, e così Bleach: Thousand-Year Blood War finiva nel 2005 e restava senza abbinamento. Ora quella data viene ignorata e al controllo successivo le sigle mancanti tornano. Dopo Check now la pagina mostra subito il controllo in corso. Richiede Jellyfin 12.0 o successivo.",
