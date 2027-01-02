@@ -3,7 +3,7 @@
     "guid": "00000000-0000-0000-0000-000000000000",
     "name": "! Universal Plugin Repo",
     "description": "Aggregated: 309, Sources: 258.  \n  \nUniversal Repo \nSource: internal  \nGithub: https://github.com/0belous/Jellyfin-Universal-Catalogue",
-    "overview": "Generated: 2027-01-02T03:04:01.228Z",
+    "overview": "Generated: 2027-01-02T04:04:00.098Z",
     "owner": "Obelous",
     "category": "Miscellaneous",
     "imageUrl": "https://raw.githubusercontent.com/0belous/Jellyfin-Universal-Plugin-Repo/refs/heads/main/assets/upr-main.png",
@@ -11,7 +11,7 @@
       {
         "version": "0.0.0",
         "targetAbi": "12.1.0",
-        "timestamp": "2027-01-02T03:04:01.228Z"
+        "timestamp": "2027-01-02T04:04:00.098Z"
       }
     ]
   },
@@ -7268,6 +7268,14 @@
     "imageUrl": "https://obelous.dev/plugins/images/JellyLive.webp",
     "versions": [
       {
+        "version": "2.12.0.1",
+        "changelog": "### Added\n\n- **Website** button in the About window. It opens the new JellyLive website with pictures, install steps, and answers to common questions.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.12.0.1/jellylive_2.12.0.1.zip",
+        "checksum": "0e2998d117516628e071fcf95d8f8fbf",
+        "timestamp": "2027-01-02T02:58:28Z"
+      },
+      {
         "version": "2.12.0.0",
         "changelog": "### Added\n\n- Radio & Music of TV sources: the radio stations and music channels of a provider have their own list next to Movies and Series, with favorites, recents, and a filter, and play in the audio player.\n- Station info: the audio player shows song, station name, genre, format, bitrate, and sample rate also for radio stations of TV sources, as far as the station sends them.\n- The audio player shows the current and the next program if the provider has a guide for the station.\n- The list shows format, bitrate, and genre of stations you have already played.\n- **Reset all** in the filter popup of the admin page.\n- **Try again** button when a list could not be loaded.\n\n### Changed\n\n- The volume starts at 10 % each time JellyLive is opened.\n- Station info is read from the stream that is playing, so a station needs only one connection to the provider.\n- Switching to another source clears the search and the filters of the sort menu, so they don't hide the new lists. The sort order stays.\n\n### Fixed\n\n- After switching the source, lists no longer stay empty or keep the channels, movies, and series of the old source until something is played.\n- Movies and series no longer wait for a slow channel list.\n- **With EPG only** no longer hides all channels of sources added in JellyLive.",
         "targetAbi": "12.0.0.0",
@@ -7298,14 +7306,6 @@
         "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.9.0.0/jellylive_2.9.0.0.zip",
         "checksum": "e1446d7ae54750fb561e2af7f07fffc8",
         "timestamp": "2026-12-31T08:10:14Z"
-      },
-      {
-        "version": "2.8.0.2",
-        "changelog": "preserve partial user-state, EPG dedupe, mobile EPG search & searchable category dropdown, clear-to-close search, filter modal polish; docs: explain native vs plugin sources",
-        "targetAbi": "12.0.0.0",
-        "sourceUrl": "https://github.com/FitimZulfiju/JellyLive/releases/download/v2.8.0.2/jellylive_2.8.0.2.zip",
-        "checksum": "fadd5bffda2469c0c986089d2529eae1",
-        "timestamp": "2026-12-31T00:47:39Z"
       }
     ]
   },
